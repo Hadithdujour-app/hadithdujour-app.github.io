@@ -12,12 +12,15 @@ jobs:
         with: { node-version: 22, cache: npm }
       - uses: actions/configure-pages@v5
       - run: npm ci
-      - name: Chemin de base (vide pour un site utilisateur *.github.io)
+      - name: Chemin de base (vide seulement si le dépôt s'appelle <propriétaire>.github.io)
         run: |
-          case "${{ github.event.repository.name }}" in
-            *.github.io) echo "NEXT_PUBLIC_BASE_PATH=" >> "$GITHUB_ENV" ;;
-            *) echo "NEXT_PUBLIC_BASE_PATH=/${{ github.event.repository.name }}" >> "$GITHUB_ENV" ;;
-          esac
+          REPO="$(echo "${{ github.event.repository.name }}" | tr 'A-Z' 'a-z')"
+          OWNER="$(echo "${{ github.repository_owner }}" | tr 'A-Z' 'a-z')"
+          if [ "$REPO" = "$OWNER.github.io" ]; then
+            echo "NEXT_PUBLIC_BASE_PATH=" >> "$GITHUB_ENV"
+          else
+            echo "NEXT_PUBLIC_BASE_PATH=/${{ github.event.repository.name }}" >> "$GITHUB_ENV"
+          fi
       - run: npm test && npm run validate:content
       - run: npm run build
         env:
