@@ -146,15 +146,15 @@ export function AppShell({ children }: { children: ReactNode }) {
       {more && (
         <div className="fixed inset-0 z-50" role="dialog" aria-modal="true" aria-label="Plus de pages">
           <button className="absolute inset-0 bg-black/40" onClick={() => setMore(false)} aria-label="Fermer" />
-          <div className="safe-bottom absolute bottom-0 left-1/2 w-full max-w-md -translate-x-1/2 rounded-t-3xl border-t border-line bg-surface p-5 pop">
+          <div className="safe-bottom absolute inset-x-0 bottom-0 mx-auto max-h-[85dvh] w-full max-w-md overflow-y-auto rounded-t-3xl border-t border-line bg-surface p-5 pb-6 pop">
             <div className="mx-auto mb-3 h-1 w-10 rounded-full bg-line" />
-            <ul className="grid grid-cols-2 gap-2">
+            <ul className="grid grid-cols-2 gap-2.5">
               {moreItems.map((n) => (
                 <li key={n.href}>
                   <Link
                     href={n.href}
                     onClick={() => setMore(false)}
-                    className="flex items-center gap-3 rounded-2xl border border-line bg-soft/50 px-4 py-3.5 text-sm font-medium"
+                    className="flex min-h-[3.5rem] items-center gap-2.5 rounded-2xl border border-line bg-soft/50 px-3.5 py-3 text-[13px] font-medium leading-tight"
                   >
                     <Icon name={n.icon} className="h-5 w-5 text-primary" />
                     {n.label}
