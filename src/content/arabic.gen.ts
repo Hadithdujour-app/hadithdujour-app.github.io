@@ -236,11 +236,6 @@ export const SOURCE_TEXTS: Record<string, { ar: string; grade: "Sahih" | "Hassan
   "grade": "Sahih",
   "gradeNote": "Rapporté par al-Bukhari dans son Ṣaḥīḥ."
  },
- "b:2446": {
-  "ar": "الْمُؤْمِنُ لِلْمُؤْمِنِ كَالْبُنْيَانِ يَشُدُّ بَعْضُهُ بَعْضًا",
-  "grade": "Sahih",
-  "gradeNote": "Rapporté par al-Bukhari dans son Ṣaḥīḥ."
- },
  "b:2447": {
   "ar": "الظُّلْمُ ظُلُمَاتٌ يَوْمَ الْقِيَامَةِ",
   "grade": "Sahih",
@@ -1036,6 +1031,16 @@ export const SOURCE_TEXTS: Record<string, { ar: string; grade: "Sahih" | "Hassan
   "grade": "Sahih",
   "gradeNote": "Degrés relevés dans le jeu de données ouvert : Al-Albani : ṣaḥīḥ ; M. M. ʿAbd al-Ḥamīd : ṣaḥīḥ ; Shuʿayb al-Arnāʾūṭ : ḥasan ; Zubayr ʿAlī Zaʾī : ḥasan."
  },
+ "d:1397": {
+  "ar": "مَنْ قَرَأَ الآيَتَيْنِ مِنْ آخِرِ سُورَةِ الْبَقَرَةِ فِي لَيْلَةٍ كَفَتَاهُ",
+  "grade": "Sahih",
+  "gradeNote": "Degrés relevés dans le jeu de données ouvert : Al-Albani : ṣaḥīḥ ; M. M. ʿAbd al-Ḥamīd : ṣaḥīḥ ; Shuʿayb al-Arnāʾūṭ : ṣaḥīḥ ; Zubayr ʿAlī Zaʾī : ṣaḥīḥ."
+ },
+ "d:1400": {
+  "ar": "سُورَةٌ مِنَ الْقُرْآنِ ثَلاَثُونَ آيَةً تَشْفَعُ لِصَاحِبِهَا حَتَّى يُغْفَرَ لَهُ { تَبَارَكَ الَّذِي بِيَدِهِ الْمُلْكُ }",
+  "grade": "Hassan",
+  "gradeNote": "Degrés relevés dans le jeu de données ouvert : Al-Albani : ḥasan ; M. M. ʿAbd al-Ḥamīd : ḥasan ; Shuʿayb al-Arnāʾūṭ : ḥasan ; Zubayr ʿAlī Zaʾī : chaîne ḥasan."
+ },
  "d:1468": {
   "ar": "زَيِّنُوا الْقُرْآنَ بِأَصْوَاتِكُمْ",
   "grade": "Sahih",
@@ -1056,15 +1061,40 @@ export const SOURCE_TEXTS: Record<string, { ar: string; grade: "Sahih" | "Hassan
   "grade": "Sahih",
   "gradeNote": "Degrés relevés dans le jeu de données ouvert : Al-Albani : ṣaḥīḥ ; M. M. ʿAbd al-Ḥamīd : ṣaḥīḥ ; Shuʿayb al-Arnāʾūṭ : ṣaḥīḥ ; Zubayr ʿAlī Zaʾī : ṣaḥīḥ."
  },
+ "d:1486": {
+  "ar": "إِذَا سَأَلْتُمُ اللَّهَ فَاسْأَلُوهُ بِبُطُونِ أَكُفِّكُمْ وَلاَ تَسْأَلُوهُ بِظُهُورِهَا",
+  "grade": "Hassan",
+  "gradeNote": "Degrés relevés dans le jeu de données ouvert : Al-Albani : ḥasan ; M. M. ʿAbd al-Ḥamīd : ḥasan ; Shuʿayb al-Arnāʾūṭ : ṣaḥīḥ ; Zubayr ʿAlī Zaʾī : chaîne ḥasan."
+ },
  "d:1488": {
   "ar": "إِنَّ رَبَّكُمْ تَبَارَكَ وَتَعَالَى حَيِيٌّ كَرِيمٌ يَسْتَحْيِي مِنْ عَبْدِهِ إِذَا رَفَعَ يَدَيْهِ إِلَيْهِ أَنْ يَرُدَّهُمَا صِفْرًا",
   "grade": "Sahih",
   "gradeNote": "Degrés relevés dans le jeu de données ouvert : Al-Albani : ṣaḥīḥ ; M. M. ʿAbd al-Ḥamīd : ṣaḥīḥ ; Zubayr ʿAlī Zaʾī : ḥasan."
  },
+ "d:1505": {
+  "ar": "لاَ إِلَهَ إِلاَّ اللَّهُ وَحْدَهُ لاَ شَرِيكَ لَهُ لَهُ الْمُلْكُ وَلَهُ الْحَمْدُ وَهُوَ عَلَى كُلِّ شَىْءٍ قَدِيرٌ اللَّهُمَّ لاَ مَانِعَ لِمَا أَعْطَيْتَ وَلاَ مُعْطِيَ لِمَا مَنَعْتَ وَلاَ يَنْفَعُ ذَا الْجَدِّ مِنْكَ الْجَدُّ",
+  "grade": "Sahih",
+  "gradeNote": "Degrés relevés dans le jeu de données ouvert : Al-Albani : ṣaḥīḥ ; M. M. ʿAbd al-Ḥamīd : ṣaḥīḥ ; Shuʿayb al-Arnāʾūṭ : ṣaḥīḥ ; Zubayr ʿAlī Zaʾī : ṣaḥīḥ."
+ },
+ "d:1509": {
+  "ar": "اللَّهُمَّ اغْفِرْ لِي مَا قَدَّمْتُ وَمَا أَخَّرْتُ وَمَا أَسْرَرْتُ وَمَا أَعْلَنْتُ وَمَا أَسْرَفْتُ وَمَا أَنْتَ أَعْلَمُ بِهِ مِنِّي أَنْتَ الْمُقَدِّمُ وَأَنْتَ الْمُؤَخِّرُ لاَ إِلَهَ إِلاَّ أَنْتَ",
+  "grade": "Sahih",
+  "gradeNote": "Degrés relevés dans le jeu de données ouvert : Al-Albani : ṣaḥīḥ ; M. M. ʿAbd al-Ḥamīd : ṣaḥīḥ ; Shuʿayb al-Arnāʾūṭ : ṣaḥīḥ ; Zubayr ʿAlī Zaʾī : ṣaḥīḥ."
+ },
  "d:1512": {
   "ar": "اللَّهُمَّ أَنْتَ السَّلاَمُ وَمِنْكَ السَّلاَمُ تَبَارَكْتَ يَا ذَا الْجَلاَلِ وَالإِكْرَامِ",
   "grade": "Sahih",
   "gradeNote": "Degrés relevés dans le jeu de données ouvert : Al-Albani : ṣaḥīḥ ; M. M. ʿAbd al-Ḥamīd : ṣaḥīḥ ; Shuʿayb al-Arnāʾūṭ : ṣaḥīḥ ; Zubayr ʿAlī Zaʾī : ṣaḥīḥ."
+ },
+ "d:1516": {
+  "ar": "رَبِّ اغْفِرْ لِي وَتُبْ عَلَىَّ إِنَّكَ أَنْتَ التَّوَّابُ الرَّحِيمُ",
+  "grade": "Sahih",
+  "gradeNote": "Degrés relevés dans le jeu de données ouvert : Al-Albani : ṣaḥīḥ ; M. M. ʿAbd al-Ḥamīd : ṣaḥīḥ ; Shuʿayb al-Arnāʾūṭ : ḥasan ; Zubayr ʿAlī Zaʾī : ṣaḥīḥ."
+ },
+ "d:1521": {
+  "ar": "مَا مِنْ عَبْدٍ يُذْنِبُ ذَنْبًا فَيُحْسِنُ الطُّهُورَ ثُمَّ يَقُومُ فَيُصَلِّي رَكْعَتَيْنِ ثُمَّ يَسْتَغْفِرُ اللَّهَ إِلاَّ غَفَرَ اللَّهُ لَهُ",
+  "grade": "Sahih",
+  "gradeNote": "Degrés relevés dans le jeu de données ouvert : Al-Albani : ṣaḥīḥ ; M. M. ʿAbd al-Ḥamīd : ṣaḥīḥ ; Shuʿayb al-Arnāʾūṭ : ḥasan ; Zubayr ʿAlī Zaʾī : chaîne ḥasan."
  },
  "d:1525": {
   "ar": "أَلاَ أُعَلِّمُكِ كَلِمَاتٍ تَقُولِينَهُنَّ عِنْدَ الْكَرْبِ أَوْ فِي الْكَرْبِ اللَّهُ اللَّهُ رَبِّي لاَ أُشْرِكُ بِهِ شَيْئًا",
@@ -1081,10 +1111,20 @@ export const SOURCE_TEXTS: Record<string, { ar: string; grade: "Sahih" | "Hassan
   "grade": "Sahih",
   "gradeNote": "Degrés relevés dans le jeu de données ouvert : Al-Albani : ṣaḥīḥ ; M. M. ʿAbd al-Ḥamīd : ṣaḥīḥ ; Shuʿayb al-Arnāʾūṭ : ṣaḥīḥ ; Zubayr ʿAlī Zaʾī : ṣaḥīḥ."
  },
+ "d:1532": {
+  "ar": "لاَ تَدْعُوا عَلَى أَنْفُسِكُمْ وَلاَ تَدْعُوا عَلَى أَوْلاَدِكُمْ وَلاَ تَدْعُوا عَلَى خَدَمِكُمْ وَلاَ تَدْعُوا عَلَى أَمْوَالِكُمْ لاَ تُوَافِقُوا مِنَ اللَّهِ تَبَارَكَ وَتَعَالَى سَاعَةَ نَيْلٍ فِيهَا عَطَاءٌ فَيَسْتَجِيبَ لَكُمْ",
+  "grade": "Sahih",
+  "gradeNote": "Degrés relevés dans le jeu de données ouvert : Al-Albani : ṣaḥīḥ ; M. M. ʿAbd al-Ḥamīd : ṣaḥīḥ ; Shuʿayb al-Arnāʾūṭ : ṣaḥīḥ ; Zubayr ʿAlī Zaʾī : ṣaḥīḥ."
+ },
  "d:1534": {
   "ar": "إِذَا دَعَا الرَّجُلُ لأَخِيهِ بِظَهْرِ الْغَيْبِ قَالَتِ الْمَلاَئِكَةُ آمِينَ وَلَكَ بِمِثْلٍ",
   "grade": "Sahih",
   "gradeNote": "Degrés relevés dans le jeu de données ouvert : Al-Albani : ṣaḥīḥ ; M. M. ʿAbd al-Ḥamīd : ṣaḥīḥ ; Shuʿayb al-Arnāʾūṭ : ṣaḥīḥ ; Zubayr ʿAlī Zaʾī : ṣaḥīḥ."
+ },
+ "d:1536": {
+  "ar": "ثَلاَثُ دَعَوَاتٍ مُسْتَجَابَاتٌ لاَ شَكَّ فِيهِنَّ دَعْوَةُ الْوَالِدِ وَدَعْوَةُ الْمُسَافِرِ وَدَعْوَةُ الْمَظْلُومِ",
+  "grade": "Hassan",
+  "gradeNote": "Degrés relevés dans le jeu de données ouvert : Al-Albani : ḥasan ; M. M. ʿAbd al-Ḥamīd : ḥasan ; Shuʿayb al-Arnāʾūṭ : ḥasan ; Zubayr ʿAlī Zaʾī : chaîne ḥasan."
  },
  "d:1541": {
   "ar": "اللَّهُمَّ إِنِّي أَعُوذُ بِكَ مِنَ الْهَمِّ وَالْحَزَنِ وَضَلْعِ الدَّيْنِ وَغَلَبَةِ الرِّجَالِ",
@@ -1095,6 +1135,16 @@ export const SOURCE_TEXTS: Record<string, { ar: string; grade: "Sahih" | "Hassan
   "ar": "اللَّهُمَّ إِنِّي أَعُوذُ بِكَ مِنْ فِتْنَةِ النَّارِ وَعَذَابِ النَّارِ وَمِنْ شَرِّ الْغِنَى وَالْفَقْرِ",
   "grade": "Sahih",
   "gradeNote": "Degrés relevés dans le jeu de données ouvert : Al-Albani : ṣaḥīḥ ; M. M. ʿAbd al-Ḥamīd : ṣaḥīḥ ; Shuʿayb al-Arnāʾūṭ : ṣaḥīḥ ; Zubayr ʿAlī Zaʾī : ṣaḥīḥ."
+ },
+ "d:1545": {
+  "ar": "اللَّهُمَّ إِنِّي أَعُوذُ بِكَ مِنْ زَوَالِ نِعْمَتِكَ وَتَحْوِيلِ عَافِيَتِكَ وَفُجَاءَةِ نِقْمَتِكَ وَجَمِيعِ سَخَطِكَ",
+  "grade": "Sahih",
+  "gradeNote": "Degrés relevés dans le jeu de données ouvert : Al-Albani : ṣaḥīḥ ; M. M. ʿAbd al-Ḥamīd : ṣaḥīḥ ; Shuʿayb al-Arnāʾūṭ : ṣaḥīḥ ; Zubayr ʿAlī Zaʾī : ṣaḥīḥ."
+ },
+ "d:1548": {
+  "ar": "اللَّهُمَّ إِنِّي أَعُوذُ بِكَ مِنَ الأَرْبَعِ مِنْ عِلْمٍ لاَ يَنْفَعُ وَمِنْ قَلْبٍ لاَ يَخْشَعُ وَمِنْ نَفْسٍ لاَ تَشْبَعُ وَمِنْ دُعَاءٍ لاَ يُسْمَعُ",
+  "grade": "Sahih",
+  "gradeNote": "Degrés relevés dans le jeu de données ouvert : Al-Albani : ṣaḥīḥ ; M. M. ʿAbd al-Ḥamīd : ṣaḥīḥ ; Shuʿayb al-Arnāʾūṭ : ṣaḥīḥ ; Zubayr ʿAlī Zaʾī : chaîne ḥasan."
  },
  "d:1550": {
   "ar": "اللَّهُمَّ إِنِّي أَعُوذُ بِكَ مِنْ شَرِّ مَا عَمِلْتُ وَمِنْ شَرِّ مَا لَمْ أَعْمَلْ",
@@ -1121,8 +1171,33 @@ export const SOURCE_TEXTS: Record<string, { ar: string; grade: "Sahih" | "Hassan
   "grade": "Hassan",
   "gradeNote": "Degrés relevés dans le jeu de données ouvert : Al-Albani : ḥasan ; M. M. ʿAbd al-Ḥamīd : ḥasan ; Zubayr ʿAlī Zaʾī : chaîne ḥasan."
  },
+ "d:3660": {
+  "ar": "نَضَّرَ اللَّهُ امْرَأً سَمِعَ مِنَّا حَدِيثًا فَحَفِظَهُ حَتَّى يُبَلِّغَهُ فَرُبَّ حَامِلِ فِقْهٍ إِلَى مَنْ هُوَ أَفْقَهُ مِنْهُ وَرُبَّ حَامِلِ فِقْهٍ لَيْسَ بِفَقِيهٍ",
+  "grade": "Sahih",
+  "gradeNote": "Degrés relevés dans le jeu de données ouvert : Al-Albani : ṣaḥīḥ ; M. M. ʿAbd al-Ḥamīd : ṣaḥīḥ ; Zubayr ʿAlī Zaʾī : chaîne ṣaḥīḥ."
+ },
  "d:3661": {
   "ar": "وَاللَّهِ لأَنْ يُهْدَى بِهُدَاكَ رَجْلٌ وَاحِدٌ خَيْرٌ لَكَ مِنْ حُمْرِ النَّعَمِ",
+  "grade": "Sahih",
+  "gradeNote": "Degrés relevés dans le jeu de données ouvert : Al-Albani : ṣaḥīḥ ; M. M. ʿAbd al-Ḥamīd : ṣaḥīḥ ; Shuʿayb al-Arnāʾūṭ : ṣaḥīḥ ; Zubayr ʿAlī Zaʾī : ṣaḥīḥ."
+ },
+ "d:3664": {
+  "ar": "مَنْ تَعَلَّمَ عِلْمًا مِمَّا يُبْتَغَى بِهِ وَجْهُ اللَّهِ عَزَّ وَجَلَّ لاَ يَتَعَلَّمُهُ إِلاَّ لِيُصِيبَ بِهِ عَرَضًا مِنَ الدُّنْيَا لَمْ يَجِدْ عَرْفَ الْجَنَّةِ يَوْمَ الْقِيَامَةِ",
+  "grade": "Sahih",
+  "gradeNote": "Degrés relevés dans le jeu de données ouvert : Al-Albani : ṣaḥīḥ ; M. M. ʿAbd al-Ḥamīd : ṣaḥīḥ ; Zubayr ʿAlī Zaʾī : chaîne ḥasan."
+ },
+ "d:3674": {
+  "ar": "لَعَنَ اللَّهُ الْخَمْرَ وَشَارِبَهَا وَسَاقِيَهَا وَبَائِعَهَا وَمُبْتَاعَهَا وَعَاصِرَهَا وَمُعْتَصِرَهَا وَحَامِلَهَا وَالْمَحْمُولَةَ إِلَيْهِ",
+  "grade": "Sahih",
+  "gradeNote": "Degrés relevés dans le jeu de données ouvert : Al-Albani : ṣaḥīḥ ; M. M. ʿAbd al-Ḥamīd : ṣaḥīḥ ; Shuʿayb al-Arnāʾūṭ : ḥasan ; Zubayr ʿAlī Zaʾī : chaîne ḥasan."
+ },
+ "d:3729": {
+  "ar": "اللَّهُمَّ بَارِكْ لَهُمْ فِيمَا رَزَقْتَهُمْ وَاغْفِرْ لَهُمْ وَارْحَمْهُمْ",
+  "grade": "Sahih",
+  "gradeNote": "Degrés relevés dans le jeu de données ouvert : Al-Albani : ṣaḥīḥ ; M. M. ʿAbd al-Ḥamīd : ṣaḥīḥ ; Shuʿayb al-Arnāʾūṭ : ṣaḥīḥ ; Zubayr ʿAlī Zaʾī : ṣaḥīḥ."
+ },
+ "d:3737": {
+  "ar": "فَإِنْ كَانَ مُفْطِرًا فَلْيَطْعَمْ وَإِنْ كَانَ صَائِمًا فَلْيَدْعُ",
   "grade": "Sahih",
   "gradeNote": "Degrés relevés dans le jeu de données ouvert : Al-Albani : ṣaḥīḥ ; M. M. ʿAbd al-Ḥamīd : ṣaḥīḥ ; Shuʿayb al-Arnāʾūṭ : ṣaḥīḥ ; Zubayr ʿAlī Zaʾī : ṣaḥīḥ."
  },
@@ -1131,8 +1206,28 @@ export const SOURCE_TEXTS: Record<string, { ar: string; grade: "Sahih" | "Hassan
   "grade": "Hassan",
   "gradeNote": "Degrés relevés dans le jeu de données ouvert : Al-Albani : ḥasan ; M. M. ʿAbd al-Ḥamīd : ḥasan ; Zubayr ʿAlī Zaʾī : chaîne ḥasan."
  },
+ "d:3767": {
+  "ar": "إِذَا أَكَلَ أَحَدُكُمْ فَلْيَذْكُرِ اسْمَ اللَّهِ تَعَالَى فَإِنْ نَسِيَ أَنْ يَذْكُرَ اسْمَ اللَّهِ تَعَالَى فِي أَوَّلِهِ فَلْيَقُلْ بِسْمِ اللَّهِ أَوَّلَهُ وَآخِرَهُ",
+  "grade": "Sahih",
+  "gradeNote": "Degrés relevés dans le jeu de données ouvert : Al-Albani : ṣaḥīḥ ; M. M. ʿAbd al-Ḥamīd : ṣaḥīḥ ; Shuʿayb al-Arnāʾūṭ : ṣaḥīḥ ; Zubayr ʿAlī Zaʾī : chaîne ṣaḥīḥ."
+ },
+ "d:3776": {
+  "ar": "إِذَا أَكَلَ أَحَدُكُمْ فَلْيَأْكُلْ بِيَمِينِهِ وَإِذَا شَرِبَ فَلْيَشْرَبْ بِيَمِينِهِ فَإِنَّ الشَّيْطَانَ يَأْكُلُ بِشِمَالِهِ وَيَشْرَبُ بِشِمَالِهِ",
+  "grade": "Sahih",
+  "gradeNote": "Degrés relevés dans le jeu de données ouvert : Al-Albani : ṣaḥīḥ ; M. M. ʿAbd al-Ḥamīd : ṣaḥīḥ ; Shuʿayb al-Arnāʾūṭ : ṣaḥīḥ ; Zubayr ʿAlī Zaʾī : ṣaḥīḥ."
+ },
  "d:3777": {
   "ar": "ادْنُ بُنَىَّ فَسَمِّ اللَّهَ وَكُلْ بِيَمِينِكَ وَكُلْ مِمَّا يَلِيكَ",
+  "grade": "Sahih",
+  "gradeNote": "Degrés relevés dans le jeu de données ouvert : Al-Albani : ṣaḥīḥ ; M. M. ʿAbd al-Ḥamīd : ṣaḥīḥ ; Shuʿayb al-Arnāʾūṭ : ṣaḥīḥ ; Zubayr ʿAlī Zaʾī : chaîne ṣaḥīḥ."
+ },
+ "d:3847": {
+  "ar": "إِذَا أَكَلَ أَحَدُكُمْ فَلاَ يَمْسَحَنَّ يَدَهُ بِالْمِنْدِيلِ حَتَّى يَلْعَقَهَا أَوْ يُلْعِقَهَا",
+  "grade": "Sahih",
+  "gradeNote": "Degrés relevés dans le jeu de données ouvert : Al-Albani : ṣaḥīḥ ; M. M. ʿAbd al-Ḥamīd : ṣaḥīḥ ; Shuʿayb al-Arnāʾūṭ : ṣaḥīḥ ; Zubayr ʿAlī Zaʾī : ṣaḥīḥ."
+ },
+ "d:3851": {
+  "ar": "الْحَمْدُ لِلَّهِ الَّذِي أَطْعَمَ وَسَقَى وَسَوَّغَهُ وَجَعَلَ لَهُ مَخْرَجًا",
   "grade": "Sahih",
   "gradeNote": "Degrés relevés dans le jeu de données ouvert : Al-Albani : ṣaḥīḥ ; M. M. ʿAbd al-Ḥamīd : ṣaḥīḥ ; Shuʿayb al-Arnāʾūṭ : ṣaḥīḥ ; Zubayr ʿAlī Zaʾī : chaîne ṣaḥīḥ."
  },
@@ -1140,6 +1235,16 @@ export const SOURCE_TEXTS: Record<string, { ar: string; grade: "Sahih" | "Hassan
   "ar": "أَفْطَرَ عِنْدَكُمُ الصَّائِمُونَ وَأَكَلَ طَعَامَكُمُ الأَبْرَارُ وَصَلَّتْ عَلَيْكُمُ الْمَلاَئِكَةُ",
   "grade": "Sahih",
   "gradeNote": "Degrés relevés dans le jeu de données ouvert : Al-Albani : ṣaḥīḥ ; M. M. ʿAbd al-Ḥamīd : ṣaḥīḥ ; Zubayr ʿAlī Zaʾī : ḥasan."
+ },
+ "d:3855": {
+  "ar": "تَدَاوَوْا فَإِنَّ اللَّهَ عَزَّ وَجَلَّ لَمْ يَضَعْ دَاءً إِلاَّ وَضَعَ لَهُ دَوَاءً غَيْرَ دَاءٍ وَاحِدٍ الْهَرَمُ",
+  "grade": "Sahih",
+  "gradeNote": "Degrés relevés dans le jeu de données ouvert : Al-Albani : ṣaḥīḥ ; M. M. ʿAbd al-Ḥamīd : ṣaḥīḥ ; Zubayr ʿAlī Zaʾī : chaîne ṣaḥīḥ."
+ },
+ "d:3886": {
+  "ar": "اعْرِضُوا عَلَىَّ رُقَاكُمْ لاَ بَأْسَ بِالرُّقَى مَا لَمْ تَكُنْ شِرْكًا",
+  "grade": "Sahih",
+  "gradeNote": "Degrés relevés dans le jeu de données ouvert : Al-Albani : ṣaḥīḥ ; M. M. ʿAbd al-Ḥamīd : ṣaḥīḥ ; Shuʿayb al-Arnāʾūṭ : ṣaḥīḥ ; Zubayr ʿAlī Zaʾī : ṣaḥīḥ."
  },
  "d:4608": {
   "ar": "أَلاَ هَلَكَ الْمُتَنَطِّعُونَ",
