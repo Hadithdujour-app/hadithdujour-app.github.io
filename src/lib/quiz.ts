@@ -1,0 +1,332 @@
+import type { Collection, Hadith, QChoice, QCloze, QFree, QOrder, Question, Skill } from "./types";
+
+// ───────── utilitaires ─────────
+
+/** Générateur pseudo-aléatoire déterministe (mulberry32) : mêmes questions pour un même jour/utilisateur. */
+export function rng(seedStr: string): () => number {
+  let h = 1779033703 ^ seedStr.length;
+  for (let i = 0; i < seedStr.length; i++) {
+    h = Math.imul(h ^ seedStr.charCodeAt(i), 3432918353);
+    h = (h << 13) | (h >>> 19);
+  }
+  let a = h >>> 0;
+  return () => {
+    a |= 0;
+    a = (a + 0x6d2b79f5) | 0;
+    let t = Math.imul(a ^ (a >>> 15), 1 | a);
+    t = (t + Math.imul(t ^ (t >>> 7), 61 | t)) ^ t;
+    return ((t ^ (t >>> 14)) >>> 0) / 4294967296;
+  };
+}
+
+export function shuffle<T>(arr: T[], r: () => number): T[] {
+  const a = [...arr];
+  for (let i = a.length - 1; i > 0; i--) {
+    const j = Math.floor(r() * (i + 1));
+    [a[i], a[j]] = [a[j], a[i]];
+  }
+  return a;
+}
+
+/** Mélange en garantissant que le résultat diffère de l'original quand c'est possible. */
+export function shuffleDifferent<T>(arr: T[], r: () => number): T[] {
+  if (arr.length < 2) return [...arr];
+  for (let i = 0; i < 8; i++) {
+    const s = shuffle(arr, r);
+    if (s.some((v, k) => v !== arr[k])) return s;
+  }
+  return [...arr.slice(1), arr[0]];
+}
+
+const PUNCT_EDGE = /^[^\p{L}\p{N}]+|[^\p{L}\p{N}]+$/gu;
+export const tokenize = (text: string) => text.trim().split(/ +/).filter(Boolean);
+export const coreOf = (token: string) => token.replace(PUNCT_EDGE, "");
+
+export function normalize(s: string): string {
+  return s
+    .toLowerCase()
+    .normalize("NFD")
+    .replace(/[̀-ͯ]/g, "")
+    .replace(/[’‘`]/g, "'")
+    .replace(/[^a-z0-9'\- ]/g, " ")
+    .replace(/\s+/g, " ")
+    .trim();
+}
+
+export const squash = (s: string) => s.replace(/ /g, " ").replace(/\s+/g, " ").trim();
+
+export function extractFr(h: Hadith, words = 9): string {
+  const t = tokenize(squash(h.french));
+  return t.slice(0, words).join(" ") + (t.length > words ? "…" : "");
+}
+
+export const COLLECTIONS: Collection[] = [
+  "Sahih Al-Bukhari",
+  "Sahih Muslim",
+  "Sunan Abu Dawud",
+  "Jami' At-Tirmidhi",
+  "Sunan An-Nasa'i",
+  "Sunan Ibn Majah",
+];
+
+export const SKILL_LABEL: Record<Skill, string> = {
+  sens: "Compréhension du sens",
+  vocabulaire: "Vocabulaire du hadith",
+  texte: "Mémorisation du texte",
+  source: "Source et référence",
+  application: "Mise en pratique",
+  memoire: "Mémorisation d'ensemble",
+};
+
+// ───────── briques de questions ─────────
+
+export function makeCloze(
+  id: string,
+  text: string,
+  blanks: string[],
+  mode: "bank" | "typed",
+  r: () => number,
+  distractorPool: string[],
+  extra: Partial<QCloze> = {},
+): QCloze {
+  const tokens = tokenize(text);
+  const used = new Set<number>();
+  for (const w of blanks) {
+    const i = tokens.findIndex((t, k) => !used.has(k) && coreOf(t).toLowerCase() === w.toLowerCase());
+    if (i >= 0) used.add(i);
+  }
+  const sortedIdx = Array.from(used).sort((a, b) => a - b);
+  const byIdx = new Map(sortedIdx.map((tokIdx, n) => [tokIdx, n]));
+  const sortedAnswers = sortedIdx.map((k) => coreOf(tokens[k]));
+  const finalParts: QCloze["parts"] = [];
+  tokens.forEach((t, k) => {
+    const sep = k > 0 ? " " : "";
+    if (byIdx.has(k)) {
+      const c = coreOf(t);
+      const start = t.indexOf(c);
+      finalParts.push(sep + t.slice(0, start), { blank: byIdx.get(k)! });
+      const trail = t.slice(start + c.length);
+      if (trail) finalParts.push(trail);
+    } else finalParts.push(sep + t);
+  });
+
+  let bank: string[] | undefined;
+  if (mode === "bank") {
+    const lower = new Set(sortedAnswers.map((a) => a.toLowerCase()));
+    const extras = shuffle(
+      distractorPool.filter((w) => w.length >= 4 && !lower.has(w.toLowerCase())),
+      r,
+    ).slice(0, 3);
+    bank = shuffle([...sortedAnswers, ...extras], r);
+  }
+  return {
+    id,
+    type: "cloze",
+    skill: "texte",
+    prompt: "Complète le hadith avec les mots manquants.",
+    explanation: "Relis le hadith complet ci-dessous pour fixer ces mots.",
+    parts: finalParts,
+    answers: sortedAnswers,
+    mode,
+    bank,
+    ...extra,
+  };
+}
+
+export function makeOrder(id: string, phrase: string, r: () => number, extra: Partial<QOrder> = {}): QOrder {
+  const solution = tokenize(squash(phrase));
+  return {
+    id,
+    type: "order",
+    skill: "texte",
+    prompt: "Remets les mots dans le bon ordre.",
+    explanation: "",
+    tokens: shuffleDifferent(solution, r),
+    solution,
+    ...extra,
+  };
+}
+
+export function wordPool(all: Hadith[], excludeId?: string): string[] {
+  const set = new Set<string>();
+  for (const h of all) {
+    if (h.id === excludeId) continue;
+    for (const t of tokenize(squash(h.french))) {
+      const c = coreOf(t);
+      if (c.length >= 4) set.add(c);
+    }
+  }
+  return Array.from(set);
+}
+
+function choice(
+  id: string,
+  type: QChoice["type"],
+  skill: Skill,
+  prompt: string,
+  correctText: string,
+  wrong: string[],
+  explanation: string,
+  r: () => number,
+  extra: Partial<QChoice> = {},
+): QChoice {
+  const options = shuffle([correctText, ...wrong], r);
+  return { id, type, skill, prompt, options, correct: options.indexOf(correctText), explanation, retry: true, ...extra };
+}
+
+function mcqFrom(id: string, skill: Skill, m: { q: string; options: string[]; correct: number; why: string }, r: () => number) {
+  const correctText = m.options[m.correct];
+  return choice(id, "mcq", skill, m.q, correctText, m.options.filter((_, i) => i !== m.correct), m.why, r);
+}
+
+export function tfQuestion(id: string, tf: { statement: string; answer: boolean; why: string }, skill: Skill = "sens"): QChoice {
+  return {
+    id,
+    type: "tf",
+    skill,
+    prompt: "Vrai ou faux ?",
+    context: tf.statement,
+    options: ["Vrai", "Faux"],
+    correct: tf.answer ? 0 : 1,
+    explanation: tf.why,
+    retry: true,
+  };
+}
+
+export function sourceQuestion(id: string, h: Hadith, r: () => number): QChoice {
+  const own = new Set(h.references.map((x) => x.collection));
+  const primary = h.references[0].collection;
+  const wrong = shuffle(COLLECTIONS.filter((c) => !own.has(c)), r).slice(0, 3);
+  const refs = h.references.map((x) => `${x.collection} n°${x.number}`).join(" ; ");
+  return choice(
+    id,
+    "source",
+    "source",
+    "Dans quel recueil ce hadith est-il rapporté ?",
+    primary,
+    wrong,
+    `Référence : ${refs}.`,
+    r,
+  );
+}
+
+export function recognitionQuestion(id: string, h: Hadith, all: Hadith[], r: () => number): QChoice {
+  const others = shuffle(
+    all.filter((x) => x.id !== h.id),
+    r,
+  )
+    .slice(0, 3)
+    .map((x) => extractFr(x));
+  return choice(
+    id,
+    "recognition",
+    "texte",
+    "Lequel de ces extraits correspond à ton hadith du jour ?",
+    extractFr(h),
+    others,
+    `Le début de ton hadith : « ${extractFr(h)} »`,
+    r,
+  );
+}
+
+// ───────── les 15 questions ─────────
+
+export function buildQuestions(h: Hadith, all: Hadith[], seed: string): Question[] {
+  const r = rng(`${seed}|${h.id}`);
+  const q = h.quiz;
+  const text = squash(h.french);
+  const pool = wordPool(all, h.id);
+  const id = (n: number) => `${h.id}#${n}`;
+
+  const list: Question[] = [
+    // 1–5 · compréhension générale
+    choice(id(1), "mcq", "sens", "Quel est le principal enseignement de ce hadith ?", q.gist, q.wrongGists, `L'enseignement principal : « ${q.gist} »`, r),
+    tfQuestion(id(2), q.trueFalse[0]),
+    mcqFrom(id(3), "sens", q.comprehension[0], r),
+    choice(
+      id(4),
+      "definition",
+      "vocabulaire",
+      `Que signifie « ${q.vocab[0].term} » dans ce hadith ?`,
+      q.vocab[0].definition,
+      [...q.vocab[0].wrong],
+      `« ${q.vocab[0].term} » : ${q.vocab[0].definition}.`,
+      r,
+    ),
+    tfQuestion(id(5), q.trueFalse[1]),
+    // 6–10 · mémorisation du texte et des mots importants
+    makeCloze(id(6), text, q.blanks[0], "bank", r, pool, { explanation: `Texte complet : « ${text} »` }),
+    makeOrder(id(7), q.order[0], r, { explanation: `Phrase : « ${squash(q.order[0])} »` }),
+    makeCloze(id(8), text, q.blanks[1], "bank", r, pool, { explanation: `Texte complet : « ${text} »` }),
+    sourceQuestion(id(9), h, r),
+    recognitionQuestion(id(10), h, all, r),
+    // 11–13 · approfondissement et application
+    choice(id(11), "situation", "application", q.situation.text, q.situation.options[q.situation.correct], q.situation.options.filter((_, i) => i !== q.situation.correct), q.situation.why, r),
+    mcqFrom(id(12), "application", q.comprehension[1], r),
+    {
+      id: id(13),
+      type: "free",
+      skill: "application",
+      prompt: "Avec tes propres mots, quel est l'enseignement de ce hadith et comment l'appliquer aujourd'hui ?",
+      explanation: "Compare avec la réponse proposée, puis dis honnêtement si tu as retrouvé l'idée essentielle.",
+      modelAnswer: q.freeAnswer,
+      keys: q.freeKeys,
+    } satisfies QFree,
+    // 14–15 · vérification globale
+    makeCloze(id(14), text, q.blanks[2], "typed", r, pool, {
+      skill: "memoire",
+      prompt: "Retrouve de mémoire les mots manquants (écris-les).",
+      explanation: `Texte complet : « ${text} »`,
+    }),
+    makeOrder(id(15), q.order[1], r, {
+      skill: "memoire",
+      prompt: "Reconstitue ce passage du hadith dans l'ordre.",
+      explanation: `Passage : « ${squash(q.order[1])} »`,
+    }),
+  ];
+
+  // Questions rédigées par un administrateur : elles remplacent la question à la même position.
+  for (const c of h.customQuestions ?? []) {
+    if (c.position >= 1 && c.position <= 15) list[c.position - 1] = { ...c.question, id: id(c.position) };
+  }
+  return list;
+}
+
+// ───────── vérifications ─────────
+
+export function checkCloze(q: QCloze, inputs: string[]): boolean[] {
+  return q.answers.map((a, i) => normalize(inputs[i] ?? "") === normalize(a));
+}
+
+export function checkOrder(q: QOrder, chosen: string[]): boolean {
+  return chosen.length === q.solution.length && chosen.every((t, i) => t === q.solution[i]);
+}
+
+export function freeKeyHits(q: QFree, text: string): string[] {
+  const n = normalize(text);
+  return q.keys.filter((k) => n.includes(normalize(k)));
+}
+
+// ───────── pour les jeux et révisions ─────────
+
+/** Découpe la traduction en segments pour le « puzzle du hadith ». */
+export function splitClauses(french: string): string[] {
+  const text = squash(french);
+  const raw = text.split(/(?<=[,.;:!?»])\s+/).filter(Boolean);
+  const merged: string[] = [];
+  for (const part of raw) {
+    if (merged.length && tokenize(part).length < 3) merged[merged.length - 1] += " " + part;
+    else merged.push(part);
+  }
+  if (merged.length >= 2) return merged;
+  const t = tokenize(text);
+  const size = Math.max(2, Math.ceil(t.length / 3));
+  const chunks: string[] = [];
+  for (let i = 0; i < t.length; i += size) chunks.push(t.slice(i, i + size).join(" "));
+  return chunks;
+}
+
+/** Choisit des mots à masquer, sans connaître les séries rédigées : pour la révision rapide. */
+export function pickBlanks(h: Hadith, which: 0 | 1 | 2 = 2): string[] {
+  return h.quiz.blanks[which];
+}

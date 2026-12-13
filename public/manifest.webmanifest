@@ -1,0 +1,12 @@
+{
+  "name": "NOUR – نور",
+  "short_name": "NOUR",
+  "description": "Un hadith par jour : le comprendre, le mémoriser, le mettre en pratique.",
+  "lang": "fr",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f7f3ea",
+  "theme_color": "#0f5a45",
+  "icons": [{ "src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable" }]
+}
