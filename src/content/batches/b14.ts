@@ -331,7 +331,7 @@ export const B14 = [
   h("b:6405", {
     t: "Cent « Subḥān Allāh wa bi-ḥamdih » effacent les péchés", th: ["Dhikr", "Pardon"], nr: AH,
     in: "Une formule courte avec une grande récompense.",
-    fr: "Celui qui dit « Subḥān Allāh wa bi-ḥamdih » cent fois par jour, ses péchés lui sont pardonnés, fussent-ils comme l'écume de la mer.",
+    fr: "Si quelqu'un dit cent fois par jour « Subḥān Allāh wa bi-ḥamdih », ses péchés lui sont pardonnés, fussent-ils comme l'écume de la mer.",
     ex: "Cette formule exalte Allah et Le loue. Régularité et sincérité sont la clé.",
     le: "Ajoute ce dhikr à ta routine.",
     eg: "Le réciter pendant le trajet.",

@@ -13,6 +13,7 @@ import { B11 } from "./b11";
 import { B12 } from "./b12";
 import { B13 } from "./b13";
 import { B14 } from "./b14";
+import { B15 } from "./b15";
 
 /** Tous les lots importés des recueils, dans l'ordre de rotation du hadith du jour. */
-export const BATCHES: Hadith[] = [...B01, ...B02, ...B03, ...B04, ...B05, ...B06, ...B07, ...B08, ...B09, ...B10, ...B11, ...B12, ...B13, ...B14];
+export const BATCHES: Hadith[] = [...B01, ...B02, ...B03, ...B04, ...B05, ...B06, ...B07, ...B08, ...B09, ...B10, ...B11, ...B12, ...B13, ...B14, ...B15];
