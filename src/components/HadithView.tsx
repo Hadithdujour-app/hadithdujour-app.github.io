@@ -1,5 +1,6 @@
 "use client";
 
+import { Glossed } from "./Glossed";
 import { useEffect, useState } from "react";
 import type { Hadith } from "@/lib/types";
 import { useNour } from "@/lib/store";
@@ -183,7 +184,7 @@ export function HadithText({ h }: { h: Hadith }) {
         {h.translit && data.settings.showTranslit && (
           <p className="mb-5 text-center text-[15px] italic leading-relaxed text-muted">{h.translit}</p>
         )}
-        <p className="text-center font-display text-[1.45rem] leading-snug text-ink md:text-[1.65rem]">{quoted(h.french)}</p>
+        <Glossed text={quoted(h.french)} className="text-center font-display text-[1.45rem] leading-snug text-ink md:text-[1.65rem]" />
         <div className="mt-6">
           <SourceBadges h={h} />
           <SourceLink h={h} />

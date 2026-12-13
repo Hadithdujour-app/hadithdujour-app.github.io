@@ -2,6 +2,7 @@
 import { useEffect, useMemo, useState } from "react";
 import { CORAN_QS, THEMES, VERSES, type CoranQ } from "@/content/coran";
 import { rng, shuffle } from "@/lib/quiz";
+import { Glossed } from "@/components/Glossed";
 import { cx } from "@/lib/utils";
 
 const KEY = "nour:coran";
@@ -26,7 +27,7 @@ function Verse({ r }: { r: string }) {
   return (
     <figure className="rounded-xl bg-gold/10 p-3 text-sm">
       <div dir="rtl" lang="ar" className="max-h-32 overflow-y-auto font-arabic text-xl leading-loose">{v.ar}</div>
-      <p className="mt-2 max-h-40 overflow-y-auto leading-relaxed">{v.fr}</p>
+      <Glossed text={v.fr} className="mt-2 max-h-40 overflow-y-auto leading-relaxed" />
       <figcaption className="mt-2 text-xs text-muted">
         Coran {r} · trad. Hamidullah ·{" "}
         <a className="underline" href={`https://quran.com/${s}/${a}?translations=31`} target="_blank" rel="noopener noreferrer">vérifier sur quran.com ↗</a>

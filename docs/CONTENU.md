@@ -69,3 +69,6 @@ Remplace l'onglet « Hadith » (le hadith du jour reste sur l'accueil). Regroupe
 - **Les bases de l'islam** (`/bases`, 51 questions, 3 niveaux) ;
 - **Le Coran par thèmes** (`/erudition/coran`, 55 questions : argent, amour, liberté, famille, Paradis, Enfer, savoir et patience).
 Chaque question du Coran s'appuie sur un verset dont l'arabe (textUthmani) et la traduction Hamidullah viennent de quran.com (`src/content/coran-verses.gen.ts`, notes de bas de page retirées) ; la bonne réponse est lue directement dans le verset. Le niveau 1 affiche le verset avant la question, le niveau 2 après. Les formulations et les mauvaises réponses sont de l'équipe : à faire relire par une personne de science.
+
+## Lexique (mots difficiles)
+`src/lib/glossary.ts` : ~90 mots du français (usuraire, gaspiller, débiteur, exhortation…) soulignés en pointillés dans la traduction des hadiths et des versets ; un appui affiche une définition d'une ligne (composant `Glossed`). Ce sont des définitions de vocabulaire, pas des explications religieuses. Pour ajouter un mot : une ligne dans `RAW`.
