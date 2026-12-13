@@ -1,4 +1,5 @@
 "use client";
+import { useSubScreen } from "@/lib/useSubScreen";
 
 import { useEffect, useMemo, useState } from "react";
 import Link from "next/link";
@@ -16,6 +17,7 @@ export default function Salle() {
   const { data, hadiths, day } = useNour();
   const [game, setGame] = useState<GameId | null>(null);
   const [round, setRound] = useState(0);
+  useSubScreen(game !== null, () => setGame(null));
   const discovered = useMemo(() => hadiths.filter((h) => data.progress[h.id]), [hadiths, data.progress]);
 
   if (discovered.length === 0)
@@ -31,7 +33,7 @@ export default function Salle() {
   if (game)
     return (
       <div>
-        <PageHeader title={GAMES.find((g) => g.id === game)!.title} back={{ href: "/salle", label: "Tous les jeux" }} />
+        <PageHeader title={GAMES.find((g) => g.id === game)!.title} back={{ label: "Tous les jeux", onClick: () => setGame(null) }} />
         <Play key={`${game}-${round}`} game={game} discovered={discovered} all={hadiths} seed={`${day}|${round}`} onAgain={() => setRound((r) => r + 1)} onExit={() => setGame(null)} />
       </div>
     );

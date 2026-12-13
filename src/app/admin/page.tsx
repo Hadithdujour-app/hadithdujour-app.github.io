@@ -1,4 +1,5 @@
 "use client";
+import { useSubScreen } from "@/lib/useSubScreen";
 
 import { useCallback, useEffect, useMemo, useState } from "react";
 import Link from "next/link";
@@ -52,6 +53,7 @@ export default function Admin() {
   const { user, isAdmin, ready, supabaseConfigured } = useNour();
   const [rows, setRows] = useState<Draft[]>([]);
   const [cur, setCur] = useState<Draft | null>(null);
+  useSubScreen(cur !== null, () => setCur(null));
   const [msg, setMsg] = useState<{ ok: boolean; t: string } | null>(null);
   const [busy, setBusy] = useState(false);
 
@@ -162,7 +164,7 @@ export default function Admin() {
     const p = parsed(cur);
     return (
       <div className="space-y-5">
-        <PageHeader title={cur.isNew ? "Nouveau hadith" : cur.h.title || cur.h.id} back={{ href: "/admin", label: "Tous les contenus" }}
+        <PageHeader title={cur.isNew ? "Nouveau hadith" : cur.h.title || cur.h.id} back={{ label: "Tous les contenus", onClick: () => setCur(null) }}
           right={<span className={cx("chip", cur.status === "published" && "chip-on")}>{label(cur.status)}</span>} />
         <div onClickCapture={() => msg && setMsg(null)} className="space-y-4">
           <Field label="Identifiant (slug)"><input className="input" disabled={!cur.isNew} value={cur.h.id} onChange={(e) => set({ id: e.target.value.toLowerCase() })} placeholder="ex. les-actes-valent-par-les-intentions" /></Field>

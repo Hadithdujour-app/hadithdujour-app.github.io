@@ -1,4 +1,5 @@
 "use client";
+import { useSubScreen } from "@/lib/useSubScreen";
 import { useEffect, useMemo, useState } from "react";
 import { CORAN_QS, THEMES, VERSES, type CoranQ } from "@/content/coran";
 import { rng, shuffle } from "@/lib/quiz";
@@ -44,6 +45,7 @@ export default function CoranQuiz() {
   const [picked, setPicked] = useState<number | null>(null);
   const [score, setScore] = useState(0);
   const [done, setDone] = useState(false);
+  useSubScreen(theme !== null, () => setTheme(null));
   useEffect(() => { setBest(loadBest()); }, []);
   const counts = useMemo(() => Object.fromEntries(THEMES.map((t) => [t.id, CORAN_QS.filter((q) => q.theme === t.id).length])), []);
 

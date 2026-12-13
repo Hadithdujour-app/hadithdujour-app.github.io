@@ -3,14 +3,18 @@ import type { ReactNode } from "react";
 import { Icon } from "./Icon";
 import { cx } from "@/lib/utils";
 
-export function PageHeader({ title, subtitle, back, right }: { title: string; subtitle?: string; back?: { href: string; label: string }; right?: ReactNode }) {
+export function PageHeader({ title, subtitle, back, right }: { title: string; subtitle?: string; back?: { href?: string; label: string; onClick?: () => void }; right?: ReactNode }) {
   return (
     <header className="mb-7 animate-rise">
-      {back && (
-        <Link href={back.href} className="mb-3 inline-flex items-center gap-1.5 text-sm text-muted hover:text-ink">
+      {back && (back.onClick ? (
+        <button type="button" onClick={back.onClick} className="mb-3 inline-flex items-center gap-1.5 text-sm text-muted hover:text-ink">
+          <Icon name="back" className="h-4 w-4" /> {back.label}
+        </button>
+      ) : (
+        <Link href={back.href ?? "/"} className="mb-3 inline-flex items-center gap-1.5 text-sm text-muted hover:text-ink">
           <Icon name="back" className="h-4 w-4" /> {back.label}
         </Link>
-      )}
+      ))}
       <div className="flex items-start justify-between gap-4">
         <div>
           <h1 className="h-display text-[2rem] leading-tight md:text-4xl">{title}</h1>

@@ -1,4 +1,5 @@
 "use client";
+import { useSubScreen } from "@/lib/useSubScreen";
 
 import { Suspense, useMemo, useState } from "react";
 import Link from "next/link";
@@ -19,6 +20,7 @@ function Inner() {
   const [quick, setQuick] = useState(false);
   const [idx, setIdx] = useState(0);
   const [done, setDone] = useState(0);
+  useSubScreen(queue !== null, () => setQueue(null));
   const seed = useMemo(() => `${day}|${user?.id ?? "local"}|${queue?.join(",") ?? ""}`, [day, user, queue]);
 
   const upcoming = Object.values(data.progress)
@@ -48,7 +50,7 @@ function Inner() {
     if (!h) return null;
     return (
       <div>
-        <PageHeader title={quick ? "Révision rapide" : "Mes révisions"} back={{ href: "/revisions", label: "Quitter" }} />
+        <PageHeader title={quick ? "Révision rapide" : "Mes révisions"} back={{ label: "Quitter", onClick: () => setQueue(null) }} />
         <ReviewCard
           key={h.id + idx}
           hadith={h}

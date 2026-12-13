@@ -1,4 +1,5 @@
 "use client";
+import { useSubScreen } from "@/lib/useSubScreen";
 import { useEffect, useMemo, useState } from "react";
 import { BASICS, LEVELS, type BasicQ, type Level } from "@/content/basics";
 import { rng, shuffle } from "@/lib/quiz";
@@ -33,6 +34,7 @@ export default function BasesQuiz() {
   const [score, setScore] = useState(0);
   const [done, setDone] = useState(false);
 
+  useSubScreen(level !== null, () => setLevel(null));
   useEffect(() => { setBest(loadBest()); }, []);
   const counts = useMemo(() => Object.fromEntries(LEVELS.map((l) => [l.level, BASICS.filter((b) => b.level === l.level).length])), []);
 
