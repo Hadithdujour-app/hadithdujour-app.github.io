@@ -6,8 +6,28 @@ export const SOURCE_TEXTS: Record<string, { ar: string; grade: "Sahih" | "Hassan
   "grade": "Sahih",
   "gradeNote": "Rapporté par al-Bukhari dans son Ṣaḥīḥ."
  },
+ "b:108": {
+  "ar": "مَنْ تَعَمَّدَ عَلَىَّ كَذِبًا فَلْيَتَبَوَّأْ مَقْعَدَهُ مِنَ النَّارِ",
+  "grade": "Sahih",
+  "gradeNote": "Rapporté par al-Bukhari dans son Ṣaḥīḥ."
+ },
  "b:1117": {
   "ar": "صَلِّ قَائِمًا، فَإِنْ لَمْ تَسْتَطِعْ فَقَاعِدًا، فَإِنْ لَمْ تَسْتَطِعْ فَعَلَى جَنْبٍ",
+  "grade": "Sahih",
+  "gradeNote": "Rapporté par al-Bukhari dans son Ṣaḥīḥ."
+ },
+ "b:1167": {
+  "ar": "إِذَا دَخَلَ أَحَدُكُمُ الْمَسْجِدَ فَلاَ يَجْلِسْ حَتَّى يُصَلِّيَ رَكْعَتَيْنِ",
+  "grade": "Sahih",
+  "gradeNote": "Rapporté par al-Bukhari dans son Ṣaḥīḥ."
+ },
+ "b:1187": {
+  "ar": "اجْعَلُوا فى بُيُوتِكُمْ مِنْ صَلاَتِكُمْ وَلاَ تَتَّخِذُوهَا قُبُورًا",
+  "grade": "Sahih",
+  "gradeNote": "Rapporté par al-Bukhari dans son Ṣaḥīḥ."
+ },
+ "b:1189": {
+  "ar": "لاَ تُشَدُّ الرِّحَالُ إِلاَّ إِلَى ثَلاَثَةِ مَسَاجِدَ الْمَسْجِدِ الْحَرَامِ، وَمَسْجِدِ الرَّسُولِ ﷺ وَمَسْجِدِ الأَقْصَى",
   "grade": "Sahih",
   "gradeNote": "Rapporté par al-Bukhari dans son Ṣaḥīḥ."
  },
@@ -26,8 +46,28 @@ export const SOURCE_TEXTS: Record<string, { ar: string; grade: "Sahih" | "Hassan
   "grade": "Sahih",
   "gradeNote": "Rapporté par al-Bukhari dans son Ṣaḥīḥ."
  },
+ "b:1240": {
+  "ar": "حَقُّ الْمُسْلِمِ عَلَى الْمُسْلِمِ خَمْسٌ رَدُّ السَّلاَمِ، وَعِيَادَةُ الْمَرِيضِ، وَاتِّبَاعُ الْجَنَائِزِ، وَإِجَابَةُ الدَّعْوَةِ، وَتَشْمِيتُ الْعَاطِسِ",
+  "grade": "Sahih",
+  "gradeNote": "Rapporté par al-Bukhari dans son Ṣaḥīḥ."
+ },
+ "b:1248": {
+  "ar": "مَا مِنَ النَّاسِ مِنْ مُسْلِمٍ يُتَوَفَّى لَهُ ثَلاَثٌ لَمْ يَبْلُغُوا الْحِنْثَ، إِلاَّ أَدْخَلَهُ اللَّهُ الْجَنَّةَ بِفَضْلِ رَحْمَتِهِ إِيَّاهُمْ",
+  "grade": "Sahih",
+  "gradeNote": "Rapporté par al-Bukhari dans son Ṣaḥīḥ."
+ },
  "b:1302": {
   "ar": "الصَّبْرُ عِنْدَ الصَّدْمَةِ الأُولَى",
+  "grade": "Sahih",
+  "gradeNote": "Rapporté par al-Bukhari dans son Ṣaḥīḥ."
+ },
+ "b:1315": {
+  "ar": "أَسْرِعُوا بِالْجِنَازَةِ، فَإِنْ تَكُ صَالِحَةً فَخَيْرٌ تُقَدِّمُونَهَا {إِلَيْهِ}، وَإِنْ يَكُ سِوَى ذَلِكَ فَشَرٌّ تَضَعُونَهُ عَنْ رِقَابِكُمْ",
+  "grade": "Sahih",
+  "gradeNote": "Rapporté par al-Bukhari dans son Ṣaḥīḥ."
+ },
+ "b:1393": {
+  "ar": "لاَ تَسُبُّوا الأَمْوَاتَ فَإِنَّهُمْ قَدْ أَفْضَوْا إِلَى مَا قَدَّمُوا",
   "grade": "Sahih",
   "gradeNote": "Rapporté par al-Bukhari dans son Ṣaḥīḥ."
  },
@@ -51,6 +91,11 @@ export const SOURCE_TEXTS: Record<string, { ar: string; grade: "Sahih" | "Hassan
   "grade": "Sahih",
   "gradeNote": "Rapporté par al-Bukhari dans son Ṣaḥīḥ."
  },
+ "b:1442": {
+  "ar": "مَا مِنْ يَوْمٍ يُصْبِحُ الْعِبَادُ فِيهِ إِلاَّ مَلَكَانِ يَنْزِلاَنِ فَيَقُولُ أَحَدُهُمَا اللَّهُمَّ أَعْطِ مُنْفِقًا خَلَفًا، وَيَقُولُ الآخَرُ اللَّهُمَّ أَعْطِ مُمْسِكًا تَلَفًا",
+  "grade": "Sahih",
+  "gradeNote": "Rapporté par al-Bukhari dans son Ṣaḥīḥ."
+ },
  "b:1476": {
   "ar": "لَيْسَ الْمِسْكِينُ الَّذِي تَرُدُّهُ الأُكْلَةُ وَالأُكْلَتَانِ، وَلَكِنِ الْمِسْكِينُ الَّذِي لَيْسَ لَهُ غِنًى وَيَسْتَحْيِي أَوْ لاَ يَسْأَلُ النَّاسَ إِلْحَافًا",
   "grade": "Sahih",
@@ -61,13 +106,33 @@ export const SOURCE_TEXTS: Record<string, { ar: string; grade: "Sahih" | "Hassan
   "grade": "Sahih",
   "gradeNote": "Rapporté par al-Bukhari dans son Ṣaḥīḥ."
  },
+ "b:1521": {
+  "ar": "مَنْ حَجَّ لِلَّهِ فَلَمْ يَرْفُثْ وَلَمْ يَفْسُقْ رَجَعَ كَيَوْمِ وَلَدَتْهُ أُمُّهُ",
+  "grade": "Sahih",
+  "gradeNote": "Rapporté par al-Bukhari dans son Ṣaḥīḥ."
+ },
  "b:16": {
   "ar": "ثَلاَثٌ مَنْ كُنَّ فِيهِ وَجَدَ حَلاَوَةَ الإِيمَانِ أَنْ يَكُونَ اللَّهُ وَرَسُولُهُ أَحَبَّ إِلَيْهِ مِمَّا سِوَاهُمَا، وَأَنْ يُحِبَّ الْمَرْءَ لاَ يُحِبُّهُ إِلاَّ لِلَّهِ، وَأَنْ يَكْرَهَ أَنْ يَعُودَ فِي الْكُفْرِ كَمَا يَكْرَهُ أَنْ يُقْذَفَ فِي النَّارِ",
   "grade": "Sahih",
   "gradeNote": "Rapporté par al-Bukhari dans son Ṣaḥīḥ."
  },
+ "b:1773": {
+  "ar": "الْعُمْرَةُ إِلَى الْعُمْرَةِ كَفَّارَةٌ لِمَا بَيْنَهُمَا، وَالْحَجُّ الْمَبْرُورُ لَيْسَ لَهُ جَزَاءٌ إِلاَّ الْجَنَّةُ",
+  "grade": "Sahih",
+  "gradeNote": "Rapporté par al-Bukhari dans son Ṣaḥīḥ."
+ },
+ "b:1804": {
+  "ar": "السَّفَرُ قِطْعَةٌ مِنَ الْعَذَابِ، يَمْنَعُ أَحَدَكُمْ طَعَامَهُ وَشَرَابَهُ وَنَوْمَهُ، فَإِذَا قَضَى نَهْمَتَهُ فَلْيُعَجِّلْ إِلَى أَهْلِهِ",
+  "grade": "Sahih",
+  "gradeNote": "Rapporté par al-Bukhari dans son Ṣaḥīḥ."
+ },
  "b:1898": {
   "ar": "إِذَا جَاءَ رَمَضَانُ فُتِحَتْ أَبْوَابُ الْجَنَّةِ",
+  "grade": "Sahih",
+  "gradeNote": "Rapporté par al-Bukhari dans son Ṣaḥīḥ."
+ },
+ "b:1903": {
+  "ar": "مَنْ لَمْ يَدَعْ قَوْلَ الزُّورِ وَالْعَمَلَ بِهِ فَلَيْسَ لِلَّهِ حَاجَةٌ فِي أَنْ يَدَعَ طَعَامَهُ وَشَرَابَهُ",
   "grade": "Sahih",
   "gradeNote": "Rapporté par al-Bukhari dans son Ṣaḥīḥ."
  },
@@ -86,6 +151,16 @@ export const SOURCE_TEXTS: Record<string, { ar: string; grade: "Sahih" | "Hassan
   "grade": "Sahih",
   "gradeNote": "Rapporté par al-Bukhari dans son Ṣaḥīḥ."
  },
+ "b:2008": {
+  "ar": "مَنْ قَامَهُ إِيمَانًا وَاحْتِسَابًا غُفِرَ لَهُ مَا تَقَدَّمَ مِنْ ذَنْبِهِ",
+  "grade": "Sahih",
+  "gradeNote": "Rapporté par al-Bukhari dans son Ṣaḥīḥ."
+ },
+ "b:2017": {
+  "ar": "تَحَرَّوْا لَيْلَةَ الْقَدْرِ فِي الْوِتْرِ مِنَ الْعَشْرِ الأَوَاخِرِ مِنْ رَمَضَانَ",
+  "grade": "Sahih",
+  "gradeNote": "Rapporté par al-Bukhari dans son Ṣaḥīḥ."
+ },
  "b:2051": {
   "ar": "الْحَلاَلُ بَيِّنٌ، وَالْحَرَامُ بَيِّنٌ وَبَيْنَهُمَا أُمُورٌ مُشْتَبِهَةٌ، فَمَنْ تَرَكَ مَا شُبِّهَ عَلَيْهِ مِنَ الإِثْمِ كَانَ لِمَا اسْتَبَانَ أَتْرَكَ، وَمَنِ اجْتَرَأَ عَلَى مَا يَشُكُّ فِيهِ مِنَ الإِثْمِ أَوْشَكَ أَنْ يُوَاقِعَ مَا اسْتَبَانَ، وَالْمَعَاصِي حِمَى اللَّهِ، مَنْ يَرْتَعْ حَوْلَ الْحِمَى يُوشِكْ أَنْ يُوَاقِعَهُ",
   "grade": "Sahih",
@@ -96,6 +171,11 @@ export const SOURCE_TEXTS: Record<string, { ar: string; grade: "Sahih" | "Hassan
   "grade": "Sahih",
   "gradeNote": "Rapporté par al-Bukhari dans son Ṣaḥīḥ."
  },
+ "b:2072": {
+  "ar": "مَا أَكَلَ أَحَدٌ طَعَامًا قَطُّ خَيْرًا مِنْ أَنْ يَأْكُلَ مِنْ عَمَلِ يَدِهِ، وَإِنَّ نَبِيَّ اللَّهِ دَاوُدَ ـ عَلَيْهِ السَّلاَمُ ـ كَانَ يَأْكُلُ مِنْ عَمَلِ يَدِهِ",
+  "grade": "Sahih",
+  "gradeNote": "Rapporté par al-Bukhari dans son Ṣaḥīḥ."
+ },
  "b:2074": {
   "ar": "لأَنْ يَحْتَطِبَ أَحَدُكُمْ حُزْمَةً عَلَى ظَهْرِهِ خَيْرٌ مِنْ أَنْ يَسْأَلَ أَحَدًا، فَيُعْطِيَهُ أَوْ يَمْنَعَهُ",
   "grade": "Sahih",
@@ -103,6 +183,36 @@ export const SOURCE_TEXTS: Record<string, { ar: string; grade: "Sahih" | "Hassan
  },
  "b:2076": {
   "ar": "رَحِمَ اللَّهُ رَجُلاً سَمْحًا إِذَا بَاعَ، وَإِذَا اشْتَرَى، وَإِذَا اقْتَضَى",
+  "grade": "Sahih",
+  "gradeNote": "Rapporté par al-Bukhari dans son Ṣaḥīḥ."
+ },
+ "b:2078": {
+  "ar": "كَانَ تَاجِرٌ يُدَايِنُ النَّاسَ، فَإِذَا رَأَى مُعْسِرًا قَالَ لِفِتْيَانِهِ تَجَاوَزُوا عَنْهُ، لَعَلَّ اللَّهَ أَنْ يَتَجَاوَزَ عَنَّا، فَتَجَاوَزَ اللَّهُ عَنْهُ",
+  "grade": "Sahih",
+  "gradeNote": "Rapporté par al-Bukhari dans son Ṣaḥīḥ."
+ },
+ "b:2087": {
+  "ar": "الْحَلِفُ مُنَفِّقَةٌ لِلسِّلْعَةِ مُمْحِقَةٌ لِلْبَرَكَةِ",
+  "grade": "Sahih",
+  "gradeNote": "Rapporté par al-Bukhari dans son Ṣaḥīḥ."
+ },
+ "b:2108": {
+  "ar": "الْبَيِّعَانِ بِالْخِيَارِ مَا لَمْ يَفْتَرِقَا",
+  "grade": "Sahih",
+  "gradeNote": "Rapporté par al-Bukhari dans son Ṣaḥīḥ."
+ },
+ "b:2128": {
+  "ar": "كِيلُوا طَعَامَكُمْ يُبَارَكْ لَكُمْ",
+  "grade": "Sahih",
+  "gradeNote": "Rapporté par al-Bukhari dans son Ṣaḥīḥ."
+ },
+ "b:2287": {
+  "ar": "مَطْلُ الْغَنِيِّ ظُلْمٌ، فَإِذَا أُتْبِعَ أَحَدُكُمْ عَلَى مَلِيٍّ فَلْيَتْبَعْ",
+  "grade": "Sahih",
+  "gradeNote": "Rapporté par al-Bukhari dans son Ṣaḥīḥ."
+ },
+ "b:2320": {
+  "ar": "مَا مِنْ مُسْلِمٍ يَغْرِسُ غَرْسًا، أَوْ يَزْرَعُ زَرْعًا، فَيَأْكُلُ مِنْهُ طَيْرٌ أَوْ إِنْسَانٌ أَوْ بَهِيمَةٌ، إِلاَّ كَانَ لَهُ بِهِ صَدَقَةٌ",
   "grade": "Sahih",
   "gradeNote": "Rapporté par al-Bukhari dans son Ṣaḥīḥ."
  },
@@ -193,6 +303,11 @@ export const SOURCE_TEXTS: Record<string, { ar: string; grade: "Sahih" | "Hassan
  },
  "b:444": {
   "ar": "إِذَا دَخَلَ أَحَدُكُمُ الْمَسْجِدَ فَلْيَرْكَعْ رَكْعَتَيْنِ قَبْلَ أَنْ يَجْلِسَ",
+  "grade": "Sahih",
+  "gradeNote": "Rapporté par al-Bukhari dans son Ṣaḥīḥ."
+ },
+ "b:445": {
+  "ar": "الْمَلاَئِكَةُ تُصَلِّي عَلَى أَحَدِكُمْ مَا دَامَ فِي مُصَلاَّهُ الَّذِي صَلَّى فِيهِ، مَا لَمْ يُحْدِثْ، تَقُولُ اللَّهُمَّ اغْفِرْ لَهُ اللَّهُمَّ ارْحَمْهُ",
   "grade": "Sahih",
   "gradeNote": "Rapporté par al-Bukhari dans son Ṣaḥīḥ."
  },
@@ -381,6 +496,11 @@ export const SOURCE_TEXTS: Record<string, { ar: string; grade: "Sahih" | "Hassan
   "grade": "Sahih",
   "gradeNote": "Rapporté par al-Bukhari dans son Ṣaḥīḥ."
  },
+ "b:636": {
+  "ar": "إِذَا سَمِعْتُمُ الإِقَامَةَ فَامْشُوا إِلَى الصَّلاَةِ، وَعَلَيْكُمْ بِالسَّكِينَةِ وَالْوَقَارِ وَلاَ تُسْرِعُوا، فَمَا أَدْرَكْتُمْ فَصَلُّوا وَمَا فَاتَكُمْ فَأَتِمُّوا",
+  "grade": "Sahih",
+  "gradeNote": "Rapporté par al-Bukhari dans son Ṣaḥīḥ."
+ },
  "b:6407": {
   "ar": "مَثَلُ الَّذِي يَذْكُرُ رَبَّهُ وَالَّذِي لاَ يَذْكُرُ مَثَلُ الْحَىِّ وَالْمَيِّتِ",
   "grade": "Sahih",
@@ -418,6 +538,11 @@ export const SOURCE_TEXTS: Record<string, { ar: string; grade: "Sahih" | "Hassan
  },
  "b:645": {
   "ar": "صَلاَةُ الْجَمَاعَةِ تَفْضُلُ صَلاَةَ الْفَذِّ بِسَبْعٍ وَعِشْرِينَ دَرَجَةً",
+  "grade": "Sahih",
+  "gradeNote": "Rapporté par al-Bukhari dans son Ṣaḥīḥ."
+ },
+ "b:646": {
+  "ar": "صَلاَةُ الْجَمَاعَةِ تَفْضُلُ صَلاَةَ الْفَذِّ بِخَمْسٍ وَعِشْرِينَ دَرَجَةً",
   "grade": "Sahih",
   "gradeNote": "Rapporté par al-Bukhari dans son Ṣaḥīḥ."
  },
@@ -481,6 +606,11 @@ export const SOURCE_TEXTS: Record<string, { ar: string; grade: "Sahih" | "Hassan
   "grade": "Sahih",
   "gradeNote": "Rapporté par al-Bukhari dans son Ṣaḥīḥ."
  },
+ "b:717": {
+  "ar": "لَتُسَوُّنَّ صُفُوفَكُمْ أَوْ لَيُخَالِفَنَّ اللَّهُ بَيْنَ وُجُوهِكُمْ",
+  "grade": "Sahih",
+  "gradeNote": "Rapporté par al-Bukhari dans son Ṣaḥīḥ."
+ },
  "b:7179": {
   "ar": "إِنْ شَرَّ النَّاسِ ذُو الْوَجْهَيْنِ، الَّذِي يَأْتِي هَؤُلاَءِ بِوَجْهٍ وَهَؤُلاَءِ بِوَجْهٍ",
   "grade": "Sahih",
@@ -506,6 +636,11 @@ export const SOURCE_TEXTS: Record<string, { ar: string; grade: "Sahih" | "Hassan
   "grade": "Sahih",
   "gradeNote": "Rapporté par al-Bukhari dans son Ṣaḥīḥ."
  },
+ "b:781": {
+  "ar": "إِذَا قَالَ أَحَدُكُمْ آمِينَ. وَقَالَتِ الْمَلاَئِكَةُ فِي السَّمَاءِ آمِينَ. فَوَافَقَتْ إِحْدَاهُمَا الأُخْرَى، غُفِرَ لَهُ مَا تَقَدَّمَ مِنْ ذَنْبِهِ",
+  "grade": "Sahih",
+  "gradeNote": "Rapporté par al-Bukhari dans son Ṣaḥīḥ."
+ },
  "b:8": {
   "ar": "بُنِيَ الإِسْلاَمُ عَلَى خَمْسٍ شَهَادَةِ أَنْ لاَ إِلَهَ إِلاَّ اللَّهُ وَأَنَّ مُحَمَّدًا رَسُولُ اللَّهِ، وَإِقَامِ الصَّلاَةِ، وَإِيتَاءِ الزَّكَاةِ، وَالْحَجِّ، وَصَوْمِ رَمَضَانَ",
   "grade": "Sahih",
@@ -516,8 +651,18 @@ export const SOURCE_TEXTS: Record<string, { ar: string; grade: "Sahih" | "Hassan
   "grade": "Sahih",
   "gradeNote": "Rapporté par al-Bukhari dans son Ṣaḥīḥ."
  },
+ "b:898": {
+  "ar": "لِلَّهِ تَعَالَى عَلَى كُلِّ مُسْلِمٍ حَقٌّ أَنْ يَغْتَسِلَ فِي كُلِّ سَبْعَةِ أَيَّامٍ يَوْمًا",
+  "grade": "Sahih",
+  "gradeNote": "Rapporté par al-Bukhari dans son Ṣaḥīḥ."
+ },
  "b:9": {
   "ar": "الإِيمَانُ بِضْعٌ وَسِتُّونَ شُعْبَةً، وَالْحَيَاءُ شُعْبَةٌ مِنَ الإِيمَانِ",
+  "grade": "Sahih",
+  "gradeNote": "Rapporté par al-Bukhari dans son Ṣaḥīḥ."
+ },
+ "b:907": {
+  "ar": "مَنِ اغْبَرَّتْ قَدَمَاهُ فِي سَبِيلِ اللَّهِ حَرَّمَهُ اللَّهُ عَلَى النَّارِ",
   "grade": "Sahih",
   "gradeNote": "Rapporté par al-Bukhari dans son Ṣaḥīḥ."
  },
