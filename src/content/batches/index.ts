@@ -6,6 +6,7 @@ import { B04 } from "./b04";
 import { B05 } from "./b05";
 import { B06 } from "./b06";
 import { B07 } from "./b07";
+import { B08 } from "./b08";
 
 /** Tous les lots importés des recueils, dans l'ordre de rotation du hadith du jour. */
-export const BATCHES: Hadith[] = [...B01, ...B02, ...B03, ...B04, ...B05, ...B06, ...B07];
+export const BATCHES: Hadith[] = [...B01, ...B02, ...B03, ...B04, ...B05, ...B06, ...B07, ...B08];

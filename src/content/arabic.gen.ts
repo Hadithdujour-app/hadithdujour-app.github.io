@@ -561,6 +561,16 @@ export const SOURCE_TEXTS: Record<string, { ar: string; grade: "Sahih" | "Hassan
   "grade": "Sahih",
   "gradeNote": "Degrés relevés dans le jeu de données ouvert : Ahmad Muhammad Shakir : ṣaḥīḥ ; Al-Albani : ṣaḥīḥ ; Zubayr ʿAlī Zaʾī : chaîne ṣaḥīḥ."
  },
+ "t:1959": {
+  "ar": "إِذَا حَدَّثَ الرَّجُلُ الْحَدِيثَ ثُمَّ الْتَفَتَ فَهِيَ أَمَانَةٌ",
+  "grade": "Sahih",
+  "gradeNote": "Degrés relevés dans le jeu de données ouvert : Ahmad Muhammad Shakir : ḥasan ; Al-Albani : ṣaḥīḥ ; Bashar Awad Maarouf : ḥasan ; Zubayr ʿAlī Zaʾī : chaîne ḥasan."
+ },
+ "t:1964": {
+  "ar": "الْمُؤْمِنُ غِرٌّ كَرِيمٌ وَالْفَاجِرُ خِبٌّ لَئِيمٌ",
+  "grade": "Hassan",
+  "gradeNote": "Degrés relevés dans le jeu de données ouvert : Ahmad Muhammad Shakir : ḥasan ; Al-Albani : ḥasan ; Zubayr ʿAlī Zaʾī : ḍaʿīf."
+ },
  "t:1970": {
   "ar": "كُلُّ مَعْرُوفٍ صَدَقَةٌ وَإِنَّ مِنَ الْمَعْرُوفِ أَنْ تَلْقَى أَخَاكَ بِوَجْهٍ طَلْقٍ وَأَنْ تُفْرِغَ مِنْ دَلْوِكَ فِي إِنَاءِ أَخِيكَ",
   "grade": "Sahih",
@@ -591,6 +601,11 @@ export const SOURCE_TEXTS: Record<string, { ar: string; grade: "Sahih" | "Hassan
   "grade": "Sahih",
   "gradeNote": "Degrés relevés dans le jeu de données ouvert : Ahmad Muhammad Shakir : ṣaḥīḥ ; Al-Albani : ṣaḥīḥ ; Bashar Awad Maarouf : ḥasan ; Zubayr ʿAlī Zaʾī : ṣaḥīḥ."
  },
+ "t:2008": {
+  "ar": "مَنْ عَادَ مَرِيضًا أَوْ زَارَ أَخًا لَهُ فِي اللَّهِ نَادَاهُ مُنَادٍ أَنْ طِبْتَ وَطَابَ مَمْشَاكَ وَتَبَوَّأْتَ مِنَ الْجَنَّةِ مَنْزِلاً",
+  "grade": "Hassan",
+  "gradeNote": "Degrés relevés dans le jeu de données ouvert : Ahmad Muhammad Shakir : ḥasan ; Al-Albani : ḥasan ; Zubayr ʿAlī Zaʾī : ḍaʿīf."
+ },
  "t:2009": {
   "ar": "الْحَيَاءُ مِنَ الإِيمَانِ وَالإِيمَانُ فِي الْجَنَّةِ وَالْبَذَاءُ مِنَ الْجَفَاءِ وَالْجَفَاءُ فِي النَّارِ",
   "grade": "Sahih",
@@ -611,10 +626,25 @@ export const SOURCE_TEXTS: Record<string, { ar: string; grade: "Sahih" | "Hassan
   "grade": "Sahih",
   "gradeNote": "Degrés relevés dans le jeu de données ouvert : Ahmad Muhammad Shakir : ṣaḥīḥ ; Al-Albani : ṣaḥīḥ ; Bashar Awad Maarouf : ḥasan ; Zubayr ʿAlī Zaʾī : chaîne ṣaḥīḥ."
  },
+ "t:2080": {
+  "ar": "امْسَحْ بِيَمِينِكَ سَبْعَ مَرَّاتٍ وَقُلْ أَعُوذُ بِعِزَّةِ اللَّهِ وَقُوَّتِهِ مِنْ شَرِّ مَا أَجِدُ",
+  "grade": "Sahih",
+  "gradeNote": "Degrés relevés dans le jeu de données ouvert : Ahmad Muhammad Shakir : ṣaḥīḥ ; Al-Albani : ṣaḥīḥ ; Bashar Awad Maarouf : ḥasan ; Zubayr ʿAlī Zaʾī : ṣaḥīḥ."
+ },
  "t:2139": {
   "ar": "لاَ يَرُدُّ الْقَضَاءَ إِلاَّ الدُّعَاءُ وَلاَ يَزِيدُ فِي الْعُمُرِ إِلاَّ الْبِرُّ",
   "grade": "Hassan",
   "gradeNote": "Degrés relevés dans le jeu de données ouvert : Ahmad Muhammad Shakir : ḥasan ; Al-Albani : ḥasan ; Bashar Awad Maarouf : ḥasan ; Zubayr ʿAlī Zaʾī : ḍaʿīf."
+ },
+ "t:2142": {
+  "ar": "إِذَا أَرَادَ اللَّهُ بِعَبْدٍ خَيْرًا اسْتَعْمَلَهُ . فَقِيلَ كَيْفَ يَسْتَعْمِلُهُ يَا رَسُولَ اللَّهِ قَالَ يُوَفِّقُهُ لِعَمَلٍ صَالِحٍ قَبْلَ الْمَوْتِ",
+  "grade": "Sahih",
+  "gradeNote": "Degrés relevés dans le jeu de données ouvert : Ahmad Muhammad Shakir : ṣaḥīḥ ; Al-Albani : ṣaḥīḥ ; Bashar Awad Maarouf : ṣaḥīḥ ; Zubayr ʿAlī Zaʾī : ṣaḥīḥ."
+ },
+ "t:2166": {
+  "ar": "يَدُ اللَّهِ مَعَ الْجَمَاعَةِ",
+  "grade": "Sahih",
+  "gradeNote": "Degrés relevés dans le jeu de données ouvert : Ahmad Muhammad Shakir : ṣaḥīḥ ; Al-Albani : ṣaḥīḥ ; Zubayr ʿAlī Zaʾī : chaîne ṣaḥīḥ."
  },
  "t:2172": {
   "ar": "مَنْ رَأَى مُنْكَرًا فَلْيُنْكِرْهُ بِيَدِهِ وَمَنْ لَمْ يَسْتَطِعْ فَبِلِسَانِهِ وَمَنْ لَمْ يَسْتَطِعْ فَبِقَلْبِهِ وَذَلِكَ أَضْعَفُ الإِيمَانِ",
@@ -660,5 +690,100 @@ export const SOURCE_TEXTS: Record<string, { ar: string; grade: "Sahih" | "Hassan
   "ar": "الدُّنْيَا سِجْنُ الْمُؤْمِنِ وَجَنَّةُ الْكَافِرِ",
   "grade": "Sahih",
   "gradeNote": "Degrés relevés dans le jeu de données ouvert : Ahmad Muhammad Shakir : ṣaḥīḥ ; Al-Albani : ṣaḥīḥ ; Bashar Awad Maarouf : ḥasan ; Zubayr ʿAlī Zaʾī : ṣaḥīḥ."
+ },
+ "t:2336": {
+  "ar": "إِنَّ لِكُلِّ أُمَّةٍ فِتْنَةً وَفِتْنَةُ أُمَّتِي الْمَالُ",
+  "grade": "Sahih",
+  "gradeNote": "Degrés relevés dans le jeu de données ouvert : Ahmad Muhammad Shakir : ṣaḥīḥ ; Al-Albani : ṣaḥīḥ ; Bashar Awad Maarouf : ḥasan ; Zubayr ʿAlī Zaʾī : chaîne ṣaḥīḥ."
+ },
+ "t:2344": {
+  "ar": "لَوْ أَنَّكُمْ كُنْتُمْ تَوَكَّلُونَ عَلَى اللَّهِ حَقَّ تَوَكُّلِهِ لَرُزِقْتُمْ كَمَا تُرْزَقُ الطَّيْرُ تَغْدُو خِمَاصًا وَتَرُوحُ بِطَانًا",
+  "grade": "Sahih",
+  "gradeNote": "Degrés relevés dans le jeu de données ouvert : Ahmad Muhammad Shakir : ṣaḥīḥ ; Al-Albani : ṣaḥīḥ ; Bashar Awad Maarouf : ḥasan ; Zubayr ʿAlī Zaʾī : chaîne ḥasan."
+ },
+ "t:2348": {
+  "ar": "قَدْ أَفْلَحَ مَنْ أَسْلَمَ وَكَانَ رِزْقُهُ كَفَافًا وَقَنَّعَهُ اللَّهُ",
+  "grade": "Sahih",
+  "gradeNote": "Degrés relevés dans le jeu de données ouvert : Ahmad Muhammad Shakir : ṣaḥīḥ ; Al-Albani : ṣaḥīḥ ; Bashar Awad Maarouf : ḥasan ; Zubayr ʿAlī Zaʾī : ṣaḥīḥ."
+ },
+ "t:2378": {
+  "ar": "الرَّجُلُ عَلَى دِينِ خَلِيلِهِ فَلْيَنْظُرْ أَحَدُكُمْ مَنْ يُخَالِلُ",
+  "grade": "Hassan",
+  "gradeNote": "Degrés relevés dans le jeu de données ouvert : Ahmad Muhammad Shakir : ḥasan ; Al-Albani : ḥasan ; Bashar Awad Maarouf : ḥasan ; Zubayr ʿAlī Zaʾī : chaîne ḥasan."
+ },
+ "t:2388": {
+  "ar": "إِنَّ اللَّهَ يَقُولُ أَنَا عِنْدَ ظَنِّ عَبْدِي فِيَّ وَأَنَا مَعَهُ إِذَا دَعَانِي",
+  "grade": "Sahih",
+  "gradeNote": "Degrés relevés dans le jeu de données ouvert : Ahmad Muhammad Shakir : ṣaḥīḥ ; Al-Albani : ṣaḥīḥ ; Bashar Awad Maarouf : ḥasan ; Zubayr ʿAlī Zaʾī : ṣaḥīḥ."
+ },
+ "t:2389": {
+  "ar": "الْبِرُّ حُسْنُ الْخُلُقِ وَالإِثْمُ مَا حَاكَ فِي نَفْسِكَ وَكَرِهْتَ أَنْ يَطَّلِعَ عَلَيْهِ النَّاسُ",
+  "grade": "Sahih",
+  "gradeNote": "Degrés relevés dans le jeu de données ouvert : Ahmad Muhammad Shakir : ṣaḥīḥ ; Al-Albani : ṣaḥīḥ ; Bashar Awad Maarouf : ḥasan ; Zubayr ʿAlī Zaʾī : ṣaḥīḥ."
+ },
+ "t:2390": {
+  "ar": "قَالَ اللَّهُ عَزَّ وَجَلَّ الْمُتَحَابُّونَ فِي جَلاَلِي لَهُمْ مَنَابِرُ مِنْ نُورٍ يَغْبِطُهُمُ النَّبِيُّونَ وَالشُّهَدَاءُ",
+  "grade": "Sahih",
+  "gradeNote": "Degrés relevés dans le jeu de données ouvert : Ahmad Muhammad Shakir : ṣaḥīḥ ; Al-Albani : ṣaḥīḥ ; Bashar Awad Maarouf : ḥasan ; Zubayr ʿAlī Zaʾī : ṣaḥīḥ."
+ },
+ "t:2486": {
+  "ar": "الطَّاعِمُ الشَّاكِرُ بِمَنْزِلَةِ الصَّائِمِ الصَّابِرِ",
+  "grade": "Sahih",
+  "gradeNote": "Degrés relevés dans le jeu de données ouvert : Ahmad Muhammad Shakir : ṣaḥīḥ ; Al-Albani : ṣaḥīḥ ; Bashar Awad Maarouf : ḥasan ; Zubayr ʿAlī Zaʾī : chaîne ḥasan."
+ },
+ "t:2499": {
+  "ar": "كُلُّ ابْنِ آدَمَ خَطَّاءٌ وَخَيْرُ الْخَطَّائِينَ التَّوَّابُونَ",
+  "grade": "Hassan",
+  "gradeNote": "Degrés relevés dans le jeu de données ouvert : Ahmad Muhammad Shakir : ḥasan ; Al-Albani : ḥasan ; Zubayr ʿAlī Zaʾī : ḍaʿīf."
+ },
+ "t:2518": {
+  "ar": "دَعْ مَا يَرِيبُكَ إِلَى مَا لاَ يَرِيبُكَ فَإِنَّ الصِّدْقَ طُمَأْنِينَةٌ وَإِنَّ الْكَذِبَ رِيبَةٌ",
+  "grade": "Sahih",
+  "gradeNote": "Degrés relevés dans le jeu de données ouvert : Ahmad Muhammad Shakir : ṣaḥīḥ ; Al-Albani : ṣaḥīḥ ; Zubayr ʿAlī Zaʾī : chaîne ṣaḥīḥ."
+ },
+ "t:3370": {
+  "ar": "لَيْسَ شَيْءٌ أَكْرَمَ عَلَى اللَّهِ تَعَالَى مِنَ الدُّعَاءِ",
+  "grade": "Hassan",
+  "gradeNote": "Degrés relevés dans le jeu de données ouvert : Ahmad Muhammad Shakir : ḥasan ; Al-Albani : ḥasan ; Bashar Awad Maarouf : ḥasan ; Zubayr ʿAlī Zaʾī : ḍaʿīf."
+ },
+ "t:3382": {
+  "ar": "مَنْ سَرَّهُ أَنْ يَسْتَجِيبَ اللَّهُ لَهُ عِنْدَ الشَّدَائِدِ وَالْكُرَبِ فَلْيُكْثِرِ الدُّعَاءَ فِي الرَّخَاءِ",
+  "grade": "Hassan",
+  "gradeNote": "Degrés relevés dans le jeu de données ouvert : Ahmad Muhammad Shakir : ḥasan ; Al-Albani : ḥasan ; Zubayr ʿAlī Zaʾī : ḥasan."
+ },
+ "t:3383": {
+  "ar": "أَفْضَلُ الذِّكْرِ لاَ إِلَهَ إِلاَّ اللَّهُ وَأَفْضَلُ الدُّعَاءِ الْحَمْدُ لِلَّهِ",
+  "grade": "Hassan",
+  "gradeNote": "Degrés relevés dans le jeu de données ouvert : Ahmad Muhammad Shakir : ḥasan ; Al-Albani : ḥasan ; Bashar Awad Maarouf : ḥasan ; Zubayr ʿAlī Zaʾī : ḥasan."
+ },
+ "t:3463": {
+  "ar": "أَيَعْجِزُ أَحَدُكُمْ أَنْ يَكْسِبَ أَلْفَ حَسَنَةٍ . فَسَأَلَهُ سَائِلٌ مِنْ جُلَسَائِهِ كَيْفَ يَكْسِبُ أَحَدُنَا أَلْفَ حَسَنَةٍ قَالَ يُسَبِّحُ أَحَدُكُمْ مِائَةَ تَسْبِيحَةٍ تُكْتَبُ لَهُ أَلْفُ حَسَنَةٍ وَتُحَطُّ عَنْهُ أَلْفُ سَيِّئَةٍ",
+  "grade": "Sahih",
+  "gradeNote": "Degrés relevés dans le jeu de données ouvert : Ahmad Muhammad Shakir : ṣaḥīḥ ; Al-Albani : ṣaḥīḥ ; Bashar Awad Maarouf : ḥasan ; Zubayr ʿAlī Zaʾī : ṣaḥīḥ."
+ },
+ "t:3464": {
+  "ar": "مَنْ قَالَ سُبْحَانَ اللَّهِ الْعَظِيمِ وَبِحَمْدِهِ . غُرِسَتْ لَهُ نَخْلَةٌ فِي الْجَنَّةِ",
+  "grade": "Sahih",
+  "gradeNote": "Degrés relevés dans le jeu de données ouvert : Ahmad Muhammad Shakir : ṣaḥīḥ ; Al-Albani : ṣaḥīḥ ; Bashar Awad Maarouf : ḥasan ; Zubayr ʿAlī Zaʾī : ḍaʿīf."
+ },
+ "t:3466": {
+  "ar": "مَنْ قَالَ سُبْحَانَ اللَّهِ وَبِحَمْدِهِ مِائَةَ مَرَّةٍ غُفِرَتْ لَهُ ذُنُوبُهُ وَإِنْ كَانَتْ مِثْلَ زَبَدِ الْبَحْرِ",
+  "grade": "Sahih",
+  "gradeNote": "Degrés relevés dans le jeu de données ouvert : Ahmad Muhammad Shakir : ṣaḥīḥ ; Al-Albani : ṣaḥīḥ ; Bashar Awad Maarouf : ḥasan ; Zubayr ʿAlī Zaʾī : ṣaḥīḥ."
+ },
+ "t:3479": {
+  "ar": "ادْعُوا اللَّهَ وَأَنْتُمْ مُوقِنُونَ بِالإِجَابَةِ وَاعْلَمُوا أَنَّ اللَّهَ لاَ يَسْتَجِيبُ دُعَاءً مِنْ قَلْبٍ غَافِلٍ لاَهٍ",
+  "grade": "Hassan",
+  "gradeNote": "Degrés relevés dans le jeu de données ouvert : Ahmad Muhammad Shakir : ḥasan ; Al-Albani : ḥasan ; Zubayr ʿAlī Zaʾī : ḍaʿīf."
+ },
+ "t:3489": {
+  "ar": "اللَّهُمَّ إِنِّي أَسْأَلُكَ الْهُدَى وَالتُّقَى وَالْعَفَافَ وَالْغِنَى",
+  "grade": "Sahih",
+  "gradeNote": "Degrés relevés dans le jeu de données ouvert : Ahmad Muhammad Shakir : ṣaḥīḥ ; Al-Albani : ṣaḥīḥ ; Bashar Awad Maarouf : ḥasan ; Zubayr ʿAlī Zaʾī : ṣaḥīḥ."
+ },
+ "t:3537": {
+  "ar": "إِنَّ اللَّهَ يَقْبَلُ تَوْبَةَ الْعَبْدِ مَا لَمْ يُغَرْغِرْ",
+  "grade": "Hassan",
+  "gradeNote": "Degrés relevés dans le jeu de données ouvert : Ahmad Muhammad Shakir : ḥasan ; Al-Albani : ḥasan ; Bashar Awad Maarouf : ḥasan ; Zubayr ʿAlī Zaʾī : ḥasan."
  }
 };
