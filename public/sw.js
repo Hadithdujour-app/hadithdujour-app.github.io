@@ -1,8 +1,8 @@
-/* Service worker NOUR — mode hors ligne + notifications.
+/* Service worker Hadith du jour — mode hors ligne + notifications.
  * - pages : réseau d'abord (contenu à jour), cache en secours
  * - fichiers versionnés (/_next/static, polices) : cache d'abord
  * - Supabase et autres domaines : jamais interceptés (l'application gère elle-même la file de sauvegarde) */
-const CACHE = "nour-v1";
+const CACHE = "nour-v2";
 
 self.addEventListener("install", () => self.skipWaiting());
 self.addEventListener("activate", (e) =>
@@ -57,7 +57,7 @@ self.addEventListener("message", (event) => {
 });
 
 self.addEventListener("push", (event) => {
-  let payload = { title: "NOUR", body: "Ton hadith du jour t'attend.", url: self.registration.scope };
+  let payload = { title: "Hadith du jour", body: "Ton hadith du jour t'attend.", url: self.registration.scope };
   try { if (event.data) payload = { ...payload, ...event.data.json() }; } catch (_) {}
   event.waitUntil(
     self.registration.showNotification(payload.title, {

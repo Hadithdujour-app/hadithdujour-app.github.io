@@ -1,1 +1,14 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><rect width="512" height="512" rx="112" fill="#0f5a45"/><path d="M118 440V240c0-100 62-160 138-184 76 24 138 84 138 184v200z" fill="none" stroke="#d9b45a" stroke-width="10"/><path d="M256 170l24 48 52-1-31 42 31 42-52-1-24 48-24-48-52 1 31-42-31-42 52 1z" fill="#d9b45a"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#14745a"/><stop offset="1" stop-color="#0a3d2f"/></linearGradient>
+    <radialGradient id="sun" cx="50%" cy="50%" r="50%"><stop offset="0" stop-color="#f6dd8f"/><stop offset="1" stop-color="#d9b45a"/></radialGradient>
+  </defs>
+  <rect width="512" height="512" rx="112" fill="url(#bg)"/>
+  <g stroke="#e9cf84" stroke-width="12" stroke-linecap="round" opacity=".9">
+    <path d="M256 78v34M130 130l24 24M382 130l-24 24M84 234h34M394 234h34"/>
+  </g>
+  <circle cx="256" cy="214" r="66" fill="url(#sun)"/>
+  <path d="M256 322c-46-30-104-34-148-18v100c44-14 102-10 148 18 46-28 104-32 148-18V304c-44-16-102-12-148 18z" fill="#f7efd6"/>
+  <path d="M256 322v100" stroke="#0f5a45" stroke-width="8" stroke-linecap="round"/>
+  <path d="M132 340c34-6 70-2 100 14M132 372c34-6 70-2 100 14M380 340c-34-6-70-2-100 14M380 372c-34-6-70-2-100 14" fill="none" stroke="#c9a44a" stroke-width="7" stroke-linecap="round" opacity=".75"/>
+</svg>

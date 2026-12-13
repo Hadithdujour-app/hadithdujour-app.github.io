@@ -24,7 +24,7 @@ export function refText(h: Hadith) {
 }
 
 export function hadithPlainText(h: Hadith) {
-  return `${h.arabic}\n\n${quoted(h.french)}\n\n${h.narrator}\n${refText(h)} — ${h.grade}\n\nNOUR – un hadith par jour`;
+  return `${h.arabic}\n\n${quoted(h.french)}\n\n${h.narrator}\n${refText(h)} — ${h.grade}\n\nHadith du jour`;
 }
 
 export function ArabicBlock({ h, big = true }: { h: Hadith; big?: boolean }) {
@@ -74,7 +74,7 @@ export function HadithActions({ h, compact = false }: { h: Hadith; compact?: boo
     const text = hadithPlainText(h);
     if (navigator.share) {
       try {
-        await navigator.share({ title: `NOUR · ${h.title}`, text });
+        await navigator.share({ title: `Hadith du jour · ${h.title}`, text });
         return;
       } catch {}
     }
@@ -86,7 +86,7 @@ export function HadithActions({ h, compact = false }: { h: Hadith; compact?: boo
       const blob = await renderHadithCard(h, { dark: document.documentElement.classList.contains("dark") });
       const file = new File([blob], `nour-${h.id}.png`, { type: "image/png" });
       if (navigator.canShare?.({ files: [file] })) {
-        await navigator.share({ files: [file], title: `NOUR · ${h.title}` });
+        await navigator.share({ files: [file], title: `Hadith du jour · ${h.title}` });
       } else {
         const a = document.createElement("a");
         a.href = URL.createObjectURL(blob);

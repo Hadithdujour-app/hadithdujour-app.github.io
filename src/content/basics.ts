@@ -2,7 +2,7 @@
  * Quiz « Bases de l'islam » — trois niveaux.
  * Chaque question a été confirmée dans une source de référence : le Coran (quran.com) ou un hadith
  * de l'Encyclopédie du Hadith (hadeethenc.com), indiqué dans `src`. Les questions non confirmées ont été retirées.
- * Formulation des questions et des réponses fausses : rédigée par l'équipe NOUR (relecture par une personne de science recommandée).
+ * Formulation des questions et des réponses fausses : rédigée par l'équipe Hadith du jour (relecture par une personne de science recommandée).
  */
 export type Level = 1 | 2 | 3;
 export interface BasicQ {

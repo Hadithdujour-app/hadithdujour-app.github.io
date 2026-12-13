@@ -40,7 +40,7 @@ export async function renderHadithCard(h: Hadith, opts: { dark?: boolean } = {})
   g.textAlign = "center";
   g.fillStyle = gold; star(g, W / 2, y + 120, 26, true);
   g.fillStyle = primary; g.font = "600 44px 'Cormorant Garamond', Georgia, serif";
-  g.fillText("N O U R   ·   نور", W / 2, y + 205);
+  g.fillText("HADITH DU JOUR   ·   حديث اليوم", W / 2, y + 205);
 
   // arabe
   g.fillStyle = ink; g.direction = "rtl";
@@ -75,7 +75,7 @@ export async function renderHadithCard(h: Hadith, opts: { dark?: boolean } = {})
   const ref = h.references.map((r) => `${r.collection} n°${r.number}`).join(" · ");
   g.fillText(`${ref} — ${h.grade}`, W / 2, y + hh - 80);
   g.fillStyle = gold; g.font = "24px Inter, system-ui, sans-serif";
-  g.fillText("Un hadith par jour · NOUR", W / 2, y + hh - 40);
+  g.fillText("Un hadith par jour", W / 2, y + hh - 40);
 
   return await new Promise((res, rej) => c.toBlob((b) => (b ? res(b) : rej(new Error("canvas"))), "image/png"));
 }

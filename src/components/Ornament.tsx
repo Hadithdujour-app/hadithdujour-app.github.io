@@ -14,15 +14,21 @@ export function Ornament({ className = "" }: { className?: string }) {
 export function Logo({ size = 36, withText = true }: { size?: number; withText?: boolean }) {
   return (
     <span className="inline-flex items-center gap-2.5">
-      <svg width={size} height={size} viewBox="0 0 48 48" aria-hidden="true">
-        <path d="M8 44V22C8 11 15 5 24 3c9 2 16 8 16 19v22z" fill="rgb(var(--primary))" />
-        <path d="M13 44V23c0-8 4.5-13 11-15 6.5 2 11 7 11 15v21z" fill="none" stroke="rgb(var(--gold))" strokeWidth="1.2" />
-        <path d="M24 17l2.2 4.4 4.8-.1-2.9 3.9 2.9 3.9-4.8-.1L24 33l-2.2-4.4-4.8.1 2.9-3.9-2.9-3.9 4.8.1z" fill="rgb(var(--gold))" />
+      <svg width={size} height={size} viewBox="0 0 512 512" aria-hidden="true">
+        <defs>
+          <linearGradient id="lg-bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stopColor="#14745a" /><stop offset="1" stopColor="#0a3d2f" /></linearGradient>
+          <radialGradient id="lg-sun" cx="50%" cy="50%" r="50%"><stop offset="0" stopColor="#f6dd8f" /><stop offset="1" stopColor="#d9b45a" /></radialGradient>
+        </defs>
+        <rect width="512" height="512" rx="112" fill="url(#lg-bg)" />
+        <path d="M256 78v34M130 130l24 24M382 130l-24 24M84 234h34M394 234h34" stroke="#e9cf84" strokeWidth="12" strokeLinecap="round" fill="none" />
+        <circle cx="256" cy="214" r="66" fill="url(#lg-sun)" />
+        <path d="M256 322c-46-30-104-34-148-18v100c44-14 102-10 148 18 46-28 104-32 148-18V304c-44-16-102-12-148 18z" fill="#f7efd6" />
+        <path d="M256 322v100" stroke="#0f5a45" strokeWidth="8" strokeLinecap="round" />
       </svg>
       {withText && (
         <span className="flex items-baseline gap-2">
-          <span className="font-display text-2xl font-semibold tracking-[0.18em] text-primary">NOUR</span>
-          <span className="font-arabic text-xl text-gold" lang="ar">نور</span>
+          <span className="font-display text-xl font-semibold text-primary">Hadith du jour</span>
+          <span className="font-arabic text-lg text-gold" lang="ar">حديث اليوم</span>
         </span>
       )}
     </span>

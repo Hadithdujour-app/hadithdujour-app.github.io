@@ -7,10 +7,10 @@ export const metadata: Metadata = { title: "À propos" };
 export default function APropos() {
   return (
     <div className="space-y-6">
-      <PageHeader title="À propos de NOUR – نور" subtitle="« Lumière » : un petit compagnon spirituel numérique." />
+      <PageHeader title="À propos de Hadith du jour" subtitle="Un petit compagnon spirituel numérique : un hadith par jour, à comprendre et à mémoriser." />
       <section className="card space-y-3 p-6 text-[16px] leading-relaxed">
         <p>
-          NOUR t'accompagne chaque jour avec <strong>un hadith du Prophète Muhammad ﷺ</strong> : le découvrir, le comprendre, le mémoriser grâce à la
+          Hadith du jour t'accompagne chaque jour avec <strong>un hadith du Prophète Muhammad ﷺ</strong> : le découvrir, le comprendre, le mémoriser grâce à la
           répétition espacée, et surtout chercher à l'appliquer dans ta vie. L'objectif n'est pas d'accumuler des connaissances, mais de mieux connaître la
           tradition prophétique.
         </p>

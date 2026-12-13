@@ -19,11 +19,11 @@ export default function Profil() {
     const p = await askPermission();
     setPerm(p);
     if (p === "granted") {
-      await showLocal("NOUR", "Les rappels sont activés. Qu'Allah facilite ton apprentissage.");
+      await showLocal("Hadith du jour", "Les rappels sont activés. Qu'Allah facilite ton apprentissage.");
       if (user && process.env.NEXT_PUBLIC_VAPID_PUBLIC_KEY) {
         const err = await subscribePush(user.id, s.reminderTime);
         setNote(err ? `Rappels locaux activés. Web Push : ${err}` : "Rappels locaux et abonnement Web Push enregistrés.");
-      } else setNote("Rappels activés : ils s'affichent à l'heure choisie tant que NOUR est ouvert (onglet ou application installée).");
+      } else setNote("Rappels activés : ils s'affichent à l'heure choisie tant que Hadith du jour est ouvert (onglet ou application installée).");
     }
   };
 
@@ -50,7 +50,7 @@ export default function Profil() {
         ) : (
           <div className="space-y-2">
             <p className="text-sm text-muted">
-              {supabaseConfigured ? "Tu utilises NOUR sans compte : tes données restent sur cet appareil." : "Mode local : la base de données n'est pas connectée sur ce déploiement."}
+              {supabaseConfigured ? "Tu utilises Hadith du jour sans compte : tes données restent sur cet appareil." : "Mode local : la base de données n'est pas connectée sur ce déploiement."}
             </p>
             {supabaseConfigured && <Link href="/connexion" className="btn btn-primary btn-sm">Créer un compte / me connecter</Link>}
           </div>
@@ -82,7 +82,7 @@ export default function Profil() {
           {note && <p className="text-sm text-muted">{note}</p>}
           <p className="text-xs text-muted">
             Les messages sont toujours bienveillants : jamais de reproche si tu manques une journée. Rappel : sans serveur Web Push, les notifications
-            n'apparaissent que lorsque NOUR est ouvert (voir le README).
+            n'apparaissent que lorsque Hadith du jour est ouvert (voir le README).
           </p>
         </div>
       </Card>

@@ -72,7 +72,7 @@ export function AppShell({ children }: { children: ReactNode }) {
       <div className="flex min-w-0 flex-1 flex-col">
         {/* En-tête mobile */}
         <header className="sticky top-0 z-30 flex items-center justify-between border-b border-line bg-bg/85 px-4 py-3 backdrop-blur">
-          <Link href="/" aria-label="NOUR – accueil">
+          <Link href="/" aria-label="Hadith du jour – accueil">
             <Logo size={30} />
           </Link>
           <div className="flex items-center gap-3">

@@ -6,7 +6,7 @@ import { notificationsSupported, registerSW, showLocal } from "@/lib/notify";
 const MILESTONES = [3, 7, 14, 21, 30, 60, 100];
 
 /**
- * Rappels locaux : tant que NOUR est ouvert (onglet ou application installée), une notification douce
+ * Rappels locaux : tant que Hadith du jour est ouvert (onglet ou application installée), une notification douce
  * est affichée à l'heure choisie. Les rappels « application fermée » nécessitent le Web Push (voir README).
  */
 export function Reminders() {

@@ -35,7 +35,7 @@ export default function Ressources() {
       <PageHeader title="Ressources" subtitle="Des sites gratuits pour vérifier les sources et approfondir." />
 
       <p className="rounded-2xl border border-gold/40 bg-gold/10 px-4 py-3 text-sm">
-        Ces sites sont indépendants de NOUR : nous les proposons à titre indicatif, sans les contrôler ni garantir leur contenu. En cas de doute sur un
+        Ces sites sont indépendants de Hadith du jour : nous les proposons à titre indicatif, sans les contrôler ni garantir leur contenu. En cas de doute sur un
         point religieux, <strong>demande à une personne de science de confiance</strong>.
       </p>
 
@@ -56,11 +56,11 @@ export default function Ressources() {
       ))}
 
       <section className="card space-y-2 p-5 text-sm">
-        <h2 className="section-title">Comment vérifier un hadith de NOUR ?</h2>
+        <h2 className="section-title">Comment vérifier un hadith de Hadith du jour ?</h2>
         <ol className="list-decimal space-y-1 pl-5 text-ink/90">
           <li>Sur la fiche, touche « vérifier ↗ » à côté de la référence : tu arrives sur le même numéro dans sunnah.com.</li>
           <li>Compare le texte arabe et le degré d'authenticité indiqués.</li>
-          <li>Les traductions françaises de NOUR sont des traductions du sens : compare-les avec une source en français comme l'Encyclopédie du Hadith.</li>
+          <li>Les traductions françaises de Hadith du jour sont des traductions du sens : compare-les avec une source en français comme l'Encyclopédie du Hadith.</li>
         </ol>
       </section>
     </div>

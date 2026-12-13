@@ -1,6 +1,6 @@
 {
-  "name": "NOUR – نور",
-  "short_name": "NOUR",
+  "name": "Hadith du jour",
+  "short_name": "Hadith du jour",
   "description": "Un hadith par jour : le comprendre, le mémoriser, le mettre en pratique.",
   "lang": "fr",
   "start_url": "./",
@@ -8,5 +8,23 @@
   "display": "standalone",
   "background_color": "#f7f3ea",
   "theme_color": "#0f5a45",
-  "icons": [{ "src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable" }]
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    },
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
 }

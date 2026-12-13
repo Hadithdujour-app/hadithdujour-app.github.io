@@ -12,10 +12,15 @@ jobs:
         with: { node-version: 22, cache: npm }
       - uses: actions/configure-pages@v5
       - run: npm ci
+      - name: Chemin de base (vide pour un site utilisateur *.github.io)
+        run: |
+          case "${{ github.event.repository.name }}" in
+            *.github.io) echo "NEXT_PUBLIC_BASE_PATH=" >> "$GITHUB_ENV" ;;
+            *) echo "NEXT_PUBLIC_BASE_PATH=/${{ github.event.repository.name }}" >> "$GITHUB_ENV" ;;
+          esac
       - run: npm test && npm run validate:content
       - run: npm run build
         env:
-          NEXT_PUBLIC_BASE_PATH: /${{ github.event.repository.name }}
           NEXT_PUBLIC_SUPABASE_URL: ${{ vars.NEXT_PUBLIC_SUPABASE_URL || 'https://tcctpiandqqpbvnnkmqm.supabase.co' }}
           NEXT_PUBLIC_SUPABASE_ANON_KEY: ${{ vars.NEXT_PUBLIC_SUPABASE_ANON_KEY || 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6InRjY3RwaWFuZHFxcGJ2bm5rbXFtIiwicm9sZSI6ImFub24iLCJpYXQiOjE3OTcxNjQzMzQsImV4cCI6MjExMjc0MDMzNH0.evScg66jwlsFu5mwm6am-Y_-llUAQrnbvu_le6yoajs' }}
       - uses: actions/upload-pages-artifact@v3

@@ -27,7 +27,7 @@ export default function Home() {
 
   const welcome =
     stats.discovered === 0
-      ? "Bienvenue dans NOUR. Un hadith par jour, à ton rythme."
+      ? "Bienvenue dans Hadith du jour. Un hadith par jour, à ton rythme."
       : stats.streak >= 2
         ? `Qu'Allah bénisse ta constance : ${stats.streak} jours d'apprentissage d'affilée.`
         : "Heureux de te retrouver. Chaque jour est un nouveau départ.";

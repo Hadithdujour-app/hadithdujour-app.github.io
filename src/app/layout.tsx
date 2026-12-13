@@ -11,11 +11,11 @@ const arabic = Amiri({ subsets: ["arabic", "latin"], weight: ["400", "700"], var
 const BASE = process.env.NEXT_PUBLIC_BASE_PATH || "";
 
 export const metadata: Metadata = {
-  title: { default: "NOUR – نور · Un hadith par jour", template: "%s · NOUR" },
+  title: { default: "Hadith du jour · حديث اليوم", template: "%s · Hadith du jour" },
   description: "Découvre un hadith authentique chaque jour, comprends-le, mémorise-le et mets-le en pratique.",
   manifest: `${BASE}/manifest.webmanifest`,
-  icons: { icon: `${BASE}/icon.svg`, apple: `${BASE}/icon.svg` },
-  appleWebApp: { capable: true, title: "NOUR", statusBarStyle: "default" },
+  icons: { icon: `${BASE}/icon.svg`, apple: `${BASE}/icon-180.png` },
+  appleWebApp: { capable: true, title: "Hadith du jour", statusBarStyle: "default" },
 };
 export const viewport: Viewport = {
   width: "device-width",

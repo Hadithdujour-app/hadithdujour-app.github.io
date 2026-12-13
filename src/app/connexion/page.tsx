@@ -29,7 +29,7 @@ export default function Connexion() {
         <div className="card space-y-3 p-6">
           <p className="flex items-center gap-2 font-semibold text-gold"><Icon name="alert" className="h-5 w-5" /> Base de données non connectée</p>
           <p className="text-[15px]">
-            Les comptes utilisateurs nécessitent un projet Supabase. Tant qu'il n'est pas configuré, NOUR fonctionne en mode local : tes données sont
+            Les comptes utilisateurs nécessitent un projet Supabase. Tant qu'il n'est pas configuré, Hadith du jour fonctionne en mode local : tes données sont
             sauvegardées automatiquement dans ce navigateur, mais pas synchronisées entre appareils.
           </p>
           <p className="text-sm text-muted">
@@ -73,7 +73,7 @@ export default function Connexion() {
         <button className="btn btn-primary w-full" disabled={busy}>{busy ? "…" : mode === "in" ? "Me connecter" : mode === "up" ? "Créer mon compte" : "Envoyer le lien"}</button>
         {mode === "in" && <button type="button" className="w-full text-center text-sm text-muted underline" onClick={() => setMode("reset")}>Mot de passe oublié ?</button>}
       </form>
-      <p className="mt-4 text-center text-xs text-muted">Si tu as déjà utilisé NOUR sans compte sur cet appareil, tes données seront rattachées à ton compte à la première connexion.</p>
+      <p className="mt-4 text-center text-xs text-muted">Si tu as déjà utilisé Hadith du jour sans compte sur cet appareil, tes données seront rattachées à ton compte à la première connexion.</p>
     </div>
   );
 }
