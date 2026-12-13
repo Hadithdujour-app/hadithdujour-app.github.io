@@ -58,6 +58,8 @@ enregistrée localement puis synchronisée au retour du réseau. Testé : pages 
 
 ## Politique « sources ultra fiables » (vérification croisée)
 
-Seuls sont affichés les hadiths **retrouvés dans l'Encyclopédie du Hadith (hadeethenc.com)** : texte arabe identique (100 %), recueil cité dans l'attribution et degré concordant. Liste : `src/content/verified.gen.ts` (81 hadiths).
-Les autres hadiths (≈ 354) restent dans le dépôt (`ALL_HADITHS`) mais sont **exclus de l'application** tant qu'ils ne sont pas vérifiés sur une source de référence. sunnah.com n'a pas pu être interrogé automatiquement (protection anti-robot) : les liens « vérifier ↗ » restent à utiliser à la main.
+Seuls sont affichés les hadiths **retrouvés dans l'Encyclopédie du Hadith (hadeethenc.com)** : texte arabe identique (100 %), recueil cité dans l'attribution et degré concordant. Liste : `src/content/verified.gen.ts` (35 hadiths).
+Les autres hadiths (≈ 400) restent dans le dépôt (`ALL_HADITHS`) mais sont **exclus de l'application** tant qu'ils ne sont pas vérifiés sur une source de référence. sunnah.com n'a pas pu être interrogé automatiquement (protection anti-robot) : les liens « vérifier ↗ » restent à utiliser à la main.
 Les traductions, explications et quiz restent rédigés par l'équipe NOUR (non relus).
+
+**Filtre « les plus solides » (dernière version)** : 35 hadiths conservés = texte arabe identique à 100 % à HadeethEnc, recueil Bukhari/Muslim cité par l'Encyclopédie, degré « authentique » concordant. Pour 27 d'entre eux (Bukhari), la **traduction française, le transmetteur, le commentaire et la leçon viennent de l'Encyclopédie** (`src/content/he.gen.ts`) ; les 8 hadiths d'origine gardent leur traduction relue. Restent rédigés par NOUR et non relus : l'accroche, l'exemple, la réflexion et les questions de quiz.

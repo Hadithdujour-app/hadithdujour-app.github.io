@@ -1,6 +1,7 @@
 import type { Collection, Hadith, Vocab } from "@/lib/types";
 import { coreOf, splitClauses, squash, tokenize } from "@/lib/quiz";
 import { SOURCE_TEXTS } from "./arabic.gen";
+import { HE_OVERRIDES } from "./he.gen";
 
 /**
  * Format compact de rédaction d'un hadith.
@@ -92,7 +93,9 @@ export function autoOrder(french: string): [string, string] {
   return [short, long];
 }
 
-export function h(key: string, s: Spec): Hadith {
+export function h(key: string, spec: Spec): Hadith {
+  const ov = HE_OVERRIDES[key];
+  const s: Spec = ov ? { ...spec, nr: ov.nr, fr: ov.fr, ex: ov.ex, le: ov.le, ...(ov.v ? { v: ov.v } : {}) } : spec;
   const [c, n] = key.split(":");
   const src = SOURCE_TEXTS[key];
   if (!src) throw new Error(`Texte source absent pour ${key} : lancer scripts/extract-sources.ts`);
@@ -115,7 +118,7 @@ export function h(key: string, s: Spec): Hadith {
     references: [{ collection: COLL[c], number: n, ...(s.rn ? { note: s.rn } : {}) }],
     grade: src.grade,
     gradeNote: src.gradeNote + (s.gn ? " " + s.gn : ""),
-    explanation: s.ex + " (Commentaire pédagogique : ce paragraphe n'est pas une parole du Prophète ﷺ.)",
+    explanation: ov ? s.ex + " (Commentaire de l'Encyclopédie du Hadith : ce paragraphe n'est pas une parole du Prophète ﷺ.)" : s.ex + " (Commentaire pédagogique : ce paragraphe n'est pas une parole du Prophète ﷺ.)",
     lesson: s.le,
     example: s.eg,
     reflection: s.re,
