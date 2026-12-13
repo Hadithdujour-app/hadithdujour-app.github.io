@@ -71,8 +71,8 @@ export default function BasesQuiz() {
           );
         })}
         <p className="text-xs text-muted">
-          Questions rédigées par l'équipe NOUR à partir de connaissances élémentaires ; les références sont indiquées quand elles sont certaines.
-          Le contenu doit encore être relu par une personne de science.
+          Chaque question est confirmée dans le Coran (quran.com) ou dans un hadith de l'Encyclopédie du Hadith (hadeethenc.com) ; la source est indiquée après la réponse.
+          La formulation reste à relire par une personne de science.
         </p>
       </div>
     );
