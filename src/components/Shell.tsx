@@ -1,7 +1,7 @@
 "use client";
 
 import Link from "next/link";
-import { usePathname } from "next/navigation";
+import { usePathname, useRouter } from "next/navigation";
 import { useState, type ReactNode } from "react";
 import { useNour } from "@/lib/store";
 import { Icon } from "./Icon";
@@ -61,6 +61,12 @@ export function SaveIndicator({ compact = false }: { compact?: boolean }) {
 
 export function AppShell({ children }: { children: ReactNode }) {
   const path = usePathname() ?? "/";
+  const router = useRouter();
+  const atHome = path.replace(/\/$/, "") === "";
+  const goBack = () => {
+    if (typeof window !== "undefined" && window.history.length > 1) router.back();
+    else router.push("/");
+  };
   const { ready, due, mode, supabaseConfigured, user, isAdmin, stats } = useNour();
   const [more, setMore] = useState(false);
 
@@ -73,9 +79,16 @@ export function AppShell({ children }: { children: ReactNode }) {
       <div className="flex min-w-0 flex-1 flex-col">
         {/* En-tête mobile */}
         <header className="sticky top-0 z-30 flex items-center justify-between border-b border-line bg-bg/85 px-4 py-3 backdrop-blur">
-          <Link href="/" aria-label="Hadith du jour – accueil">
-            <Logo size={30} />
-          </Link>
+          <div className="flex items-center gap-2">
+            {!atHome && (
+              <button type="button" onClick={goBack} aria-label="Retour" className="-ml-2 grid h-9 w-9 place-items-center rounded-full text-ink hover:bg-soft">
+                <Icon name="back" className="h-5 w-5" />
+              </button>
+            )}
+            <Link href="/" aria-label="Hadith du jour – accueil">
+              <Logo size={30} />
+            </Link>
+          </div>
           <div className="flex items-center gap-3">
             <SaveIndicator compact />
             <span className="inline-flex items-center gap-1 text-sm font-medium text-gold">
