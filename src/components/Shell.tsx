@@ -146,7 +146,7 @@ export function AppShell({ children }: { children: ReactNode }) {
       {more && (
         <div className="fixed inset-0 z-50" role="dialog" aria-modal="true" aria-label="Plus de pages">
           <button className="absolute inset-0 bg-black/40" onClick={() => setMore(false)} aria-label="Fermer" />
-          <div className="safe-bottom absolute inset-x-0 bottom-0 mx-auto max-h-[85dvh] w-full max-w-md overflow-y-auto rounded-t-3xl border-t border-line bg-surface p-5 pb-6 pop">
+          <div className="absolute inset-x-0 bottom-0 mx-auto max-h-[80dvh] w-full max-w-md overflow-y-auto overscroll-contain rounded-t-3xl border-t border-line bg-surface p-5 pb-[max(3.5rem,calc(env(safe-area-inset-bottom)+1.5rem))] pop">
             <div className="mx-auto mb-3 h-1 w-10 rounded-full bg-line" />
             <ul className="grid grid-cols-2 gap-2.5">
               {moreItems.map((n) => (
