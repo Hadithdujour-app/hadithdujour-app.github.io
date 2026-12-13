@@ -1,0 +1,549 @@
+// FICHIER GÉNÉRÉ par scripts/extract-sources.ts — ne pas modifier à la main.
+// Texte arabe copié tel quel des recueils ouverts ; aucun mot n'est tapé à la main.
+export const SOURCE_TEXTS: Record<string, { ar: string; grade: "Sahih" | "Hassan" | "Da'if"; gradeNote: string }> = {
+ "b:106": {
+  "ar": "لاَ تَكْذِبُوا عَلَىَّ، فَإِنَّهُ مَنْ كَذَبَ عَلَىَّ فَلْيَلِجِ النَّارَ",
+  "grade": "Sahih",
+  "gradeNote": "Rapporté par al-Bukhari dans son Ṣaḥīḥ."
+ },
+ "b:1190": {
+  "ar": "صَلاَةٌ فِي مَسْجِدِي هَذَا خَيْرٌ مِنْ أَلْفِ صَلاَةٍ فِيمَا سِوَاهُ إِلاَّ الْمَسْجِدَ الْحَرَامَ",
+  "grade": "Sahih",
+  "gradeNote": "Rapporté par al-Bukhari dans son Ṣaḥīḥ."
+ },
+ "b:1195": {
+  "ar": "مَا بَيْنَ بَيْتِي وَمِنْبَرِي رَوْضَةٌ مِنْ رِيَاضِ الْجَنَّةِ",
+  "grade": "Sahih",
+  "gradeNote": "Rapporté par al-Bukhari dans son Ṣaḥīḥ."
+ },
+ "b:12": {
+  "ar": "تُطْعِمُ الطَّعَامَ، وَتَقْرَأُ السَّلاَمَ عَلَى مَنْ عَرَفْتَ وَمَنْ لَمْ تَعْرِفْ",
+  "grade": "Sahih",
+  "gradeNote": "Rapporté par al-Bukhari dans son Ṣaḥīḥ."
+ },
+ "b:1302": {
+  "ar": "الصَّبْرُ عِنْدَ الصَّدْمَةِ الأُولَى",
+  "grade": "Sahih",
+  "gradeNote": "Rapporté par al-Bukhari dans son Ṣaḥīḥ."
+ },
+ "b:1417": {
+  "ar": "اتَّقُوا النَّارَ وَلَوْ بِشِقِّ تَمْرَةٍ",
+  "grade": "Sahih",
+  "gradeNote": "Rapporté par al-Bukhari dans son Ṣaḥīḥ."
+ },
+ "b:1426": {
+  "ar": "خَيْرُ الصَّدَقَةِ مَا كَانَ عَنْ ظَهْرِ غِنًى، وَابْدَأْ بِمَنْ تَعُولُ",
+  "grade": "Sahih",
+  "gradeNote": "Rapporté par al-Bukhari dans son Ṣaḥīḥ."
+ },
+ "b:1429": {
+  "ar": "الْيَدُ الْعُلْيَا خَيْرٌ مِنَ الْيَدِ السُّفْلَى، فَالْيَدُ الْعُلْيَا هِيَ الْمُنْفِقَةُ، وَالسُّفْلَى هِيَ السَّائِلَةُ",
+  "grade": "Sahih",
+  "gradeNote": "Rapporté par al-Bukhari dans son Ṣaḥīḥ."
+ },
+ "b:1434": {
+  "ar": "لاَ تُوعِي فَيُوعِيَ اللَّهُ عَلَيْكِ، ارْضَخِي مَا اسْتَطَعْتِ",
+  "grade": "Sahih",
+  "gradeNote": "Rapporté par al-Bukhari dans son Ṣaḥīḥ."
+ },
+ "b:1476": {
+  "ar": "لَيْسَ الْمِسْكِينُ الَّذِي تَرُدُّهُ الأُكْلَةُ وَالأُكْلَتَانِ، وَلَكِنِ الْمِسْكِينُ الَّذِي لَيْسَ لَهُ غِنًى وَيَسْتَحْيِي أَوْ لاَ يَسْأَلُ النَّاسَ إِلْحَافًا",
+  "grade": "Sahih",
+  "gradeNote": "Rapporté par al-Bukhari dans son Ṣaḥīḥ."
+ },
+ "b:15": {
+  "ar": "لاَ يُؤْمِنُ أَحَدُكُمْ حَتَّى أَكُونَ أَحَبَّ إِلَيْهِ مِنْ وَالِدِهِ وَوَلَدِهِ وَالنَّاسِ أَجْمَعِينَ",
+  "grade": "Sahih",
+  "gradeNote": "Rapporté par al-Bukhari dans son Ṣaḥīḥ."
+ },
+ "b:16": {
+  "ar": "ثَلاَثٌ مَنْ كُنَّ فِيهِ وَجَدَ حَلاَوَةَ الإِيمَانِ أَنْ يَكُونَ اللَّهُ وَرَسُولُهُ أَحَبَّ إِلَيْهِ مِمَّا سِوَاهُمَا، وَأَنْ يُحِبَّ الْمَرْءَ لاَ يُحِبُّهُ إِلاَّ لِلَّهِ، وَأَنْ يَكْرَهَ أَنْ يَعُودَ فِي الْكُفْرِ كَمَا يَكْرَهُ أَنْ يُقْذَفَ فِي النَّارِ",
+  "grade": "Sahih",
+  "gradeNote": "Rapporté par al-Bukhari dans son Ṣaḥīḥ."
+ },
+ "b:1898": {
+  "ar": "إِذَا جَاءَ رَمَضَانُ فُتِحَتْ أَبْوَابُ الْجَنَّةِ",
+  "grade": "Sahih",
+  "gradeNote": "Rapporté par al-Bukhari dans son Ṣaḥīḥ."
+ },
+ "b:1923": {
+  "ar": "تَسَحَّرُوا فَإِنَّ فِي السَّحُورِ بَرَكَةً",
+  "grade": "Sahih",
+  "gradeNote": "Rapporté par al-Bukhari dans son Ṣaḥīḥ."
+ },
+ "b:1933": {
+  "ar": "إِذَا نَسِيَ فَأَكَلَ وَشَرِبَ فَلْيُتِمَّ صَوْمَهُ، فَإِنَّمَا أَطْعَمَهُ اللَّهُ وَسَقَاهُ",
+  "grade": "Sahih",
+  "gradeNote": "Rapporté par al-Bukhari dans son Ṣaḥīḥ."
+ },
+ "b:1957": {
+  "ar": "لاَ يَزَالُ النَّاسُ بِخَيْرٍ مَا عَجَّلُوا الْفِطْرَ",
+  "grade": "Sahih",
+  "gradeNote": "Rapporté par al-Bukhari dans son Ṣaḥīḥ."
+ },
+ "b:2051": {
+  "ar": "الْحَلاَلُ بَيِّنٌ، وَالْحَرَامُ بَيِّنٌ وَبَيْنَهُمَا أُمُورٌ مُشْتَبِهَةٌ، فَمَنْ تَرَكَ مَا شُبِّهَ عَلَيْهِ مِنَ الإِثْمِ كَانَ لِمَا اسْتَبَانَ أَتْرَكَ، وَمَنِ اجْتَرَأَ عَلَى مَا يَشُكُّ فِيهِ مِنَ الإِثْمِ أَوْشَكَ أَنْ يُوَاقِعَ مَا اسْتَبَانَ، وَالْمَعَاصِي حِمَى اللَّهِ، مَنْ يَرْتَعْ حَوْلَ الْحِمَى يُوشِكْ أَنْ يُوَاقِعَهُ",
+  "grade": "Sahih",
+  "gradeNote": "Rapporté par al-Bukhari dans son Ṣaḥīḥ."
+ },
+ "b:2067": {
+  "ar": "مَنْ سَرَّهُ أَنْ يُبْسَطَ لَهُ رِزْقُهُ أَوْ يُنْسَأَ لَهُ فِي أَثَرِهِ فَلْيَصِلْ رَحِمَهُ",
+  "grade": "Sahih",
+  "gradeNote": "Rapporté par al-Bukhari dans son Ṣaḥīḥ."
+ },
+ "b:2074": {
+  "ar": "لأَنْ يَحْتَطِبَ أَحَدُكُمْ حُزْمَةً عَلَى ظَهْرِهِ خَيْرٌ مِنْ أَنْ يَسْأَلَ أَحَدًا، فَيُعْطِيَهُ أَوْ يَمْنَعَهُ",
+  "grade": "Sahih",
+  "gradeNote": "Rapporté par al-Bukhari dans son Ṣaḥīḥ."
+ },
+ "b:2076": {
+  "ar": "رَحِمَ اللَّهُ رَجُلاً سَمْحًا إِذَا بَاعَ، وَإِذَا اشْتَرَى، وَإِذَا اقْتَضَى",
+  "grade": "Sahih",
+  "gradeNote": "Rapporté par al-Bukhari dans son Ṣaḥīḥ."
+ },
+ "b:2447": {
+  "ar": "الظُّلْمُ ظُلُمَاتٌ يَوْمَ الْقِيَامَةِ",
+  "grade": "Sahih",
+  "gradeNote": "Rapporté par al-Bukhari dans son Ṣaḥīḥ."
+ },
+ "b:2448": {
+  "ar": "اتَّقِ دَعْوَةَ الْمَظْلُومِ، فَإِنَّهَا لَيْسَ بَيْنَهَا وَبَيْنَ اللَّهِ حِجَابٌ",
+  "grade": "Sahih",
+  "gradeNote": "Rapporté par al-Bukhari dans son Ṣaḥīḥ."
+ },
+ "b:2457": {
+  "ar": "إِنَّ أَبْغَضَ الرِّجَالِ إِلَى اللَّهِ الأَلَدُّ الْخَصِمُ",
+  "grade": "Sahih",
+  "gradeNote": "Rapporté par al-Bukhari dans son Ṣaḥīḥ."
+ },
+ "b:2472": {
+  "ar": "بَيْنَمَا رَجُلٌ يَمْشِي بِطَرِيقٍ، وَجَدَ غُصْنَ شَوْكٍ فَأَخَذَهُ، فَشَكَرَ اللَّهُ لَهُ، فَغَفَرَ لَهُ",
+  "grade": "Sahih",
+  "gradeNote": "Rapporté par al-Bukhari dans son Ṣaḥīḥ."
+ },
+ "b:2589": {
+  "ar": "الْعَائِدُ فِي هِبَتِهِ كَالْكَلْبِ يَقِيءُ، ثُمَّ يَعُودُ فِي قَيْئِهِ",
+  "grade": "Sahih",
+  "gradeNote": "Rapporté par al-Bukhari dans son Ṣaḥīḥ."
+ },
+ "b:2749": {
+  "ar": "آيَةُ الْمُنَافِقِ ثَلاَثٌ، إِذَا حَدَّثَ كَذَبَ، وَإِذَا اؤْتُمِنَ خَانَ، وَإِذَا وَعَدَ أَخْلَفَ",
+  "grade": "Sahih",
+  "gradeNote": "Rapporté par al-Bukhari dans son Ṣaḥīḥ."
+ },
+ "b:3257": {
+  "ar": "فِي الْجَنَّةِ ثَمَانِيَةُ أَبْوَابٍ، فِيهَا باب يُسَمَّى الرَّيَّانَ لاَ يَدْخُلُهُ إِلاَّ الصَّائِمُونَ",
+  "grade": "Sahih",
+  "gradeNote": "Rapporté par al-Bukhari dans son Ṣaḥīḥ."
+ },
+ "b:3445": {
+  "ar": "لاَ تُطْرُونِي كَمَا أَطْرَتِ النَّصَارَى ابْنَ مَرْيَمَ، فَإِنَّمَا أَنَا عَبْدُهُ، فَقُولُوا عَبْدُ اللَّهِ وَرَسُولُهُ",
+  "grade": "Sahih",
+  "gradeNote": "Rapporté par al-Bukhari dans son Ṣaḥīḥ."
+ },
+ "b:3483": {
+  "ar": "إِنَّ مِمَّا أَدْرَكَ النَّاسُ مِنْ كَلاَمِ النُّبُوَّةِ، إِذَا لَمْ تَسْتَحِي فَافْعَلْ مَا شِئْتَ",
+  "grade": "Sahih",
+  "gradeNote": "Rapporté par al-Bukhari dans son Ṣaḥīḥ."
+ },
+ "b:3485": {
+  "ar": "بَيْنَمَا رَجُلٌ يَجُرُّ إِزَارَهُ مِنَ الْخُيَلاَءِ خُسِفَ بِهِ، فَهْوَ يَتَجَلْجَلُ فِي الأَرْضِ إِلَى يَوْمِ الْقِيَامَةِ",
+  "grade": "Sahih",
+  "gradeNote": "Rapporté par al-Bukhari dans son Ṣaḥīḥ."
+ },
+ "b:3673": {
+  "ar": "لاَ تَسُبُّوا أَصْحَابِي، فَلَوْ أَنَّ أَحَدَكُمْ أَنْفَقَ مِثْلَ أُحُدٍ ذَهَبًا مَا بَلَغَ مُدَّ أَحَدِهِمْ وَلاَ نَصِيفَهُ",
+  "grade": "Sahih",
+  "gradeNote": "Rapporté par al-Bukhari dans son Ṣaḥīḥ."
+ },
+ "b:37": {
+  "ar": "مَنْ قَامَ رَمَضَانَ إِيمَانًا وَاحْتِسَابًا غُفِرَ لَهُ مَا تَقَدَّمَ مِنْ ذَنْبِهِ",
+  "grade": "Sahih",
+  "gradeNote": "Rapporté par al-Bukhari dans son Ṣaḥīḥ."
+ },
+ "b:38": {
+  "ar": "مَنْ صَامَ رَمَضَانَ إِيمَانًا وَاحْتِسَابًا غُفِرَ لَهُ مَا تَقَدَّمَ مِنْ ذَنْبِهِ",
+  "grade": "Sahih",
+  "gradeNote": "Rapporté par al-Bukhari dans son Ṣaḥīḥ."
+ },
+ "b:39": {
+  "ar": "إِنَّ الدِّينَ يُسْرٌ، وَلَنْ يُشَادَّ الدِّينَ أَحَدٌ إِلاَّ غَلَبَهُ، فَسَدِّدُوا وَقَارِبُوا وَأَبْشِرُوا، وَاسْتَعِينُوا بِالْغَدْوَةِ وَالرَّوْحَةِ وَشَىْءٍ مِنَ الدُّلْجَةِ",
+  "grade": "Sahih",
+  "gradeNote": "Rapporté par al-Bukhari dans son Ṣaḥīḥ."
+ },
+ "b:432": {
+  "ar": "اجْعَلُوا فِي بُيُوتِكُمْ مِنْ صَلاَتِكُمْ، وَلاَ تَتَّخِذُوهَا قُبُورًا",
+  "grade": "Sahih",
+  "gradeNote": "Rapporté par al-Bukhari dans son Ṣaḥīḥ."
+ },
+ "b:444": {
+  "ar": "إِذَا دَخَلَ أَحَدُكُمُ الْمَسْجِدَ فَلْيَرْكَعْ رَكْعَتَيْنِ قَبْلَ أَنْ يَجْلِسَ",
+  "grade": "Sahih",
+  "gradeNote": "Rapporté par al-Bukhari dans son Ṣaḥīḥ."
+ },
+ "b:48": {
+  "ar": "سِبَابُ الْمُسْلِمِ فُسُوقٌ، وَقِتَالُهُ كُفْرٌ",
+  "grade": "Sahih",
+  "gradeNote": "Rapporté par al-Bukhari dans son Ṣaḥīḥ."
+ },
+ "b:481": {
+  "ar": "إِنَّ الْمُؤْمِنَ لِلْمُؤْمِنِ كَالْبُنْيَانِ، يَشُدُّ بَعْضُهُ بَعْضًا",
+  "grade": "Sahih",
+  "gradeNote": "Rapporté par al-Bukhari dans son Ṣaḥīḥ."
+ },
+ "b:5009": {
+  "ar": "مَنْ قَرَأَ بِالآيَتَيْنِ مِنْ آخِرِ سُورَةِ الْبَقَرَةِ فِي لَيْلَةٍ كَفَتَاهُ",
+  "grade": "Sahih",
+  "gradeNote": "Rapporté par al-Bukhari dans son Ṣaḥīḥ."
+ },
+ "b:5013": {
+  "ar": "وَالَّذِي نَفْسِي بِيَدِهِ إِنَّهَا لَتَعْدِلُ ثُلُثَ الْقُرْآنِ",
+  "grade": "Sahih",
+  "gradeNote": "Rapporté par al-Bukhari dans son Ṣaḥīḥ."
+ },
+ "b:5033": {
+  "ar": "تَعَاهَدُوا الْقُرْآنَ فَوَالَّذِي نَفْسِي بِيَدِهِ لَهُوَ أَشَدُّ تَفَصِّيًا مِنَ الإِبِلِ فِي عُقُلِهَا",
+  "grade": "Sahih",
+  "gradeNote": "Rapporté par al-Bukhari dans son Ṣaḥīḥ."
+ },
+ "b:5173": {
+  "ar": "إِذَا دُعِيَ أَحَدُكُمْ إِلَى الْوَلِيمَةِ فَلْيَأْتِهَا",
+  "grade": "Sahih",
+  "gradeNote": "Rapporté par al-Bukhari dans son Ṣaḥīḥ."
+ },
+ "b:5373": {
+  "ar": "أَطْعِمُوا الْجَائِعَ، وَعُودُوا الْمَرِيضَ، وَفُكُّوا الْعَانِيَ",
+  "grade": "Sahih",
+  "gradeNote": "Rapporté par al-Bukhari dans son Ṣaḥīḥ."
+ },
+ "b:5378": {
+  "ar": "سَمِّ اللَّهَ، وَكُلْ مِمَّا يَلِيكَ",
+  "grade": "Sahih",
+  "gradeNote": "Rapporté par al-Bukhari dans son Ṣaḥīḥ."
+ },
+ "b:55": {
+  "ar": "إِذَا أَنْفَقَ الرَّجُلُ عَلَى أَهْلِهِ يَحْتَسِبُهَا فَهُوَ لَهُ صَدَقَةٌ",
+  "grade": "Sahih",
+  "gradeNote": "Rapporté par al-Bukhari dans son Ṣaḥīḥ."
+ },
+ "b:5640": {
+  "ar": "مَا مِنْ مُصِيبَةٍ تُصِيبُ الْمُسْلِمَ إِلاَّ كَفَّرَ اللَّهُ بِهَا عَنْهُ، حَتَّى الشَّوْكَةِ يُشَاكُهَا",
+  "grade": "Sahih",
+  "gradeNote": "Rapporté par al-Bukhari dans son Ṣaḥīḥ."
+ },
+ "b:5645": {
+  "ar": "مَنْ يُرِدِ اللَّهُ بِهِ خَيْرًا يُصِبْ مِنْهُ",
+  "grade": "Sahih",
+  "gradeNote": "Rapporté par al-Bukhari dans son Ṣaḥīḥ."
+ },
+ "b:574": {
+  "ar": "مَنْ صَلَّى الْبَرْدَيْنِ دَخَلَ الْجَنَّةَ",
+  "grade": "Sahih",
+  "gradeNote": "Rapporté par al-Bukhari dans son Ṣaḥīḥ."
+ },
+ "b:5984": {
+  "ar": "لاَ يَدْخُلُ الْجَنَّةَ قَاطِعٌ",
+  "grade": "Sahih",
+  "gradeNote": "Rapporté par al-Bukhari dans son Ṣaḥīḥ."
+ },
+ "b:6005": {
+  "ar": "أَنَا وَكَافِلُ الْيَتِيمِ، فِي الْجَنَّةِ هَكَذَا",
+  "grade": "Sahih",
+  "gradeNote": "Rapporté par al-Bukhari dans son Ṣaḥīḥ."
+ },
+ "b:6012": {
+  "ar": "مَا مِنْ مُسْلِمٍ غَرَسَ غَرْسًا فَأَكَلَ مِنْهُ إِنْسَانٌ أَوْ دَابَّةٌ إِلاَّ كَانَ لَهُ صَدَقَةً",
+  "grade": "Sahih",
+  "gradeNote": "Rapporté par al-Bukhari dans son Ṣaḥīḥ."
+ },
+ "b:6014": {
+  "ar": "مَا زَالَ يُوصِينِي جِبْرِيلُ بِالْجَارِ حَتَّى ظَنَنْتُ أَنَّهُ سَيُوَرِّثُهُ",
+  "grade": "Sahih",
+  "gradeNote": "Rapporté par al-Bukhari dans son Ṣaḥīḥ."
+ },
+ "b:6016": {
+  "ar": "وَاللَّهِ لاَ يُؤْمِنُ، وَاللَّهِ لاَ يُؤْمِنُ، وَاللَّهِ لاَ يُؤْمِنُ . قِيلَ وَمَنْ يَا رَسُولَ اللَّهِ قَالَ الَّذِي لاَ يَأْمَنُ جَارُهُ بَوَايِقَهُ",
+  "grade": "Sahih",
+  "gradeNote": "Rapporté par al-Bukhari dans son Ṣaḥīḥ."
+ },
+ "b:6035": {
+  "ar": "إِنَّ خِيَارَكُمْ أَحَاسِنُكُمْ أَخْلاَقًا",
+  "grade": "Sahih",
+  "gradeNote": "Rapporté par al-Bukhari dans son Ṣaḥīḥ."
+ },
+ "b:611": {
+  "ar": "إِذَا سَمِعْتُمُ النِّدَاءَ فَقُولُوا مِثْلَ ما يَقُولُ الْمُؤَذِّنُ",
+  "grade": "Sahih",
+  "gradeNote": "Rapporté par al-Bukhari dans son Ṣaḥīḥ."
+ },
+ "b:6133": {
+  "ar": "لاَ يُلْدَغُ الْمُؤْمِنُ مِنْ جُحْرٍ وَاحِدٍ مَرَّتَيْنِ",
+  "grade": "Sahih",
+  "gradeNote": "Rapporté par al-Bukhari dans son Ṣaḥīḥ."
+ },
+ "b:624": {
+  "ar": "بَيْنَ كُلِّ أَذَانَيْنِ صَلاَةٌ ـ ثَلاَثًا ـ لِمَنْ شَاءَ",
+  "grade": "Sahih",
+  "gradeNote": "Rapporté par al-Bukhari dans son Ṣaḥīḥ."
+ },
+ "b:6307": {
+  "ar": "وَاللَّهِ إِنِّي لأَسْتَغْفِرُ اللَّهَ وَأَتُوبُ إِلَيْهِ فِي الْيَوْمِ أَكْثَرَ مِنْ سَبْعِينَ مَرَّةً",
+  "grade": "Sahih",
+  "gradeNote": "Rapporté par al-Bukhari dans son Ṣaḥīḥ."
+ },
+ "b:6309": {
+  "ar": "اللَّهُ أَفْرَحُ بِتَوْبَةِ عَبْدِهِ مِنْ أَحَدِكُمْ سَقَطَ عَلَى بَعِيرِهِ، وَقَدْ أَضَلَّهُ فِي أَرْضِ فَلاَةٍ",
+  "grade": "Sahih",
+  "gradeNote": "Rapporté par al-Bukhari dans son Ṣaḥīḥ."
+ },
+ "b:6340": {
+  "ar": "يُسْتَجَابُ لأَحَدِكُمْ مَا لَمْ يَعْجَلْ يَقُولُ دَعَوْتُ فَلَمْ يُسْتَجَبْ لِي",
+  "grade": "Sahih",
+  "gradeNote": "Rapporté par al-Bukhari dans son Ṣaḥīḥ."
+ },
+ "b:6345": {
+  "ar": "لاَ إِلَهَ إِلاَّ اللَّهُ الْعَظِيمُ الْحَلِيمُ، لاَ إِلَهَ إِلاَّ اللَّهُ رَبُّ السَّمَوَاتِ وَالأَرْضِ، رَبُّ الْعَرْشِ الْعَظِيمِ",
+  "grade": "Sahih",
+  "gradeNote": "Rapporté par al-Bukhari dans son Ṣaḥīḥ."
+ },
+ "b:6407": {
+  "ar": "مَثَلُ الَّذِي يَذْكُرُ رَبَّهُ وَالَّذِي لاَ يَذْكُرُ مَثَلُ الْحَىِّ وَالْمَيِّتِ",
+  "grade": "Sahih",
+  "gradeNote": "Rapporté par al-Bukhari dans son Ṣaḥīḥ."
+ },
+ "b:6412": {
+  "ar": "نِعْمَتَانِ مَغْبُونٌ فِيهِمَا كَثِيرٌ مِنَ النَّاسِ، الصِّحَّةُ وَالْفَرَاغُ",
+  "grade": "Sahih",
+  "gradeNote": "Rapporté par al-Bukhari dans son Ṣaḥīḥ."
+ },
+ "b:6416": {
+  "ar": "كُنْ فِي الدُّنْيَا كَأَنَّكَ غَرِيبٌ، أَوْ عَابِرُ سَبِيلٍ",
+  "grade": "Sahih",
+  "gradeNote": "Rapporté par al-Bukhari dans son Ṣaḥīḥ."
+ },
+ "b:6419": {
+  "ar": "أَعْذَرَ اللَّهُ إِلَى امْرِئٍ أَخَّرَ أَجَلَهُ حَتَّى بَلَّغَهُ سِتِّينَ سَنَةً",
+  "grade": "Sahih",
+  "gradeNote": "Rapporté par al-Bukhari dans son Ṣaḥīḥ."
+ },
+ "b:6439": {
+  "ar": "لَوْ أَنَّ لاِبْنِ آدَمَ وَادِيًا مِنْ ذَهَبٍ أَحَبَّ أَنْ يَكُونَ لَهُ وَادِيَانِ، وَلَنْ يَمْلأَ فَاهُ إِلاَّ التُّرَابُ، وَيَتُوبُ اللَّهُ عَلَى مَنْ تَابَ",
+  "grade": "Sahih",
+  "gradeNote": "Rapporté par al-Bukhari dans son Ṣaḥīḥ."
+ },
+ "b:6446": {
+  "ar": "لَيْسَ الْغِنَى عَنْ كَثْرَةِ الْعَرَضِ، وَلَكِنَّ الْغِنَى غِنَى النَّفْسِ",
+  "grade": "Sahih",
+  "gradeNote": "Rapporté par al-Bukhari dans son Ṣaḥīḥ."
+ },
+ "b:645": {
+  "ar": "صَلاَةُ الْجَمَاعَةِ تَفْضُلُ صَلاَةَ الْفَذِّ بِسَبْعٍ وَعِشْرِينَ دَرَجَةً",
+  "grade": "Sahih",
+  "gradeNote": "Rapporté par al-Bukhari dans son Ṣaḥīḥ."
+ },
+ "b:6485": {
+  "ar": "لَوْ تَعْلَمُونَ مَا أَعْلَمُ لَضَحِكْتُمْ قَلِيلاً، وَلَبَكَيْتُمْ كَثِيرًا",
+  "grade": "Sahih",
+  "gradeNote": "Rapporté par al-Bukhari dans son Ṣaḥīḥ."
+ },
+ "b:6487": {
+  "ar": "حُجِبَتِ النَّارُ بِالشَّهَوَاتِ، وَحُجِبَتِ الْجَنَّةُ بِالْمَكَارِهِ",
+  "grade": "Sahih",
+  "gradeNote": "Rapporté par al-Bukhari dans son Ṣaḥīḥ."
+ },
+ "b:6488": {
+  "ar": "الْجَنَّةُ أَقْرَبُ إِلَى أَحَدِكُمْ مِنْ شِرَاكِ نَعْلِهِ، وَالنَّارُ مِثْلُ ذَلِكَ",
+  "grade": "Sahih",
+  "gradeNote": "Rapporté par al-Bukhari dans son Ṣaḥīḥ."
+ },
+ "b:6490": {
+  "ar": "إِذَا نَظَرَ أَحَدُكُمْ إِلَى مَنْ فُضِّلَ عَلَيْهِ فِي الْمَالِ وَالْخَلْقِ، فَلْيَنْظُرْ إِلَى مَنْ هُوَ أَسْفَلَ مِنْهُ",
+  "grade": "Sahih",
+  "gradeNote": "Rapporté par al-Bukhari dans son Ṣaḥīḥ."
+ },
+ "b:6496": {
+  "ar": "إِذَا ضُيِّعَتِ الأَمَانَةُ فَانْتَظِرِ السَّاعَةَ . قَالَ كَيْفَ إِضَاعَتُهَا يَا رَسُولَ اللَّهِ قَالَ إِذَا أُسْنِدَ الأَمْرُ إِلَى غَيْرِ أَهْلِهِ، فَانْتَظِرِ السَّاعَةَ",
+  "grade": "Sahih",
+  "gradeNote": "Rapporté par al-Bukhari dans son Ṣaḥīḥ."
+ },
+ "b:6516": {
+  "ar": "لاَ تَسُبُّوا الأَمْوَاتَ، فَإِنَّهُمْ قَدْ أَفْضَوْا إِلَى مَا قَدَّمُوا",
+  "grade": "Sahih",
+  "gradeNote": "Rapporté par al-Bukhari dans son Ṣaḥīḥ."
+ },
+ "b:71": {
+  "ar": "مَنْ يُرِدِ اللَّهُ بِهِ خَيْرًا يُفَقِّهْهُ فِي الدِّينِ، وَإِنَّمَا أَنَا قَاسِمٌ وَاللَّهُ يُعْطِي، وَلَنْ تَزَالَ هَذِهِ الأُمَّةُ قَائِمَةً عَلَى أَمْرِ اللَّهِ لاَ يَضُرُّهُمْ مَنْ خَالَفَهُمْ حَتَّى يَأْتِيَ أَمْرُ اللَّهِ",
+  "grade": "Sahih",
+  "gradeNote": "Rapporté par al-Bukhari dans son Ṣaḥīḥ."
+ },
+ "b:7179": {
+  "ar": "إِنْ شَرَّ النَّاسِ ذُو الْوَجْهَيْنِ، الَّذِي يَأْتِي هَؤُلاَءِ بِوَجْهٍ وَهَؤُلاَءِ بِوَجْهٍ",
+  "grade": "Sahih",
+  "gradeNote": "Rapporté par al-Bukhari dans son Ṣaḥīḥ."
+ },
+ "b:7376": {
+  "ar": "لاَ يَرْحَمُ اللَّهُ مَنْ لاَ يَرْحَمُ النَّاسَ",
+  "grade": "Sahih",
+  "gradeNote": "Rapporté par al-Bukhari dans son Ṣaḥīḥ."
+ },
+ "b:7392": {
+  "ar": "إِنَّ لِلَّهِ تِسْعَةً وَتِسْعِينَ اسْمًا مِائَةً إِلاَّ وَاحِدًا، مَنْ أَحْصَاهَا دَخَلَ الْجَنَّةَ",
+  "grade": "Sahih",
+  "gradeNote": "Rapporté par al-Bukhari dans son Ṣaḥīḥ."
+ },
+ "b:7422": {
+  "ar": "إِنَّ اللَّهَ لَمَّا قَضَى الْخَلْقَ كَتَبَ عِنْدَهُ فَوْقَ عَرْشِهِ إِنَّ رَحْمَتِي سَبَقَتْ غَضَبِي",
+  "grade": "Sahih",
+  "gradeNote": "Rapporté par al-Bukhari dans son Ṣaḥīḥ."
+ },
+ "b:8": {
+  "ar": "بُنِيَ الإِسْلاَمُ عَلَى خَمْسٍ شَهَادَةِ أَنْ لاَ إِلَهَ إِلاَّ اللَّهُ وَأَنَّ مُحَمَّدًا رَسُولُ اللَّهِ، وَإِقَامِ الصَّلاَةِ، وَإِيتَاءِ الزَّكَاةِ، وَالْحَجِّ، وَصَوْمِ رَمَضَانَ",
+  "grade": "Sahih",
+  "gradeNote": "Rapporté par al-Bukhari dans son Ṣaḥīḥ."
+ },
+ "b:9": {
+  "ar": "الإِيمَانُ بِضْعٌ وَسِتُّونَ شُعْبَةً، وَالْحَيَاءُ شُعْبَةٌ مِنَ الإِيمَانِ",
+  "grade": "Sahih",
+  "gradeNote": "Rapporté par al-Bukhari dans son Ṣaḥīḥ."
+ },
+ "b:935": {
+  "ar": "فِيهِ سَاعَةٌ لاَ يُوَافِقُهَا عَبْدٌ مُسْلِمٌ، وَهْوَ قَائِمٌ يُصَلِّي، يَسْأَلُ اللَّهَ تَعَالَى شَيْئًا إِلاَّ أَعْطَاهُ إِيَّاهُ",
+  "grade": "Sahih",
+  "gradeNote": "Rapporté par al-Bukhari dans son Ṣaḥīḥ."
+ },
+ "t:1907": {
+  "ar": "قَالَ اللَّهُ أَنَا اللَّهُ وَأَنَا الرَّحْمَنُ خَلَقْتُ الرَّحِمَ وَشَقَقْتُ لَهَا مِنَ اسْمِي فَمَنْ وَصَلَهَا وَصَلْتُهُ وَمَنْ قَطَعَهَا بَتَتُّهُ",
+  "grade": "Sahih",
+  "gradeNote": "Degrés relevés dans le jeu de données ouvert : Ahmad Muhammad Shakir : ṣaḥīḥ ; Al-Albani : ṣaḥīḥ ; Bashar Awad Maarouf : ṣaḥīḥ ; Zubayr ʿAlī Zaʾī : ṣaḥīḥ."
+ },
+ "t:1908": {
+  "ar": "لَيْسَ الْوَاصِلُ بِالْمُكَافِئِ وَلَكِنَّ الْوَاصِلَ الَّذِي إِذَا انْقَطَعَتْ رَحِمُهُ وَصَلَهَا",
+  "grade": "Sahih",
+  "gradeNote": "Degrés relevés dans le jeu de données ouvert : Ahmad Muhammad Shakir : ṣaḥīḥ ; Al-Albani : ṣaḥīḥ ; Bashar Awad Maarouf : ḥasan ; Zubayr ʿAlī Zaʾī : ṣaḥīḥ."
+ },
+ "t:1919": {
+  "ar": "لَيْسَ مِنَّا مَنْ لَمْ يَرْحَمْ صَغِيرَنَا وَيُوَقِّرْ كَبِيرَنَا",
+  "grade": "Sahih",
+  "gradeNote": "Degrés relevés dans le jeu de données ouvert : Ahmad Muhammad Shakir : ṣaḥīḥ ; Al-Albani : ṣaḥīḥ ; Zubayr ʿAlī Zaʾī : ḥasan."
+ },
+ "t:1931": {
+  "ar": "مَنْ رَدَّ عَنْ عِرْضِ أَخِيهِ رَدَّ اللَّهُ عَنْ وَجْهِهِ النَّارَ يَوْمَ الْقِيَامَةِ",
+  "grade": "Sahih",
+  "gradeNote": "Degrés relevés dans le jeu de données ouvert : Ahmad Muhammad Shakir : ṣaḥīḥ ; Al-Albani : ṣaḥīḥ ; Bashar Awad Maarouf : ḥasan ; Zubayr ʿAlī Zaʾī : ḥasan."
+ },
+ "t:1932": {
+  "ar": "لاَ يَحِلُّ لِمُسْلِمٍ أَنْ يَهْجُرَ أَخَاهُ فَوْقَ ثَلاَثٍ يَلْتَقِيَانِ فَيَصُدُّ هَذَا وَيَصُدُّ هَذَا وَخَيْرُهُمَا الَّذِي يَبْدَأُ بِالسَّلاَمِ",
+  "grade": "Sahih",
+  "gradeNote": "Degrés relevés dans le jeu de données ouvert : Ahmad Muhammad Shakir : ṣaḥīḥ ; Al-Albani : ṣaḥīḥ ; Bashar Awad Maarouf : ḥasan ; Zubayr ʿAlī Zaʾī : ṣaḥīḥ."
+ },
+ "t:1938": {
+  "ar": "لَيْسَ بِالْكَاذِبِ مَنْ أَصْلَحَ بَيْنَ النَّاسِ فَقَالَ خَيْرًا أَوْ نَمَى خَيْرًا",
+  "grade": "Sahih",
+  "gradeNote": "Degrés relevés dans le jeu de données ouvert : Ahmad Muhammad Shakir : ṣaḥīḥ ; Al-Albani : ṣaḥīḥ ; Bashar Awad Maarouf : ḥasan ; Zubayr ʿAlī Zaʾī : ṣaḥīḥ."
+ },
+ "t:1944": {
+  "ar": "خَيْرُ الأَصْحَابِ عِنْدَ اللَّهِ خَيْرُهُمْ لِصَاحِبِهِ وَخَيْرُ الْجِيرَانِ عِنْدَ اللَّهِ خَيْرُهُمْ لِجَارِهِ",
+  "grade": "Sahih",
+  "gradeNote": "Degrés relevés dans le jeu de données ouvert : Ahmad Muhammad Shakir : ṣaḥīḥ ; Al-Albani : ṣaḥīḥ ; Zubayr ʿAlī Zaʾī : chaîne ṣaḥīḥ."
+ },
+ "t:1970": {
+  "ar": "كُلُّ مَعْرُوفٍ صَدَقَةٌ وَإِنَّ مِنَ الْمَعْرُوفِ أَنْ تَلْقَى أَخَاكَ بِوَجْهٍ طَلْقٍ وَأَنْ تُفْرِغَ مِنْ دَلْوِكَ فِي إِنَاءِ أَخِيكَ",
+  "grade": "Sahih",
+  "gradeNote": "Degrés relevés dans le jeu de données ouvert : Ahmad Muhammad Shakir : ṣaḥīḥ ; Al-Albani : ṣaḥīḥ ; Bashar Awad Maarouf : ḥasan ; Zubayr ʿAlī Zaʾī : ṣaḥīḥ."
+ },
+ "t:1974": {
+  "ar": "مَا كَانَ الْفُحْشُ فِي شَيْءٍ إِلاَّ شَانَهُ وَمَا كَانَ الْحَيَاءُ فِي شَيْءٍ إِلاَّ زَانَهُ",
+  "grade": "Sahih",
+  "gradeNote": "Degrés relevés dans le jeu de données ouvert : Ahmad Muhammad Shakir : ṣaḥīḥ ; Al-Albani : ṣaḥīḥ ; Zubayr ʿAlī Zaʾī : chaîne ṣaḥīḥ."
+ },
+ "t:1977": {
+  "ar": "لَيْسَ الْمُؤْمِنُ بِالطَّعَّانِ وَلاَ اللَّعَّانِ وَلاَ الْفَاحِشِ وَلاَ الْبَذِيءِ",
+  "grade": "Sahih",
+  "gradeNote": "Degrés relevés dans le jeu de données ouvert : Ahmad Muhammad Shakir : ṣaḥīḥ ; Al-Albani : ṣaḥīḥ ; Bashar Awad Maarouf : ḥasan ; Zubayr ʿAlī Zaʾī : ḥasan."
+ },
+ "t:1987": {
+  "ar": "اتَّقِ اللَّهَ حَيْثُمَا كُنْتَ وَأَتْبِعِ السَّيِّئَةَ الْحَسَنَةَ تَمْحُهَا وَخَالِقِ النَّاسَ بِخُلُقٍ حَسَنٍ",
+  "grade": "Hassan",
+  "gradeNote": "Degrés relevés dans le jeu de données ouvert : Ahmad Muhammad Shakir : ḥasan ; Al-Albani : ḥasan ; Bashar Awad Maarouf : ḥasan ; Zubayr ʿAlī Zaʾī : ḥasan."
+ },
+ "t:1988": {
+  "ar": "إِيَّاكُمْ وَالظَّنَّ فَإِنَّ الظَّنَّ أَكْذَبُ الْحَدِيثِ",
+  "grade": "Sahih",
+  "gradeNote": "Degrés relevés dans le jeu de données ouvert : Ahmad Muhammad Shakir : ṣaḥīḥ ; Al-Albani : ṣaḥīḥ ; Bashar Awad Maarouf : ḥasan ; Zubayr ʿAlī Zaʾī : ṣaḥīḥ."
+ },
+ "t:2002": {
+  "ar": "مَا شَيْءٌ أَثْقَلُ فِي مِيزَانِ الْمُؤْمِنِ يَوْمَ الْقِيَامَةِ مِنْ خُلُقٍ حَسَنٍ وَإِنَّ اللَّهَ لَيَبْغَضُ الْفَاحِشَ الْبَذِيءَ",
+  "grade": "Sahih",
+  "gradeNote": "Degrés relevés dans le jeu de données ouvert : Ahmad Muhammad Shakir : ṣaḥīḥ ; Al-Albani : ṣaḥīḥ ; Bashar Awad Maarouf : ḥasan ; Zubayr ʿAlī Zaʾī : ṣaḥīḥ."
+ },
+ "t:2009": {
+  "ar": "الْحَيَاءُ مِنَ الإِيمَانِ وَالإِيمَانُ فِي الْجَنَّةِ وَالْبَذَاءُ مِنَ الْجَفَاءِ وَالْجَفَاءُ فِي النَّارِ",
+  "grade": "Sahih",
+  "gradeNote": "Degrés relevés dans le jeu de données ouvert : Ahmad Muhammad Shakir : ṣaḥīḥ ; Al-Albani : ṣaḥīḥ ; Bashar Awad Maarouf : ḥasan ; Zubayr ʿAlī Zaʾī : chaîne ḥasan."
+ },
+ "t:2011": {
+  "ar": "إِنَّ فِيكَ خَصْلَتَيْنِ يُحِبُّهُمَا اللَّهُ الْحِلْمُ وَالأَنَاةُ",
+  "grade": "Sahih",
+  "gradeNote": "Degrés relevés dans le jeu de données ouvert : Ahmad Muhammad Shakir : ṣaḥīḥ ; Al-Albani : ṣaḥīḥ ; Zubayr ʿAlī Zaʾī : ṣaḥīḥ."
+ },
+ "t:2013": {
+  "ar": "مَنْ أُعْطِيَ حَظَّهُ مِنَ الرِّفْقِ فَقَدْ أُعْطِيَ حَظَّهُ مِنَ الْخَيْرِ وَمَنْ حُرِمَ حَظَّهُ مِنَ الرِّفْقِ فَقَدْ حُرِمَ حَظَّهُ مِنَ الْخَيْرِ",
+  "grade": "Sahih",
+  "gradeNote": "Degrés relevés dans le jeu de données ouvert : Ahmad Muhammad Shakir : ṣaḥīḥ ; Al-Albani : ṣaḥīḥ ; Bashar Awad Maarouf : ḥasan ; Zubayr ʿAlī Zaʾī : chaîne ḥasan."
+ },
+ "t:2029": {
+  "ar": "مَا نَقَصَتْ صَدَقَةٌ مِنْ مَالٍ وَمَا زَادَ اللَّهُ رَجُلاً بِعَفْوٍ إِلاَّ عِزًّا وَمَا تَوَاضَعَ أَحَدٌ لِلَّهِ إِلاَّ رَفَعَهُ اللَّهُ",
+  "grade": "Sahih",
+  "gradeNote": "Degrés relevés dans le jeu de données ouvert : Ahmad Muhammad Shakir : ṣaḥīḥ ; Al-Albani : ṣaḥīḥ ; Bashar Awad Maarouf : ḥasan ; Zubayr ʿAlī Zaʾī : chaîne ṣaḥīḥ."
+ },
+ "t:2139": {
+  "ar": "لاَ يَرُدُّ الْقَضَاءَ إِلاَّ الدُّعَاءُ وَلاَ يَزِيدُ فِي الْعُمُرِ إِلاَّ الْبِرُّ",
+  "grade": "Hassan",
+  "gradeNote": "Degrés relevés dans le jeu de données ouvert : Ahmad Muhammad Shakir : ḥasan ; Al-Albani : ḥasan ; Bashar Awad Maarouf : ḥasan ; Zubayr ʿAlī Zaʾī : ḍaʿīf."
+ },
+ "t:2172": {
+  "ar": "مَنْ رَأَى مُنْكَرًا فَلْيُنْكِرْهُ بِيَدِهِ وَمَنْ لَمْ يَسْتَطِعْ فَبِلِسَانِهِ وَمَنْ لَمْ يَسْتَطِعْ فَبِقَلْبِهِ وَذَلِكَ أَضْعَفُ الإِيمَانِ",
+  "grade": "Sahih",
+  "gradeNote": "Degrés relevés dans le jeu de données ouvert : Ahmad Muhammad Shakir : ṣaḥīḥ ; Al-Albani : ṣaḥīḥ ; Zubayr ʿAlī Zaʾī : ṣaḥīḥ."
+ },
+ "t:2174": {
+  "ar": "إِنَّ مِنْ أَعْظَمِ الْجِهَادِ كَلِمَةَ عَدْلٍ عِنْدَ سُلْطَانٍ جَائِرٍ",
+  "grade": "Sahih",
+  "gradeNote": "Degrés relevés dans le jeu de données ouvert : Ahmad Muhammad Shakir : ṣaḥīḥ ; Al-Albani : ṣaḥīḥ ; Bashar Awad Maarouf : ḥasan ; Zubayr ʿAlī Zaʾī : ḥasan."
+ },
+ "t:2255": {
+  "ar": "انْصُرْ أَخَاكَ ظَالِمًا أَوْ مَظْلُومًا . قُلْنَا يَا رَسُولَ اللَّهِ نَصَرْتُهُ مَظْلُومًا فَكَيْفَ أَنْصُرُهُ ظَالِمًا قَالَ تَكُفُّهُ عَنِ الظُّلْمِ فَذَاكَ نَصْرُكَ إِيَّاهُ",
+  "grade": "Sahih",
+  "gradeNote": "Degrés relevés dans le jeu de données ouvert : Ahmad Muhammad Shakir : ṣaḥīḥ ; Al-Albani : ṣaḥīḥ ; Bashar Awad Maarouf : ḥasan ; Zubayr ʿAlī Zaʾī : ṣaḥīḥ."
+ },
+ "t:2260": {
+  "ar": "يَأْتِي عَلَى النَّاسِ زَمَانٌ الصَّابِرُ فِيهِمْ عَلَى دِينِهِ كَالْقَابِضِ عَلَى الْجَمْرِ",
+  "grade": "Sahih",
+  "gradeNote": "Degrés relevés dans le jeu de données ouvert : Ahmad Muhammad Shakir : ṣaḥīḥ ; Al-Albani : ṣaḥīḥ ; Zubayr ʿAlī Zaʾī : ḍaʿīf."
+ },
+ "t:2307": {
+  "ar": "أَكْثِرُوا ذِكْرَ هَاذِمِ اللَّذَّاتِ",
+  "grade": "Hassan",
+  "gradeNote": "Degrés relevés dans le jeu de données ouvert : Ahmad Muhammad Shakir : ḥasan ; Al-Albani : ḥasan ; Bashar Awad Maarouf : ḥasan ; Zubayr ʿAlī Zaʾī : chaîne ḥasan."
+ },
+ "t:2314": {
+  "ar": "إِنَّ الرَّجُلَ لَيَتَكَلَّمُ بِالْكَلِمَةِ لاَ يَرَى بِهَا بَأْسًا يَهْوِي بِهَا سَبْعِينَ خَرِيفًا فِي النَّارِ",
+  "grade": "Hassan",
+  "gradeNote": "Degrés relevés dans le jeu de données ouvert : Ahmad Muhammad Shakir : ḥasan ; Al-Albani : ḥasan ; Bashar Awad Maarouf : ḥasan ; Zubayr ʿAlī Zaʾī : ṣaḥīḥ."
+ },
+ "t:2317": {
+  "ar": "مِنْ حُسْنِ إِسْلاَمِ الْمَرْءِ تَرْكُهُ مَا لاَ يَعْنِيهِ",
+  "grade": "Sahih",
+  "gradeNote": "Degrés relevés dans le jeu de données ouvert : Ahmad Muhammad Shakir : ṣaḥīḥ ; Al-Albani : ṣaḥīḥ ; Bashar Awad Maarouf : ḥasan ; Zubayr ʿAlī Zaʾī : ḍaʿīf."
+ },
+ "t:2320": {
+  "ar": "لَوْ كَانَتِ الدُّنْيَا تَعْدِلُ عِنْدَ اللَّهِ جَنَاحَ بَعُوضَةٍ مَا سَقَى كَافِرًا مِنْهَا شَرْبَةَ مَاءٍ",
+  "grade": "Sahih",
+  "gradeNote": "Degrés relevés dans le jeu de données ouvert : Ahmad Muhammad Shakir : ṣaḥīḥ ; Al-Albani : ṣaḥīḥ ; Bashar Awad Maarouf : ṣaḥīḥ ; Zubayr ʿAlī Zaʾī : ḍaʿīf."
+ },
+ "t:2324": {
+  "ar": "الدُّنْيَا سِجْنُ الْمُؤْمِنِ وَجَنَّةُ الْكَافِرِ",
+  "grade": "Sahih",
+  "gradeNote": "Degrés relevés dans le jeu de données ouvert : Ahmad Muhammad Shakir : ṣaḥīḥ ; Al-Albani : ṣaḥīḥ ; Bashar Awad Maarouf : ḥasan ; Zubayr ʿAlī Zaʾī : ṣaḥīḥ."
+ }
+};

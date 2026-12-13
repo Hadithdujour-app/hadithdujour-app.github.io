@@ -1,4 +1,5 @@
 import type { Hadith } from "@/lib/types";
+import { BATCHES } from "./batches";
 
 /**
  * ─────────────────────────────────────────────────────────────────────────────
@@ -16,7 +17,7 @@ import type { Hadith } from "@/lib/types";
 
 const N = " "; // espace insécable : garde « , : » et les guillemets collés au mot
 
-export const HADITHS: Hadith[] = [
+const CORE: Hadith[] = [
   // ─────────────────────────────────────────────────────────── 1
   {
     id: "les-actes-valent-par-les-intentions",
@@ -1207,6 +1208,9 @@ export const HADITHS: Hadith[] = [
     },
   },
 ];
+
+/** Les 12 hadiths initiaux (rédigés à la main, translittération comprise), puis les lots importés des recueils. */
+export const HADITHS: Hadith[] = [...CORE, ...BATCHES];
 
 export const THEMES = Array.from(new Set(HADITHS.flatMap((h) => h.themes))).sort((a, b) =>
   a.localeCompare(b, "fr"),

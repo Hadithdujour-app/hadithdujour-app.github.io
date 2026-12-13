@@ -4,7 +4,7 @@ import { buildQuestions, coreOf, makeCloze, rng, squash, tokenize } from "./quiz
 /** Contrôles de cohérence d'un hadith (et de son kit de questions). Retourne la liste des problèmes. */
 export function validateHadith(h: Hadith, all: Hadith[] = [h]): string[] {
   const errs: string[] = [];
-  for (const f of ["id", "title", "arabic", "translit", "french", "explanation", "lesson", "example", "reflection", "narrator", "intro", "extractAr"] as const)
+  for (const f of ["id", "title", "arabic", "french", "explanation", "lesson", "example", "reflection", "narrator", "intro", "extractAr"] as const)
     if (!h[f] || !String(h[f]).trim()) errs.push(`Champ vide : ${f}`);
   if (!h.references?.length) errs.push("Aucune référence : un hadith sans source ne peut pas être publié.");
   for (const r of h.references ?? []) if (!r.number?.trim()) errs.push(`Référence sans numéro (${r.collection})`);

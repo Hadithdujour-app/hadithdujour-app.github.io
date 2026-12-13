@@ -155,7 +155,7 @@ export function HadithText({ h }: { h: Hadith }) {
           <ArabicBlock h={h} />
         </div>
         <Ornament className="my-5" />
-        {data.settings.showTranslit && (
+        {h.translit && data.settings.showTranslit && (
           <p className="mb-5 text-center text-[15px] italic leading-relaxed text-muted">{h.translit}</p>
         )}
         <p className="text-center font-display text-[1.45rem] leading-snug text-ink md:text-[1.65rem]">{quoted(h.french)}</p>
@@ -163,14 +163,16 @@ export function HadithText({ h }: { h: Hadith }) {
           <SourceBadges h={h} />
           <p className="mt-2 text-center text-xs text-muted">{h.gradeNote}</p>
         </div>
-        <div className="mt-5 flex justify-center">
-          <button
-            className="text-xs text-muted underline"
-            onClick={() => updateSettings({ showTranslit: !data.settings.showTranslit })}
-          >
-            {data.settings.showTranslit ? "Masquer la translittération" : "Afficher la translittération"}
-          </button>
-        </div>
+        {h.translit && (
+          <div className="mt-5 flex justify-center">
+            <button
+              className="text-xs text-muted underline"
+              onClick={() => updateSettings({ showTranslit: !data.settings.showTranslit })}
+            >
+              {data.settings.showTranslit ? "Masquer la translittération" : "Afficher la translittération"}
+            </button>
+          </div>
+        )}
       </div>
     </div>
   );

@@ -202,10 +202,10 @@ export function sourceQuestion(id: string, h: Hadith, r: () => number): QChoice 
     id,
     "source",
     "source",
-    "Dans quel recueil ce hadith est-il rapporté ?",
+    "Quel recueil est la référence principale de ce hadith ?",
     primary,
     wrong,
-    `Référence : ${refs}.`,
+    `Référence : ${refs}. Un même hadith peut figurer dans plusieurs recueils : c'est ici la référence principale qui est demandée.`,
     r,
   );
 }

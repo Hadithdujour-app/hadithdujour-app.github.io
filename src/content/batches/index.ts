@@ -1,0 +1,10 @@
+import type { Hadith } from "@/lib/types";
+import { B01 } from "./b01";
+import { B02 } from "./b02";
+import { B03 } from "./b03";
+import { B04 } from "./b04";
+import { B05 } from "./b05";
+import { B06 } from "./b06";
+
+/** Tous les lots importés des recueils, dans l'ordre de rotation du hadith du jour. */
+export const BATCHES: Hadith[] = [...B01, ...B02, ...B03, ...B04, ...B05, ...B06];
