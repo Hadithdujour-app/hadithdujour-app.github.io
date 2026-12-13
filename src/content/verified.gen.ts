@@ -1,5 +1,5 @@
-// FICHIER GÉNÉRÉ — hadiths dont le texte arabe, la source et le degré ont été retrouvés dans l'Encyclopédie du Hadith (hadeethenc.com).
-// Seuls ces hadiths sont affichés dans l'application. Les autres sont conservés dans le dépôt mais exclus tant qu'ils ne sont pas vérifiés.
+// FICHIER GÉNÉRÉ — hadiths dont le texte arabe est identique à celui de l'Encyclopédie du Hadith (hadeethenc.com),
+// avec le recueil cité dans l'attribution et un degré concordant. Seuls ces hadiths sont affichés dans l'application.
 export const VERIFIED: Record<string, { he: string; attribution: string }> = {
   "aimer-pour-son-frere": { he: "4717", attribution: "Rapporté par Al Bukhârî et Muslim" },
   "apprendre-et-enseigner-le-coran": { he: "5913", attribution: "Rapporté par Al Bukhârî" },
@@ -9,19 +9,15 @@ export const VERIFIED: Record<string, { he: string; attribution: string }> = {
   "b-1302": { he: "3295", attribution: "Rapporté par Al-Bukhârî et Muslim" },
   "b-1393": { he: "5364", attribution: "Rapporté par Al Bukhârî" },
   "b-1521": { he: "2758", attribution: "Rapporté par Al Bukhârî et Muslim" },
-  "b-2072": { he: "3752", attribution: "Rapporté par Al-Bûkhârî" },
   "b-2076": { he: "3716", attribution: "Rapporté par Al Bukhârî" },
   "b-2447": { he: "5328", attribution: "Rapporté par Muslim - Rapporté par Al-Bukhârî et Muslim" },
   "b-2457": { he: "5474", attribution: "Rapporté par Al Bukhârî et Muslim" },
-  "b-2591": { he: "5823", attribution: "Rapporté par Al-Bukhârî et Muslim" },
   "b-2621": { he: "6073", attribution: "Rapporté par Al-Bukhârî et Muslim" },
   "b-2692": { he: "3853", attribution: "Rapporté par Al-Bukhârî et Muslim" },
   "b-2697": { he: "4792", attribution: "Rapporté par Al Bukhârî et Muslim" },
-  "b-2707": { he: "4568", attribution: "Rapporté par Al Bukhârî et Muslim" },
   "b-3276": { he: "65013", attribution: "Rapporté par Al Bukhârî et Muslim" },
   "b-3336": { he: "6367", attribution: "Rapporté par Al-Bukhârî et Muslim dans ses deux versions" },
   "b-3445": { he: "3406", attribution: "Rapporté par Al Bukhârî" },
-  "b-3484": { he: "66523", attribution: "Rapporté par Al Bukhârî" },
   "b-3509": { he: "3633", attribution: "Rapporté par Al-Bûkhârî" },
   "b-3559": { he: "5803", attribution: "Rapporté par Al Bukhârî et Muslim" },
   "b-38": { he: "4196", attribution: "Rapporté par Al Bukhârî et Muslim" },
@@ -39,7 +35,6 @@ export const VERIFIED: Record<string, { he: string; attribution: string }> = {
   "b-6231": { he: "5352", attribution: "Rapporté par Al-Bukhârî et Muslim" },
   "b-6269": { he: "5350", attribution: "Rapporté par Al-Bukhârî et Muslim" },
   "b-6307": { he: "4808", attribution: "Rapporté par Al-Bûkhârî" },
-  "b-6309": { he: "4313", attribution: "Rapporté par Al-Bukhârî et Muslim" },
   "b-6389": { he: "5502", attribution: "Rapporté par Al Bukhârî et Muslim" },
   "b-6405": { he: "5516", attribution: "Rapporté par Al Bukhârî et Muslim" },
   "b-6416": { he: "4704", attribution: "Rapporté par Al Bukhârî" },
@@ -64,7 +59,6 @@ export const VERIFIED: Record<string, { he: string; attribution: string }> = {
   "d-4682": { he: "5792", attribution: "Rapporté par Abû Dâwud, At-Tirmidhî et Ahmad" },
   "d-4798": { he: "5799", attribution: "Rapporté par Abû Dâwud et Ahmad" },
   "d-4800": { he: "5804", attribution: "Rapporté par Abû Dâwud" },
-  "d-4843": { he: "3032", attribution: "Rapporté par Abû Dâwud" },
   "d-5101": { he: "8960", attribution: "Rapporté par An-Nassâ'î - Rapporté par Abû Dâwud - Rapporté par Aḥmad" },
   "d-5124": { he: "3017", attribution: "Rapporté par Aboû Dâoud, At-Tirmidhî, An-Nassâ'î dans \"As-Sounan Al-Koubrâ\" et par Aḥmad" },
   "d-5197": { he: "3621", attribution: "Rapporté par At-Tirmidhî - Rapporté par Abû Dâwud" },
@@ -77,7 +71,6 @@ export const VERIFIED: Record<string, { he: string; attribution: string }> = {
   "t-1905": { he: "5909", attribution: "Rapporté par Ibn Mâjah - Rapporté par At-Tirmidhî - Rapporté par Abû Dâwud - Rapporté par " },
   "t-1931": { he: "5514", attribution: "Rapporté par At-Tirmidhî et Ahmad" },
   "t-1987": { he: "4302", attribution: "Rapporté par At-Tirmidhî" },
-  "t-2008": { he: "3442", attribution: "Rapporté par Ibn Mâjah - Rapporté par At-Tirmidhî - Rapporté par Aḥmad" },
   "t-2146": { he: "65040", attribution: "Rapporté par At-Tirmidhî" },
   "t-2320": { he: "3695", attribution: "Rapporté par At-Tirmidhî" },
   "t-2336": { he: "3736", attribution: "Rapporté par At-Tirmidhî - Rapporté par An-Nassâ'î - Rapporté par Aḥmad" },
@@ -88,6 +81,5 @@ export const VERIFIED: Record<string, { he: string; attribution: string }> = {
   "t-3370": { he: "5509", attribution: "Rapporté par At-Tirmidhî, Ibn Mâjah et Amad" },
   "t-3383": { he: "3567", attribution: "Rapporté par At-Tirmidhî, An-Nassâ'î dans : As-Sunan Al Kubrâ et par Ibn Mâjah" },
   "t-747": { he: "5908", attribution: "Rapporté par At-Tirmidhî - Rapporté par Muslim" },
-  "t-807": { he: "6271", attribution: "Rapporté par Ibn Mâjah - Rapporté par At-Tirmidhî - Rapporté par An-Nassâ'î - Rapporté par" },
   "t-969": { he: "6256", attribution: "Rapporté par Ibn Mâjah - Rapporté par At-Tirmidhî - Rapporté par Abû Dâwud - Rapporté par " },
 };

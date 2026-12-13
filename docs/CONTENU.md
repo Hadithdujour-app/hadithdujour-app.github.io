@@ -58,6 +58,6 @@ enregistrée localement puis synchronisée au retour du réseau. Testé : pages 
 
 ## Politique « sources ultra fiables » (vérification croisée)
 
-Seuls sont affichés les hadiths **retrouvés dans l'Encyclopédie du Hadith (hadeethenc.com)** : texte arabe identique (≥ 80 %), recueil cité dans l'attribution et degré concordant. Liste : `src/content/verified.gen.ts` (89 hadiths).
-Les autres hadiths (≈ 346) restent dans le dépôt (`ALL_HADITHS`) mais sont **exclus de l'application** tant qu'ils ne sont pas vérifiés sur une source de référence. sunnah.com n'a pas pu être interrogé automatiquement (protection anti-robot) : les liens « vérifier ↗ » restent à utiliser à la main.
+Seuls sont affichés les hadiths **retrouvés dans l'Encyclopédie du Hadith (hadeethenc.com)** : texte arabe identique (100 %), recueil cité dans l'attribution et degré concordant. Liste : `src/content/verified.gen.ts` (81 hadiths).
+Les autres hadiths (≈ 354) restent dans le dépôt (`ALL_HADITHS`) mais sont **exclus de l'application** tant qu'ils ne sont pas vérifiés sur une source de référence. sunnah.com n'a pas pu être interrogé automatiquement (protection anti-robot) : les liens « vérifier ↗ » restent à utiliser à la main.
 Les traductions, explications et quiz restent rédigés par l'équipe NOUR (non relus).
