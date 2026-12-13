@@ -9,6 +9,7 @@ import { HadithText } from "@/components/HadithView";
 import { Icon } from "@/components/Icon";
 import { validateHadith } from "@/lib/validate";
 import { buildQuestions, COLLECTIONS } from "@/lib/quiz";
+import { HADITHS } from "@/content/hadiths";
 import type { Hadith, QuizBundle } from "@/lib/types";
 import { cx } from "@/lib/utils";
 
@@ -129,6 +130,31 @@ export default function Admin() {
     void load();
   };
 
+  const importBundled = async () => {
+    if (!supabase) return;
+    const have = new Set(rows.map((r) => r.h.id));
+    const todo = HADITHS.filter((h) => !have.has(h.id));
+    if (!todo.length) return setMsg({ ok: true, t: "Tous les hadiths embarqués sont déjà en base." });
+    setBusy(true);
+    let done = 0;
+    for (let i = 0; i < todo.length; i += 20) {
+      const part = todo.slice(i, i + 20);
+      const r1 = await supabase.from("hadiths").upsert(part.map((h) => ({
+        id: h.id, title: h.title, themes: h.themes, narrator: h.narrator, intro: h.intro, arabic: h.arabic, extract_ar: h.extractAr,
+        translit: h.translit, french: h.french, grade: h.grade, grade_note: h.gradeNote, explanation: h.explanation, lesson: h.lesson,
+        example: h.example, reflection: h.reflection, quiz: h.quiz, status: "pending",
+      })), { onConflict: "id", ignoreDuplicates: true });
+      if (r1.error) { setBusy(false); return setMsg({ ok: false, t: `Import interrompu après ${done} hadiths : ${r1.error.message}` }); }
+      const refs = part.flatMap((h) => h.references.map((x, k) => ({ hadith_id: h.id, position: k, collection: x.collection, number: x.number, note: x.note ?? null })));
+      const r2 = await supabase.from("hadith_references").upsert(refs, { onConflict: "hadith_id,position", ignoreDuplicates: true });
+      if (r2.error) { setBusy(false); return setMsg({ ok: false, t: `Références : ${r2.error.message}` }); }
+      done += part.length;
+    }
+    setBusy(false);
+    setMsg({ ok: true, t: `${done} hadiths importés « en attente de vérification » ✓` });
+    void load();
+  };
+
   const set = (patch: Partial<Hadith>) => cur && setCur({ ...cur, h: { ...cur.h, ...patch } });
   const probs = problems(cur);
 
@@ -213,8 +239,15 @@ export default function Admin() {
   return (
     <div className="space-y-5">
       <PageHeader title="Administration" subtitle="Brouillon → en attente de vérification → publié. Rien n'est publié automatiquement." right={<button className="btn btn-primary btn-sm" onClick={() => { setCur(emptyDraft()); setMsg(null); }}><Icon name="plus" className="h-4 w-4" /> Nouveau</button>} />
-      {msg && <p className="text-sm text-bad">{msg.t}</p>}
-      {rows.length === 0 ? <p className="text-muted">Aucun hadith en base. Importe le jeu de départ avec <code>supabase/seed.sql</code> ou crée-en un.</p> : (
+      {msg && !msg.ok && <p className="text-sm text-bad">{msg.t}</p>}
+      {HADITHS.some((h) => !rows.some((r) => r.h.id === h.id)) && (
+        <div className="card space-y-2 p-4">
+          <p className="text-sm">{HADITHS.filter((h) => !rows.some((r) => r.h.id === h.id)).length} hadiths de l'application ne sont pas encore en base. L'import les ajoute <strong>en attente de vérification</strong> (rien n'est publié), avec leur source.</p>
+          <button className="btn btn-primary btn-sm" disabled={busy} onClick={importBundled}>{busy ? "Import en cours…" : "Importer les hadiths dans la base"}</button>
+        </div>
+      )}
+      {msg && msg.ok && <p className="text-sm text-ok">{msg.t}</p>}
+      {rows.length === 0 ? <p className="text-muted">Aucun hadith en base pour l'instant.</p> : (
         <ul className="space-y-2">
           {rows.map((r) => (
             <li key={r.h.id}>

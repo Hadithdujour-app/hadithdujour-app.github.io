@@ -5,7 +5,7 @@ import { asset } from "@/lib/utils";
 import { useNour } from "@/lib/store";
 import { Icon } from "./Icon";
 
-const ROUTES = ["", "hadith/", "questions/", "revisions/", "salle/", "bibliotheque/", "favoris/", "evolution/", "profil/", "a-propos/", "connexion/"];
+const ROUTES = ["", "hadith/", "questions/", "revisions/", "salle/", "bibliotheque/", "favoris/", "evolution/", "profil/", "a-propos/", "ressources/", "connexion/"];
 
 /** Enregistre le service worker et télécharge discrètement toutes les pages pour un usage hors ligne. */
 export function OfflineSupport() {

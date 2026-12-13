@@ -9,6 +9,7 @@ import { speak, stopSpeaking, ttsSupported } from "@/lib/tts";
 import { copyText, cx } from "@/lib/utils";
 import { renderHadithCard } from "@/lib/share-card";
 import { squash } from "@/lib/quiz";
+import { sourceUrl } from "@/lib/sources";
 
 export function gradeColor(g: string) {
   return g === "Sahih" ? "bg-ok/15 text-ok border-ok/30" : g === "Hassan" ? "bg-gold/15 text-gold border-gold/40" : "bg-bad/15 text-bad border-bad/30";
@@ -137,6 +138,11 @@ export function SourceBadges({ h }: { h: Hadith }) {
         <span key={r.collection + r.number} className="chip">
           {r.collection} · n° {r.number}
           {r.note ? ` (${r.note})` : ""}
+          {sourceUrl(r) && (
+            <a href={sourceUrl(r)!} target="_blank" rel="noopener noreferrer" className="ml-1.5 underline" aria-label={`Vérifier ${r.collection} n° ${r.number} sur sunnah.com (nouvel onglet)`}>
+              vérifier ↗
+            </a>
+          )}
         </span>
       ))}
     </div>
