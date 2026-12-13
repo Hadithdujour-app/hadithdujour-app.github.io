@@ -26,17 +26,18 @@ export const HADITHS: Hadith[] = [
     intro: "Avant d'agir, regarde dans ton cœur : pourquoi le fais-tu ?",
     extractAr: "إِنَّمَا الْأَعْمَالُ بِالنِّيَّاتِ",
     arabic:
-      "إِنَّمَا الْأَعْمَالُ بِالنِّيَّاتِ، وَإِنَّمَا لِكُلِّ امْرِئٍ مَا نَوَى، فَمَنْ كَانَتْ هِجْرَتُهُ إِلَى اللَّهِ وَرَسُولِهِ فَهِجْرَتُهُ إِلَى اللَّهِ وَرَسُولِهِ، وَمَنْ كَانَتْ هِجْرَتُهُ لِدُنْيَا يُصِيبُهَا أَوِ امْرَأَةٍ يَنْكِحُهَا فَهِجْرَتُهُ إِلَى مَا هَاجَرَ إِلَيْهِ",
+      "إِنَّمَا الْأَعْمَالُ بِالنِّيَّاتِ، وَإِنَّمَا لِكُلِّ امْرِئٍ مَا نَوَى، فَمَنْ كَانَتْ هِجْرَتُهُ إِلَى اللَّهِ وَرَسُولِهِ فَهِجْرَتُهُ إِلَى اللَّهِ وَرَسُولِهِ، وَمَنْ كَانَتْ هِجْرَتُهُ لِدُنْيَا يُصِيبُهَا أَوِ امْرَأَةٍ يَتَزَوَّجُهَا فَهِجْرَتُهُ إِلَى مَا هَاجَرَ إِلَيْهِ",
     translit:
-      "Innamā l-aʿmālu bi-n-niyyāt, wa innamā li-kulli mri'in mā nawā. Fa-man kānat hijratuhu ilā Llāhi wa Rasūlihi fa-hijratuhu ilā Llāhi wa Rasūlih, wa man kānat hijratuhu li-dunyā yuṣībuhā awi mra'atin yankiḥuhā fa-hijratuhu ilā mā hājara ilayh.",
+      "Innamā l-aʿmālu bi-n-niyyāt, wa innamā li-kulli mri'in mā nawā. Fa-man kānat hijratuhu ilā Llāhi wa Rasūlihi fa-hijratuhu ilā Llāhi wa Rasūlih, wa man kānat hijratuhu li-dunyā yuṣībuhā awi mra'atin yatazawwajuhā fa-hijratuhu ilā mā hājara ilayh.",
     french:
       "Les actes ne valent que par les intentions, et chacun n'aura que ce qu'il a eu l'intention de faire. Celui dont l'émigration était pour Allah et Son Messager, son émigration est pour Allah et Son Messager. Et celui dont l'émigration était pour des biens de ce monde qu'il voulait acquérir, ou pour une femme qu'il voulait épouser, son émigration est pour ce vers quoi il a émigré.",
     references: [
-      { collection: "Sahih Al-Bukhari", number: "1" },
-      { collection: "Sahih Muslim", number: "1907" },
+      { collection: "Sahih Al-Bukhari", number: "1", note: "version un peu plus courte (sans la 1re partie sur la hijra vers Allah)" },
+      { collection: "Sahih Muslim", number: "1907", note: "texte complet, à quelques variantes de mots près" },
+      { collection: "Sunan Abu Dawud", number: "2201", note: "texte identique mot à mot à celui affiché" },
     ],
     grade: "Sahih",
-    gradeNote: "Rapporté par al-Bukhari et Muslim (muttafaq ʿalayh).",
+    gradeNote: "Rapporté par al-Bukhari et Muslim (muttafaq ʿalayh) ; ṣaḥīḥ aussi chez Abu Dawud.",
     explanation:
       "Ce hadith est l'un des fondements de la religion : il enseigne que la valeur d'une action ne dépend pas seulement de son apparence, mais de ce qui l'anime dans le cœur. Il est prononcé à propos de l'émigration (hijra) vers Médine : deux personnes pouvaient faire le même voyage, l'une pour plaire à Allah, l'autre pour un avantage de ce monde. De nombreux savants le considèrent comme l'un des hadiths les plus importants, et l'imam an-Nawawi l'a placé en tête de ses « Quarante hadiths ». (Commentaire pédagogique : ce paragraphe n'est pas une parole du Prophète ﷺ.)",
     lesson:
@@ -141,7 +142,7 @@ export const HADITHS: Hadith[] = [
       "Aucun d'entre vous ne croit tant qu'il n'aime pas pour son frère ce qu'il aime pour lui-même.",
     references: [
       { collection: "Sahih Al-Bukhari", number: "13" },
-      { collection: "Sahih Muslim", number: "45", note: "formulation très proche" },
+      { collection: "Sahih Muslim", number: "45", note: "formulation proche : ajoute « ou son voisin »" },
     ],
     grade: "Sahih",
     gradeNote: "Rapporté par al-Bukhari et Muslim (muttafaq ʿalayh).",
@@ -530,16 +531,16 @@ export const HADITHS: Hadith[] = [
     themes: ["Constance", "Foi"],
     narrator: "ʿĀʾisha, mère des croyants (qu'Allah l'agrée)",
     intro: "Mieux vaut un petit geste chaque jour qu'un grand effort sans suite.",
-    extractAr: "أَحَبُّ الْأَعْمَالِ إِلَى اللَّهِ أَدْوَمُهَا",
-    arabic: "أَحَبُّ الْأَعْمَالِ إِلَى اللَّهِ أَدْوَمُهَا وَإِنْ قَلَّ",
-    translit: "Aḥabbu l-aʿmāli ilā Llāhi adwamuhā wa in qall.",
+    extractAr: "أَحَبُّ الْأَعْمَالِ إِلَى اللَّهِ تَعَالَى",
+    arabic: "أَحَبُّ الْأَعْمَالِ إِلَى اللَّهِ تَعَالَى أَدْوَمُهَا وَإِنْ قَلَّ",
+    translit: "Aḥabbu l-aʿmāli ilā Llāhi taʿālā adwamuhā wa in qall.",
     french: "L'acte le plus aimé d'Allah est celui qui est le plus régulier, même s'il est minime.",
     references: [
-      { collection: "Sahih Al-Bukhari", number: "6464" },
-      { collection: "Sahih Muslim", number: "783", note: "formulation proche" },
+      { collection: "Sahih Muslim", number: "783b" },
+      { collection: "Sahih Al-Bukhari", number: "6465", note: "même enseignement, rapporté en réponse à une question" },
     ],
     grade: "Sahih",
-    gradeNote: "Rapporté par al-Bukhari et Muslim (muttafaq ʿalayh).",
+    gradeNote: "Rapporté par Muslim (texte ci-dessus) et, sous une forme voisine, par al-Bukhari.",
     explanation:
       "Ce hadith invite à la constance plutôt qu'à l'élan ponctuel. Un effort important mais éphémère s'épuise ; un petit acte accompli chaque jour construit une habitude et un lien durable avec Allah. Les savants en tirent un principe d'équilibre : choisir un programme que l'on peut tenir durablement. (Commentaire pédagogique.)",
     lesson:
@@ -731,7 +732,7 @@ export const HADITHS: Hadith[] = [
     references: [{ collection: "Jami' At-Tirmidhi", number: "1956" }],
     grade: "Hassan",
     gradeNote:
-      "At-Tirmidhi le qualifie de ḥasan (gharīb) ; des spécialistes contemporains l'ont authentifié. À re-vérifier par le relecteur.",
+      "At-Tirmidhi : « ḥasan gharīb » ; jugé ṣaḥīḥ par al-Albani et Ahmad Shakir (chaîne ḥasan selon Zubayr ʿAlī Zaʾī).",
     explanation:
       "L'aumône (ṣadaqa) ne se limite pas à l'argent : tout bien accompli pour plaire à Allah et faire du bien à autrui peut en être une. Ce hadith montre que même un simple sourire sincère, qui rassure et réchauffe, a de la valeur. Il s'agit de la ṣadaqa ordinaire, sans rapport avec la zakat obligatoire. (Commentaire pédagogique.)",
     lesson:
@@ -819,11 +820,11 @@ export const HADITHS: Hadith[] = [
     french: "Ne remercie pas Allah celui qui ne remercie pas les gens.",
     references: [
       { collection: "Sunan Abu Dawud", number: "4811" },
-      { collection: "Jami' At-Tirmidhi", number: "1954" },
+      { collection: "Jami' At-Tirmidhi", number: "1954", note: "formulation inversée : « Celui qui ne remercie pas les gens ne remercie pas Allah »" },
     ],
     grade: "Sahih",
     gradeNote:
-      "At-Tirmidhi : ḥasan ṣaḥīḥ ; authentifié par al-Albani. À re-vérifier par le relecteur.",
+      "Abu Dawud 4811 : ṣaḥīḥ selon al-Albani. At-Tirmidhi (1954) : « ḥasan ṣaḥīḥ ».",
     explanation:
       "Les savants proposent deux lectures complémentaires : soit la gratitude envers Allah n'est pas complète chez celui qui ne reconnaît pas les bienfaits que les gens lui font, soit celui qui a l'habitude de renier le bien des gens a aussi l'habitude de renier les bienfaits d'Allah. Dans les deux cas, la reconnaissance envers les créatures fait partie de la reconnaissance envers le Créateur. (Commentaire pédagogique.)",
     lesson:
@@ -918,11 +919,10 @@ export const HADITHS: Hadith[] = [
     translit: "Yassirū wa lā tuʿassirū, wa bashshirū wa lā tunaffirū.",
     french: "Facilitez et ne compliquez pas, annoncez de bonnes nouvelles et ne faites pas fuir.",
     references: [
-      { collection: "Sahih Al-Bukhari", number: "69" },
-      { collection: "Sahih Muslim", number: "1734" },
+      { collection: "Sahih Al-Bukhari", number: "69", note: "également rapporté par Muslim" },
     ],
     grade: "Sahih",
-    gradeNote: "Rapporté par al-Bukhari et Muslim (muttafaq ʿalayh).",
+    gradeNote: "Rapporté par al-Bukhari (également par Muslim).",
     explanation:
       "Le Prophète ﷺ donne ici une règle de conduite dans l'enseignement, le conseil et la vie sociale : alléger plutôt que compliquer, encourager plutôt que décourager. Cela n'est pas un appel à négliger les règles de la religion, mais à les transmettre avec douceur, progressivité et espoir. (Commentaire pédagogique.)",
     lesson:
@@ -1014,13 +1014,12 @@ export const HADITHS: Hadith[] = [
     intro: "Deux phrases très courtes, que l'on peut dire en tout lieu, et qui pèsent lourd.",
     extractAr: "كَلِمَتَانِ خَفِيفَتَانِ عَلَى اللِّسَانِ",
     arabic:
-      "كَلِمَتَانِ خَفِيفَتَانِ عَلَى اللِّسَانِ، ثَقِيلَتَانِ فِي الْمِيزَانِ، حَبِيبَتَانِ إِلَى الرَّحْمَنِ: سُبْحَانَ اللَّهِ وَبِحَمْدِهِ، سُبْحَانَ اللَّهِ الْعَظِيمِ",
+      "كَلِمَتَانِ خَفِيفَتَانِ عَلَى اللِّسَانِ، ثَقِيلَتَانِ فِي الْمِيزَانِ، حَبِيبَتَانِ إِلَى الرَّحْمَنِ: سُبْحَانَ اللَّهِ الْعَظِيمِ، سُبْحَانَ اللَّهِ وَبِحَمْدِهِ",
     translit:
-      "Kalimatāni khafīfatāni ʿalā l-lisān, thaqīlatāni fī l-mīzān, ḥabībatāni ilā r-Raḥmān : Subḥāna Llāhi wa bi-ḥamdihi, Subḥāna Llāhi l-ʿAẓīm.",
-    french: `Deux paroles sont légères pour la langue, lourdes dans la balance, et aimées du Tout-Miséricordieux${N}: «${N}Gloire à Allah et louange à Lui${N}», «${N}Gloire à Allah, le Très-Grand${N}».`,
+      "Kalimatāni khafīfatāni ʿalā l-lisān, thaqīlatāni fī l-mīzān, ḥabībatāni ilā r-Raḥmān : Subḥāna Llāhi l-ʿAẓīm, Subḥāna Llāhi wa bi-ḥamdih.",
+    french: `Deux paroles sont légères pour la langue, lourdes dans la balance, et aimées du Tout-Miséricordieux${N}: «${N}Gloire à Allah, le Très-Grand${N}», «${N}Gloire à Allah et louange à Lui${N}».`,
     references: [
-      { collection: "Sahih Al-Bukhari", number: "6406" },
-      { collection: "Sahih Al-Bukhari", number: "7563", note: "dernier hadith du Sahih" },
+      { collection: "Sahih Al-Bukhari", number: "6406", note: "également en 7563, avec un ordre des mots légèrement différent" },
     ],
     grade: "Sahih",
     gradeNote: "Rapporté par al-Bukhari (également par Muslim).",

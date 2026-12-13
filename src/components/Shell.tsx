@@ -7,6 +7,7 @@ import { useNour } from "@/lib/store";
 import { Icon } from "./Icon";
 import { Logo } from "./Ornament";
 import { Reminders } from "./Reminders";
+import { OfflineSupport } from "./Offline";
 import { cx } from "@/lib/utils";
 
 const MAIN = [
@@ -121,6 +122,7 @@ export function AppShell({ children }: { children: ReactNode }) {
         <main className="mx-auto w-full max-w-3xl flex-1 px-4 pb-28 pt-6 md:px-8 md:pb-16 md:pt-10">
           {!ready ? <Splash /> : (
             <>
+              <OfflineSupport />
               {mode === "local" && <LocalBanner configured={supabaseConfigured} />}
               {children}
             </>

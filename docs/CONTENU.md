@@ -18,3 +18,22 @@ Avant diffusion, une personne compétente doit vérifier, pour **chaque** hadith
 - Les « bonnes actions du jour » sont des suggestions pratiques, non des textes sourcés.
 
 Le contenu de départ est volontairement petit : mieux vaut peu de contenus vérifiés que beaucoup d'incertains.
+
+## Relecture des sources (vérification automatisée)
+
+`scripts/check-sources.ts` compare chaque texte arabe et chaque référence aux recueils ouverts
+(jeu de données fawazahmed0/hadith-api : Bukhari, Muslim, Abu Dawud, Tirmidhi) et à sunnah.com.
+
+- **Confirmés par numéro et texte** : Bukhari 10, 13, 69, 5027, 6018, 6114, 6406 ; Abu Dawud 2201, 4811 ; Tirmidhi 1956.
+- **Confirmés par le texte** (la numérotation Muslim du jeu de données diffère de sunnah.com) : Muslim 47, 55, 1907, 2609, 783b, 45.
+- **Variantes déclarées** dans une note de la référence : Bukhari 1, Muslim 1907, Muslim 45, Bukhari 6465, Tirmidhi 1954.
+- **Corrigé** : formulation arabe (hadith 1 et « actes réguliers »), ordre des formules (6406), grades et notes (sourire, remerciement), référence Muslim non confirmée supprimée.
+
+**Reste à faire par une personne compétente** (non vérifiable par machine) : vocalisation (tashkīl) de l'arabe,
+traductions françaises, explications, versets et invocations de `daily.ts`, numéros Muslim restants sur sunnah.com.
+Tout reste en statut « pending » tant qu'un relecteur n'a pas validé les 4 contrôles.
+
+## Mode hors ligne
+
+Service worker (`public/sw.js`) : pages et ressources mises en cache après la première visite ; progression
+enregistrée localement puis synchronisée au retour du réseau. Testé : pages principales accessibles hors ligne.
