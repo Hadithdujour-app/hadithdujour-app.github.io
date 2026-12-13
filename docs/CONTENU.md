@@ -37,3 +37,14 @@ Tout reste en statut « pending » tant qu'un relecteur n'a pas validé les 4 co
 
 Service worker (`public/sw.js`) : pages et ressources mises en cache après la première visite ; progression
 enregistrée localement puis synchronisée au retour du réseau. Testé : pages principales accessibles hors ligne.
+
+## Corpus de 202 hadiths (import depuis les recueils ouverts)
+
+- **12 hadiths d'origine** (`src/content/hadiths.ts`) : textes arabes, références et degrés relus contre les recueils (voir plus haut).
+- **190 hadiths importés** (`src/content/batches/b01…b09.ts`) : Bukhari (numérotation identique à sunnah.com), Tirmidhi et Abu Dawud (numéros et degrés d'Albani relevés dans le jeu de données ouvert fawazahmed0/hadith-api). Muslim n'est pas utilisé pour les nouveaux hadiths (numérotation du jeu de données différente de sunnah.com).
+- **Pipeline** : `scripts/extract-sources.ts` extrait le *matn* arabe (sans la chaîne de transmission) et le degré depuis les JSON ouverts et écrit `src/content/arabic.gen.ts` ; `src/content/build.ts` assemble chaque fiche à partir d'un format compact.
+- **Ce qui est vérifié automatiquement** : texte arabe et degré proviennent du jeu de données (aucun texte arabe n'est écrit à la main) ; `npm run validate:content` contrôle la structure (15 questions, vocabulaire présent dans la traduction, etc.).
+- **Ce qui n'est PAS vérifié automatiquement** : les traductions françaises, explications, leçons, exemples et quiz de ces 190 fiches sont rédigés pour l'application et restent au statut `pending`. Ils doivent être relus par une personne compétente avant toute diffusion large. Les traductions ont été confrontées au texte arabe et à la traduction anglaise du jeu de données, sans garantie d'exhaustivité.
+- **Limites connues** : pas de translittération pour les hadiths importés (le bloc est masqué quand elle est vide) ; vocalisation (tashkīl) telle que fournie par le jeu de données ; quiz plus génériques que ceux des 12 hadiths d'origine.
+- **Rotation quotidienne** : `hadithOfDay` choisit le hadith selon la date locale (changement à minuit, heure de l'appareil). L'ordre est dispersé de façon déterministe pour varier les thèmes d'un jour à l'autre. Avec 202 hadiths, le cycle dure 202 jours.
+- **Interface** : l'application est pensée pour le téléphone (colonne unique, navigation basse). Ouverte au-delà de minuit, elle bascule d'elle-même sur le nouveau hadith et les nouvelles questions (minuteur + retour au premier plan).

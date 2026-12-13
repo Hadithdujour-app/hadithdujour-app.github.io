@@ -98,9 +98,13 @@ export function NourProvider({ children }: { children: ReactNode }) {
     const tick = () => setDay(todayFn());
     const i = setInterval(tick, 60_000);
     document.addEventListener("visibilitychange", tick);
+    window.addEventListener("focus", tick);
+    window.addEventListener("pageshow", tick);
     return () => {
       clearInterval(i);
       document.removeEventListener("visibilitychange", tick);
+      window.removeEventListener("focus", tick);
+      window.removeEventListener("pageshow", tick);
     };
   }, []);
 

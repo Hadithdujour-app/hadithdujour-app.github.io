@@ -1210,7 +1210,19 @@ const CORE: Hadith[] = [
 ];
 
 /** Les 12 hadiths initiaux (rédigés à la main, translittération comprise), puis les lots importés des recueils. */
-export const HADITHS: Hadith[] = [...CORE, ...BATCHES];
+/**
+ * Ordre de rotation du hadith du jour : on « disperse » la liste avec un pas premier avec N
+ * pour que deux jours consécutifs ne portent pas sur le même thème ou le même recueil.
+ * Ordre déterministe : le hadith d'une date donnée ne change pas d'un appareil à l'autre.
+ */
+function spread<T>(list: T[]): T[] {
+  const n = list.length;
+  const gcd = (a: number, b: number): number => (b ? gcd(b, a % b) : a);
+  const step = [37, 31, 29, 23, 19, 17, 13, 11, 7].find((k) => gcd(k, n) === 1) ?? 1;
+  return list.map((_, i) => list[(i * step) % n]);
+}
+
+export const HADITHS: Hadith[] = spread([...CORE, ...BATCHES]);
 
 export const THEMES = Array.from(new Set(HADITHS.flatMap((h) => h.themes))).sort((a, b) =>
   a.localeCompare(b, "fr"),

@@ -41,7 +41,7 @@ function Inner() {
         des paroles du Prophète ﷺ. En cas de doute, consulte un savant ou le recueil d'origine.
       </Note>
 
-      <div className="sticky bottom-24 z-10 flex justify-center md:bottom-6">
+      <div className="sticky bottom-24 z-10 flex justify-center">
         <Link href={`/questions?id=${h.id}`} className="btn btn-primary px-7 py-3.5 text-base shadow-card">
           {quizDone ? "Refaire les questions" : "J'ai compris, je passe au quiz"} <Icon name="arrow" className="h-4 w-4" />
         </Link>
