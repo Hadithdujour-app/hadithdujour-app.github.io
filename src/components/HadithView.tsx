@@ -11,6 +11,7 @@ import { renderHadithCard } from "@/lib/share-card";
 import { squash } from "@/lib/quiz";
 import { sourceUrl } from "@/lib/sources";
 import { VERIFIED } from "@/content/verified.gen";
+import { HE_OVERRIDES } from "@/content/he.gen";
 
 export function gradeColor(g: string) {
   return g === "Sahih" ? "bg-ok/15 text-ok border-ok/30" : g === "Hassan" ? "bg-gold/15 text-gold border-gold/40" : "bg-bad/15 text-bad border-bad/30";
@@ -146,18 +147,24 @@ export function SourceBadges({ h }: { h: Hadith }) {
           )}
         </span>
       ))}
-      {VERIFIED[h.id] && (
-        <a
-          href={`https://hadeethenc.com/fr/browse/hadith/${VERIFIED[h.id].he}`}
-          target="_blank"
-          rel="noopener noreferrer"
-          className="chip"
-          aria-label="Voir ce hadith dans l'Encyclopédie du Hadith (nouvel onglet)"
-        >
-          Vérifié : HadeethEnc ↗
-        </a>
-      )}
     </div>
+  );
+}
+
+/** Source consultée pour ce hadith : lien vers la fiche de l'Encyclopédie du Hadith. */
+export function SourceLink({ h }: { h: Hadith }) {
+  const v = VERIFIED[h.id];
+  if (!v) return null;
+  const fromHe = !!HE_OVERRIDES[h.id.replace("-", ":")];
+  return (
+    <p className="mt-3 text-center text-xs text-muted">
+      Source :{" "}
+      <a href={`https://hadeethenc.com/fr/browse/hadith/${v.he}`} target="_blank" rel="noopener noreferrer" className="underline">
+        Encyclopédie du Hadith, fiche n° {v.he} ↗
+      </a>
+      {v.attribution ? ` (${v.attribution})` : ""}.{" "}
+      {fromHe ? "Traduction, transmetteur et commentaire repris de cette fiche." : "Texte arabe et degré confirmés par cette fiche."}
+    </p>
   );
 }
 
@@ -179,6 +186,7 @@ export function HadithText({ h }: { h: Hadith }) {
         <p className="text-center font-display text-[1.45rem] leading-snug text-ink md:text-[1.65rem]">{quoted(h.french)}</p>
         <div className="mt-6">
           <SourceBadges h={h} />
+          <SourceLink h={h} />
           <p className="mt-2 text-center text-xs text-muted">{h.gradeNote}</p>
         </div>
         {h.translit && (
