@@ -211,12 +211,19 @@ export function sourceQuestion(id: string, h: Hadith, r: () => number): QChoice 
 }
 
 export function recognitionQuestion(id: string, h: Hadith, all: Hadith[], r: () => number): QChoice {
-  const others = shuffle(
-    all.filter((x) => x.id !== h.id),
+  const own = extractFr(h);
+  const seen = new Set<string>([own]);
+  const others: string[] = [];
+  for (const x of shuffle(
+    all.filter((y) => y.id !== h.id),
     r,
-  )
-    .slice(0, 3)
-    .map((x) => extractFr(x));
+  )) {
+    const e = extractFr(x);
+    if (seen.has(e)) continue;
+    seen.add(e);
+    others.push(e);
+    if (others.length === 3) break;
+  }
   return choice(
     id,
     "recognition",
