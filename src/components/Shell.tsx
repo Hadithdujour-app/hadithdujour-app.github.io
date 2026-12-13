@@ -13,6 +13,7 @@ import { cx } from "@/lib/utils";
 const MAIN = [
   { href: "/", label: "Accueil", icon: "home" },
   { href: "/hadith", label: "Hadith du jour", icon: "book" },
+  { href: "/erudition", label: "Érudition", icon: "book" },
   { href: "/questions", label: "Mes questions", icon: "question" },
   { href: "/revisions", label: "Mes révisions", icon: "repeat" },
   { href: "/salle", label: "Salle de mémorisation", icon: "grid" },
@@ -20,19 +21,19 @@ const MAIN = [
   { href: "/favoris", label: "Mes favoris", icon: "heart" },
   { href: "/evolution", label: "Mon évolution", icon: "chart" },
   { href: "/profil", label: "Mon profil", icon: "user" },
-  { href: "/bases", label: "Quiz : bases de l'islam", icon: "book" },
   { href: "/ressources", label: "Ressources", icon: "library" },
   { href: "/a-propos", label: "À propos", icon: "info" },
 ];
 const TABS = [
   { href: "/", label: "Accueil", icon: "home" },
-  { href: "/hadith", label: "Hadith", icon: "book" },
+  { href: "/erudition", label: "Érudition", icon: "book" },
   { href: "/revisions", label: "Réviser", icon: "repeat" },
   { href: "/salle", label: "Jeux", icon: "grid" },
 ];
 
 function active(path: string, href: string) {
   const p = path.replace(/\/$/, "") || "/";
+  if (href === "/erudition" && (p === "/bases" || p.startsWith("/bases/"))) return true;
   return href === "/" ? p === "/" : p === href || p.startsWith(href + "/");
 }
 

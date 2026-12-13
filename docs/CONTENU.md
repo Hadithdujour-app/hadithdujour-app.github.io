@@ -63,3 +63,9 @@ Les autres hadiths (≈ 400) restent dans le dépôt (`ALL_HADITHS`) mais sont *
 Les traductions, explications et quiz restent rédigés par l'équipe NOUR (non relus).
 
 **Filtre « les plus solides » (dernière version)** : 35 hadiths conservés = texte arabe identique à 100 % à HadeethEnc, recueil Bukhari/Muslim cité par l'Encyclopédie, degré « authentique » concordant. Pour 27 d'entre eux (Bukhari), la **traduction française, le transmetteur, le commentaire et la leçon viennent de l'Encyclopédie** (`src/content/he.gen.ts`) ; les 8 hadiths d'origine gardent leur traduction relue. Restent rédigés par NOUR et non relus : l'accroche, l'exemple, la réflexion et les questions de quiz.
+
+## Section « Érudition »
+Remplace l'onglet « Hadith » (le hadith du jour reste sur l'accueil). Regroupe :
+- **Les bases de l'islam** (`/bases`, 51 questions, 3 niveaux) ;
+- **Le Coran par thèmes** (`/erudition/coran`, 55 questions : argent, amour, liberté, famille, Paradis, Enfer, savoir et patience).
+Chaque question du Coran s'appuie sur un verset dont l'arabe (textUthmani) et la traduction Hamidullah viennent de quran.com (`src/content/coran-verses.gen.ts`, notes de bas de page retirées) ; la bonne réponse est lue directement dans le verset. Le niveau 1 affiche le verset avant la question, le niveau 2 après. Les formulations et les mauvaises réponses sont de l'équipe : à faire relire par une personne de science.
