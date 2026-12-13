@@ -1,5 +1,6 @@
 import type { Hadith } from "@/lib/types";
 import { BATCHES } from "./batches";
+import { VERIFIED } from "./verified.gen";
 
 /**
  * ─────────────────────────────────────────────────────────────────────────────
@@ -1222,7 +1223,10 @@ function spread<T>(list: T[]): T[] {
   return list.map((_, i) => list[(i * step) % n]);
 }
 
-export const HADITHS: Hadith[] = spread([...CORE, ...BATCHES]);
+/** Tous les hadiths rédigés (y compris non vérifiés). */
+export const ALL_HADITHS: Hadith[] = [...CORE, ...BATCHES];
+/** Seuls les hadiths retrouvés dans une source de référence (voir verified.gen.ts) sont proposés. */
+export const HADITHS: Hadith[] = spread(ALL_HADITHS.filter((h) => VERIFIED[h.id]));
 
 export const THEMES = Array.from(new Set(HADITHS.flatMap((h) => h.themes))).sort((a, b) =>
   a.localeCompare(b, "fr"),

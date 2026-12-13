@@ -55,3 +55,9 @@ enregistrée localement puis synchronisée au retour du réseau. Testé : pages 
 - **Base Supabase** : projet `nour` (schéma, RLS, déclencheur de publication). Le bouton « Importer les hadiths dans la base » (Administration) insère les hadiths manquants en statut `pending` ; la publication exige les 4 contrôles et un relecteur.
 - **Liens de vérification** : chaque référence a un lien « vérifier ↗ » vers sunnah.com. La page « Ressources » liste des sites gratuits (adresses saisies de mémoire : à contrôler).
 - **Quiz « Bases de l'islam »** (`/bases`, données dans `src/content/basics.ts`) : 76 questions sur trois niveaux (Débutant, Intermédiaire, Avancé) : piliers, foi, prière, Coran, prophètes, Paradis et Enfer (portes, noms), histoire, calendrier. Rédigé par l'équipe NOUR, références indiquées seulement quand elles sont certaines ; **à faire relire par une personne de science**. Meilleurs scores enregistrés localement sur l'appareil.
+
+## Politique « sources ultra fiables » (vérification croisée)
+
+Seuls sont affichés les hadiths **retrouvés dans l'Encyclopédie du Hadith (hadeethenc.com)** : texte arabe identique (≥ 80 %), recueil cité dans l'attribution et degré concordant. Liste : `src/content/verified.gen.ts` (89 hadiths).
+Les autres hadiths (≈ 346) restent dans le dépôt (`ALL_HADITHS`) mais sont **exclus de l'application** tant qu'ils ne sont pas vérifiés sur une source de référence. sunnah.com n'a pas pu être interrogé automatiquement (protection anti-robot) : les liens « vérifier ↗ » restent à utiliser à la main.
+Les traductions, explications et quiz restent rédigés par l'équipe NOUR (non relus).

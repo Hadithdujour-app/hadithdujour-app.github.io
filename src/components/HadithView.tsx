@@ -10,6 +10,7 @@ import { copyText, cx } from "@/lib/utils";
 import { renderHadithCard } from "@/lib/share-card";
 import { squash } from "@/lib/quiz";
 import { sourceUrl } from "@/lib/sources";
+import { VERIFIED } from "@/content/verified.gen";
 
 export function gradeColor(g: string) {
   return g === "Sahih" ? "bg-ok/15 text-ok border-ok/30" : g === "Hassan" ? "bg-gold/15 text-gold border-gold/40" : "bg-bad/15 text-bad border-bad/30";
@@ -145,6 +146,17 @@ export function SourceBadges({ h }: { h: Hadith }) {
           )}
         </span>
       ))}
+      {VERIFIED[h.id] && (
+        <a
+          href={`https://hadeethenc.com/fr/browse/hadith/${VERIFIED[h.id].he}`}
+          target="_blank"
+          rel="noopener noreferrer"
+          className="chip"
+          aria-label="Voir ce hadith dans l'Encyclopédie du Hadith (nouvel onglet)"
+        >
+          Vérifié : HadeethEnc ↗
+        </a>
+      )}
     </div>
   );
 }
