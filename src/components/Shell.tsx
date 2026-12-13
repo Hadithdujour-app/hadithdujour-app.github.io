@@ -20,6 +20,7 @@ const MAIN = [
   { href: "/favoris", label: "Mes favoris", icon: "heart" },
   { href: "/evolution", label: "Mon évolution", icon: "chart" },
   { href: "/profil", label: "Mon profil", icon: "user" },
+  { href: "/bases", label: "Quiz : bases de l'islam", icon: "book" },
   { href: "/ressources", label: "Ressources", icon: "library" },
   { href: "/a-propos", label: "À propos", icon: "info" },
 ];

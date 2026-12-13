@@ -48,3 +48,10 @@ enregistrée localement puis synchronisée au retour du réseau. Testé : pages 
 - **Limites connues** : pas de translittération pour les hadiths importés (le bloc est masqué quand elle est vide) ; vocalisation (tashkīl) telle que fournie par le jeu de données ; quiz plus génériques que ceux des 12 hadiths d'origine.
 - **Rotation quotidienne** : `hadithOfDay` choisit le hadith selon la date locale (changement à minuit, heure de l'appareil). L'ordre est dispersé de façon déterministe pour varier les thèmes d'un jour à l'autre. Avec 202 hadiths, le cycle dure 202 jours.
 - **Interface** : l'application est pensée pour le téléphone (colonne unique, navigation basse). Ouverte au-delà de minuit, elle bascule d'elle-même sur le nouveau hadith et les nouvelles questions (minuteur + retour au premier plan).
+
+## Mise à jour : 423 hadiths, Supabase, Ressources, quiz « Bases de l'islam »
+
+- **Corpus** : 423 hadiths (12 d'origine + lots `b01…b16`). Même règle : arabe et degré issus du jeu de données ouvert ; traductions, explications et quiz rédigés pour l'application, **non relus**. Pour les hadiths Tirmidhi/Abu Dawud importés, le narrateur est « Un compagnon du Prophète ﷺ (voir la chaîne dans le recueil) » quand il n'a pas été vérifié.
+- **Base Supabase** : projet `nour` (schéma, RLS, déclencheur de publication). Le bouton « Importer les hadiths dans la base » (Administration) insère les hadiths manquants en statut `pending` ; la publication exige les 4 contrôles et un relecteur.
+- **Liens de vérification** : chaque référence a un lien « vérifier ↗ » vers sunnah.com. La page « Ressources » liste des sites gratuits (adresses saisies de mémoire : à contrôler).
+- **Quiz « Bases de l'islam »** (`/bases`, données dans `src/content/basics.ts`) : 76 questions sur trois niveaux (Débutant, Intermédiaire, Avancé) : piliers, foi, prière, Coran, prophètes, Paradis et Enfer (portes, noms), histoire, calendrier. Rédigé par l'équipe NOUR, références indiquées seulement quand elles sont certaines ; **à faire relire par une personne de science**. Meilleurs scores enregistrés localement sur l'appareil.
