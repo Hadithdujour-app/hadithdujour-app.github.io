@@ -1,5 +1,7 @@
 "use client";
 
+import { Glossed } from "@/components/Glossed";
+import { quoted } from "@/components/HadithView";
 import Link from "next/link";
 import { useNour } from "@/lib/store";
 import { frenchDate, dayIndex } from "@/lib/dates";
@@ -58,11 +60,12 @@ export default function Home() {
             <div className="relative">
               <p id="rappel" className="text-xs font-semibold uppercase tracking-[0.25em] text-gold">Ton rappel du jour</p>
               <h2 className="h-display mt-3 text-[1.7rem] leading-snug md:text-3xl">{h.title}</h2>
-              <p lang="ar" dir="rtl" className="arabic my-4 text-center text-[1.9rem] text-primary md:text-4xl" style={{ lineHeight: 2 }}>
-                {h.extractAr}
+              <p lang="ar" dir="rtl" className={`arabic my-4 text-center text-primary ${h.arabic.length > 120 ? "text-[1.5rem]" : "text-[1.9rem] md:text-4xl"}`} style={{ lineHeight: 2 }}>
+                {h.arabic}
               </p>
               <Ornament className="mb-4" />
-              <p className="mx-auto max-w-md text-[16px] text-muted">{h.intro}</p>
+              <Glossed text={quoted(h.french)} className="mx-auto max-w-md font-display text-[1.2rem] leading-snug text-ink" />
+              <p className="mx-auto mt-3 max-w-md text-sm text-muted">{h.narrator} · {h.references[0].collection}, n° {h.references[0].number}</p>
               {cta && (
                 <Link href={cta.href} className="btn btn-primary mt-6 px-7 py-3.5 text-base">
                   {cta.label} <Icon name="arrow" className="h-4 w-4" />
