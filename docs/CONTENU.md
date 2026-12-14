@@ -72,3 +72,6 @@ Chaque question du Coran s'appuie sur un verset dont l'arabe (textUthmani) et la
 
 ## Lexique (mots difficiles)
 `src/lib/glossary.ts` : ~90 mots du français (usuraire, gaspiller, débiteur, exhortation…) soulignés en pointillés dans la traduction des hadiths et des versets ; un appui affiche une définition d'une ligne (composant `Glossed`). Ce sont des définitions de vocabulaire, pas des explications religieuses. Pour ajouter un mot : une ligne dans `RAW`.
+
+## Exercices « en français » ou « en phonétique »
+L'élève choisit (profil, révisions, questions du jour) : exercices sur la traduction française, ou sur la phonétique (translittération de l'arabe). En phonétique, les trous à compléter, la reconstitution de phrase et les mots à écrire portent sur la translittération. Les 8 hadiths d'origine ont une translittération rédigée à la main ; pour les autres elle est générée automatiquement par `src/lib/phonetic.ts` à partir du texte arabe vocalisé (indiqué à l'élève, non relu par une personne de science). Les réponses écrites sont comparées de façon tolérante (accents, voyelles finales, lettres doublées) et l'écriture en lettres arabes est acceptée.

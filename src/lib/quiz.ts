@@ -1,3 +1,4 @@
+import { phoneticBlanks, phoneticKey, phoneticOrder, phoneticText } from "./phonetic";
 import type { Collection, Hadith, QChoice, QCloze, QFree, QOrder, Question, Skill } from "./types";
 
 // ───────── utilitaires ─────────
@@ -58,7 +59,7 @@ export function normalize(s: string): string {
     .toLowerCase()
     .normalize("NFD")
     .replace(/[̀-ͯ]/g, "")
-    .replace(/[’‘`]/g, "'")
+    .replace(/[’‘`ʿʻʾʼ]/g, "'")
     .replace(/[^a-z0-9'\- ]/g, " ")
     .replace(/\s+/g, " ")
     .trim();
@@ -304,11 +305,35 @@ export function recognitionQuestion(id: string, h: Hadith, all: Hadith[], r: () 
 
 // ───────── les 15 questions ─────────
 
-export function buildQuestions(h: Hadith, all: Hadith[], seed: string): Question[] {
+/** Mots de la translittération des autres hadiths (pour les mauvais choix du mode phonétique). */
+export function phoneticPool(all: Hadith[], excludeId?: string): string[] {
+  const set = new Set<string>();
+  for (const h of all) {
+    if (h.id === excludeId) continue;
+    for (const t of tokenize(phoneticText(h).text)) {
+      const c = coreOf(t);
+      if (c.length >= 4) set.add(c);
+    }
+  }
+  return Array.from(set);
+}
+
+export function buildQuestions(h: Hadith, all: Hadith[], seed: string, phonetic = false): Question[] {
   const r = rng(`${seed}|${h.id}`);
   const q = h.quiz;
-  const text = squash(h.french);
-  const pool = wordPool(all, h.id);
+  let text = squash(h.french);
+  let blanks = q.blanks;
+  let order = q.order;
+  let pool = wordPool(all, h.id);
+  let ph = false;
+  if (phonetic) {
+    const p = phoneticText(h).text;
+    const b = phoneticBlanks(p);
+    if (p && b.every((x) => x.length > 0)) {
+      text = p; blanks = b; order = phoneticOrder(p); pool = phoneticPool(all, h.id); ph = true;
+    }
+  }
+  const phx: Partial<QCloze> = ph ? { phonetic: true } : {};
   const id = (n: number) => `${h.id}#${n}`;
 
   const list: Question[] = [
@@ -328,9 +353,9 @@ export function buildQuestions(h: Hadith, all: Hadith[], seed: string): Question
     ),
     tfQuestion(id(5), q.trueFalse[1]),
     // 6–10 · mémorisation du texte et des mots importants
-    makeCloze(id(6), text, q.blanks[0], "bank", r, pool, { explanation: `Texte complet : « ${text} »` }),
-    makeOrder(id(7), q.order[0], r, { explanation: `Phrase : « ${squash(q.order[0])} »` }),
-    makeCloze(id(8), text, q.blanks[1], "bank", r, pool, { explanation: `Texte complet : « ${text} »` }),
+    makeCloze(id(6), text, blanks[0], "bank", r, pool, { ...phx, explanation: `Texte complet : « ${text} »` }),
+    makeOrder(id(7), order[0], r, { explanation: `Phrase : « ${squash(order[0])} »` }),
+    makeCloze(id(8), text, blanks[1], "bank", r, pool, { ...phx, explanation: `Texte complet : « ${text} »` }),
     sourceQuestion(id(9), h, r),
     recognitionQuestion(id(10), h, all, r),
     // 11–13 · approfondissement et application
@@ -346,15 +371,16 @@ export function buildQuestions(h: Hadith, all: Hadith[], seed: string): Question
       keys: q.freeKeys,
     } satisfies QFree,
     // 14–15 · vérification globale
-    makeCloze(id(14), text, q.blanks[2], "typed", r, pool, {
+    makeCloze(id(14), text, blanks[2], "typed", r, pool, {
+      ...phx,
       skill: "memoire",
-      prompt: "Retrouve de mémoire les mots manquants (écris-les).",
+      prompt: ph ? "Retrouve de mémoire les mots manquants (écris-les en phonétique ou en lettres arabes)." : "Retrouve de mémoire les mots manquants (écris-les).",
       explanation: `Texte complet : « ${text} »`,
     }),
-    makeOrder(id(15), q.order[1], r, {
+    makeOrder(id(15), order[1], r, {
       skill: "memoire",
       prompt: "Reconstitue ce passage du hadith dans l'ordre.",
-      explanation: `Passage : « ${squash(q.order[1])} »`,
+      explanation: `Passage : « ${squash(order[1])} »`,
     }),
   ];
 
@@ -368,7 +394,7 @@ export function buildQuestions(h: Hadith, all: Hadith[], seed: string): Question
 // ───────── vérifications ─────────
 
 export function checkCloze(q: QCloze, inputs: string[]): boolean[] {
-  return q.answers.map((a, i) => sameAnswer(inputs[i] ?? "", a));
+  return q.answers.map((a, i) => sameAnswer(inputs[i] ?? "", a) || (!!q.phonetic && !!(inputs[i] ?? "").trim() && phoneticKey(inputs[i] ?? "") === phoneticKey(a)));
 }
 
 export function checkOrder(q: QOrder, chosen: string[]): boolean {

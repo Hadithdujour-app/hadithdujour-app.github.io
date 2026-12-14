@@ -1,5 +1,6 @@
 "use client";
 
+import { ExerciseModeSwitch } from "@/components/ExerciseMode";
 import { useState } from "react";
 import Link from "next/link";
 import { useNour } from "@/lib/store";
@@ -109,6 +110,7 @@ export default function Profil() {
             <input id="size" type="range" min={0.8} max={1.6} step={0.1} value={s.arabicSize} onChange={(e) => updateSettings({ arabicSize: +e.target.value })} className="w-full accent-[rgb(var(--primary))]" />
             <p lang="ar" dir="rtl" className="arabic text-center text-primary" style={{ fontSize: `${1.6 * s.arabicSize}rem` }}>إِنَّمَا الْأَعْمَالُ بِالنِّيَّاتِ</p>
           </div>
+          <ExerciseModeSwitch />
           <Toggle label="Afficher la translittération" v={s.showTranslit} on={(v) => updateSettings({ showTranslit: v })} />
         </div>
       </Card>

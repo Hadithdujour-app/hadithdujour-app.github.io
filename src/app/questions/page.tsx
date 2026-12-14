@@ -1,5 +1,6 @@
 "use client";
 
+import { ExerciseModeSwitch, useExerciseMode } from "@/components/ExerciseMode";
 import { Suspense, useEffect, useMemo, useState } from "react";
 import Link from "next/link";
 import { useNour } from "@/lib/store";
@@ -14,10 +15,11 @@ import { addDays, frenchDate } from "@/lib/dates";
 function Inner() {
   const { ready, hadiths, discover, recordQuiz, data, day } = useNour();
   const { hadith: h } = useTarget();
+  const exMode = useExerciseMode();
   const [phase, setPhase] = useState<"intro" | "run" | "done">("intro");
   const [answers, setAnswers] = useState<Answer[]>([]);
   const prior = h ? data.results.filter((r) => r.kind === "daily" && r.hadithId === h.id) : [];
-  const questions = useMemo(() => (h ? buildQuestions(h, hadiths, `${day}|${prior.length}`) : []), [h, hadiths, day, prior.length]); // eslint-disable-line react-hooks/exhaustive-deps
+  const questions = useMemo(() => (h ? buildQuestions(h, hadiths, `${day}|${prior.length}`, exMode === "phonetic") : []), [h, hadiths, day, prior.length, exMode]); // eslint-disable-line react-hooks/exhaustive-deps
   const [frozen, setFrozen] = useState(questions);
 
   useEffect(() => {
@@ -26,7 +28,7 @@ function Inner() {
   useEffect(() => { if (phase === "intro") setFrozen(questions); }, [questions, phase]);
 
   if (!h) return <Empty title="Aucun hadith disponible" />;
-  const draftKey = `nour:draft:${h.id}:${day}:${prior.length}`;
+  const draftKey = `nour:draft:${h.id}:${day}:${prior.length}${exMode === "phonetic" ? ":ph" : ""}`;
 
   const finish = (a: Answer[]) => {
     const skills: Record<string, { ok: number; total: number }> = {};
@@ -58,6 +60,7 @@ function Inner() {
               Dernier résultat : {prior[prior.length - 1].correct}/{prior[prior.length - 1].total}
             </p>
           )}
+          <ExerciseModeSwitch hadith={h} className="mx-auto max-w-sm text-left" />
           <button className="btn btn-primary" onClick={() => setPhase("run")}>
             {hasDraft ? "Reprendre le quiz" : prior.length ? "Refaire le quiz" : "Commencer"} <Icon name="arrow" className="h-4 w-4" />
           </button>

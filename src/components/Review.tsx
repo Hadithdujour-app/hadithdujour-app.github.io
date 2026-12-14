@@ -2,7 +2,9 @@
 
 import { useMemo, useState } from "react";
 import type { Hadith, Question, Quality, ReviewLog } from "@/lib/types";
-import { buildQuestions, makeCloze, rng, wordPool } from "@/lib/quiz";
+import { buildQuestions, makeCloze, phoneticPool, rng, wordPool } from "@/lib/quiz";
+import { phoneticBlanks, phoneticText } from "@/lib/phonetic";
+import { ExerciseModeSwitch, useExerciseMode } from "./ExerciseMode";
 import { QuestionView } from "./QuestionView";
 import { QuizRunner, type Answer } from "./QuizRunner";
 import { ArabicBlock, HadithText } from "./HadithView";
@@ -40,18 +42,29 @@ export function ReviewCard({
   const [mode, setMode] = useState<Mode>(quick ? "cloze" : "read");
   const [score, setScore] = useState<number | undefined>(undefined);
   const [shown, setShown] = useState(false);
+  const exMode = useExerciseMode();
 
   const clozeQ = useMemo(() => {
     const r = rng(`${seed}|${hadith.id}|cz`);
+    if (exMode === "phonetic") {
+      const pt = squash(phoneticText(hadith).text);
+      const pb = phoneticBlanks(pt);
+      if (pt && pb[1].length && pb[2].length) {
+        const extra = { phonetic: true, explanation: `Texte complet : « ${pt} »` };
+        return quick
+          ? makeCloze(`${hadith.id}#pq`, pt, pb[1], "bank", r, phoneticPool(all, hadith.id), { prompt: "Retrouve les mots manquants (phonétique).", ...extra })
+          : makeCloze(`${hadith.id}#pc`, pt, pb[2], "typed", r, [], { prompt: "Écris de mémoire les mots manquants (en phonétique ou en lettres arabes).", ...extra });
+      }
+    }
     const text = squash(hadith.french);
     return quick
       ? makeCloze(`${hadith.id}#rq`, text, hadith.quiz.blanks[1], "bank", r, wordPool(all, hadith.id), { prompt: "Retrouve les mots manquants.", explanation: `Texte complet : « ${text} »` })
       : makeCloze(`${hadith.id}#rc`, text, hadith.quiz.blanks[2], "typed", r, [], { prompt: "Écris de mémoire les mots manquants.", explanation: `Texte complet : « ${text} »` });
-  }, [hadith, all, seed, quick]);
+  }, [hadith, all, seed, quick, exMode]);
   const quizQs = useMemo<Question[]>(() => {
-    const qs = buildQuestions(hadith, all, `${seed}|rev`);
+    const qs = buildQuestions(hadith, all, `${seed}|rev`, exMode === "phonetic");
     return [0, 3, 5, 8, 10].map((i) => qs[i]);
-  }, [hadith, all, seed]);
+  }, [hadith, all, seed, exMode]);
 
   const choose = (m: Mode) => {
     setMode(m);
@@ -79,6 +92,7 @@ export function ReviewCard({
       </div>
       <h2 className="font-display text-2xl">{hadith.title}</h2>
 
+      {phase === "choose" && <ExerciseModeSwitch hadith={hadith} className="card p-4" />}
       {phase === "choose" && (
         <div className="grid gap-3 sm:grid-cols-2">
           {MODES.map((m) => (

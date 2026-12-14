@@ -119,6 +119,8 @@ export interface QCloze extends QBase {
   answers: string[];
   mode: "bank" | "typed";
   bank?: string[];
+  /** texte en translittération : comparaison tolérante (voyelles finales, accents) */
+  phonetic?: boolean;
 }
 export interface QOrder extends QBase {
   type: "order";
@@ -193,6 +195,8 @@ export interface Settings {
   theme: "auto" | "light" | "dark";
   arabicSize: number; // 1 = normal
   showTranslit: boolean;
+  /** Exercices : sur la traduction française, ou en phonétique (translittération de l'arabe). */
+  exerciseMode?: "fr" | "phonetic";
   challengeStart: string | null;
 }
 
@@ -215,6 +219,7 @@ export const DEFAULT_SETTINGS: Settings = {
   theme: "auto",
   arabicSize: 1,
   showTranslit: true,
+  exerciseMode: "fr",
   challengeStart: null,
 };
 

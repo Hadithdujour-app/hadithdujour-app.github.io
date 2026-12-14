@@ -3,6 +3,7 @@ import { applyReview, newProgress, computeMastery } from "../src/lib/srs";
 import { computeStreak } from "../src/lib/stats";
 import { addDays } from "../src/lib/dates";
 import { HADITHS } from "../src/content/hadiths";
+import { phoneticKey } from "../src/lib/phonetic";
 import { buildQuestions, checkCloze, checkOrder, splitClauses, normalize, sameAnswer } from "../src/lib/quiz";
 import { buildGame } from "../src/lib/games";
 import { hadithOfDay } from "../src/lib/content";
@@ -125,6 +126,20 @@ t("un mot arabe écrit en arabe est accepté", () => {
   for (const [i, a] of ok) assert.equal(sameAnswer(i, a), true, `${i} ≈ ${a}`);
   const no: Array<[string, string]> = [["محمد", "Allah"], ["زكاة", "salat"], ["نبي", "messager"], ["الله", "Coran"], ["bonjour", "Allah"]];
   for (const [i, a] of no) assert.equal(sameAnswer(i, a), false, `${i} ≠ ${a}`);
+});
+t("mode phonétique : 15 questions valides pour chaque hadith", () => {
+  for (const h of HADITHS) {
+    const qs = buildQuestions(h, HADITHS, "t", true);
+    assert.equal(qs.length, 15, h.id);
+    const clozes = qs.filter((q) => q.type === "cloze");
+    assert.ok(clozes.length >= 2 && clozes.every((c) => c.type === "cloze" && c.answers.length > 0), h.id);
+    assert.ok(clozes.some((c) => c.type === "cloze" && c.phonetic), h.id);
+  }
+});
+t("clé phonétique tolérante", () => {
+  assert.equal(phoneticKey("ʿabduhu"), phoneticKey("abdouh"));
+  assert.equal(phoneticKey("Qāla"), phoneticKey("qal"));
+  assert.notEqual(phoneticKey("rajulu"), phoneticKey("jannata"));
 });
 t("computeMastery sans révision = à apprendre", () => { assert.equal(computeMastery({ reviews: [], stage: 0 }), "learn"); });
 
