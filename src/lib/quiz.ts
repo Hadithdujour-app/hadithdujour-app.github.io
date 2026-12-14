@@ -42,8 +42,14 @@ const PUNCT_EDGE = /^[^\p{L}\p{N}]+|[^\p{L}\p{N}]+$/gu;
 export const tokenize = (text: string) => text.trim().split(/ +/).filter(Boolean);
 export const coreOf = (token: string) => token.replace(PUNCT_EDGE, "");
 
+/** « الله » (avec ou sans voyelles, shadda, alif wasla) = « Allah » : même mot pour la comparaison des réponses. */
+const ALLAH_AR = /(?:[\u0627\u0671]\u0644{1,2}|\u0644\u0644)[\u0647\u0629]/gu;
+const AR_MARKS = /[\u064B-\u065F\u0670\u0640\u06D6-\u06ED]/gu;
+
 export function normalize(s: string): string {
   return s
+    .replace(AR_MARKS, "")
+    .replace(ALLAH_AR, "allah")
     .toLowerCase()
     .normalize("NFD")
     .replace(/[̀-ͯ]/g, "")

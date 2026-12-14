@@ -115,6 +115,10 @@ t("hadith du jour : programmé > rotation, stable pour une date", () => {
   assert.equal(hadithOfDay(scheduled, "2026-03-01")?.id, HADITHS[3].id);
 });
 t("normalisation des réponses saisies", () => { assert.equal(normalize("  L’Émigration "), "l'emigration"); });
+t("« الله » et « Allah » sont équivalents", () => {
+  for (const v of ["الله", "ٱللَّه", "اللّٰه", "لله", "Allah", "Allâh"]) assert.equal(normalize(v), "allah");
+  assert.equal(normalize("Quand الله veut"), "quand allah veut");
+});
 t("computeMastery sans révision = à apprendre", () => { assert.equal(computeMastery({ reviews: [], stage: 0 }), "learn"); });
 
 console.log(`\n${ok} tests réussis`);
