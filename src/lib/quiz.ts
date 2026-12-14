@@ -46,9 +46,14 @@ export const coreOf = (token: string) => token.replace(PUNCT_EDGE, "");
 const ALLAH_AR = /(?:[\u0627\u0671]\u0644{1,2}|\u0644\u0644)[\u0647\u0629]/gu;
 const AR_MARKS = /[\u064B-\u065F\u0670\u0640\u06D6-\u06ED]/gu;
 
+/** Formule de salutation sur le Prophète : ﷺ, « صلى الله عليه وسلم », « sallallahu alayhi wa sallam » → même mot. */
+const SALAT_NABI = /ﷺ|صلعم|\u0635\u0644\u0649\s+(?:\u0627\u0644\u0644\u0647|allah)\s+\u0639\u0644\u064A\u0647\s+\u0648\u0633\u0644\u0645|salla\s*llahu\s+alayhi\s+wa\s+sallam/giu;
+
 export function normalize(s: string): string {
   return s
     .replace(AR_MARKS, "")
+    .replace(/\u0635\u0644\u0649\s+\u0627\u0644\u0644\u0647\s+\u0639\u0644\u064A\u0647\s+\u0648\u0633\u0644\u0645/gu, "ﷺ")
+    .replace(SALAT_NABI, " saws ")
     .replace(ALLAH_AR, "allah")
     .toLowerCase()
     .normalize("NFD")
@@ -57,6 +62,61 @@ export function normalize(s: string): string {
     .replace(/[^a-z0-9'\- ]/g, " ")
     .replace(/\s+/g, " ")
     .trim();
+}
+
+// ───────── mots arabes écrits en lettres arabes ─────────
+
+const AR_LETTER = /[\u0621-\u064A\u0671]/u;
+export const hasArabic = (s: string) => AR_LETTER.test(s);
+
+const AR_MAP: Record<string, string> = {
+  ب: "b", ت: "t", ث: "T", ج: "j", ح: "h", خ: "K", د: "d", ذ: "D", ر: "r", ز: "z", س: "s", ش: "S", ص: "s", ض: "d", ط: "t", ظ: "z",
+  غ: "G", ف: "f", ق: "k", ك: "k", ل: "l", م: "m", ن: "n", ه: "h", ة: "t",
+};
+
+/** Squelette consonantique d'un mot arabe (sans voyelles brèves, sans « ال » initial). */
+function arabicSkeleton(w: string): string {
+  const clean = w.replace(AR_MARKS, "").replace(/^[\u0627\u0671]\u0644(?=.)/u, "");
+  let out = "";
+  for (const ch of clean) out += AR_MAP[ch] ?? "";
+  return out.replace(/(.)\1+/g, "$1");
+}
+
+/** Même squelette pour une translittération latine (muhammad, zakat, bukhari, coran…). */
+function latinSkeleton(w: string): string {
+  return w
+    .toLowerCase()
+    .normalize("NFD")
+    .replace(/[̀-ͯ]/g, "")
+    .replace(/^al[-']/, "")
+    .replace(/[^a-z]/g, "")
+    .replace(/sh/g, "S").replace(/kh/g, "K").replace(/dh/g, "D").replace(/th/g, "T").replace(/gh/g, "G")
+    .replace(/qu?/g, "k").replace(/c/g, "k").replace(/x/g, "ks").replace(/p/g, "b").replace(/v/g, "f").replace(/g/g, "j")
+    .replace(/[aeiouywh]/g, (m) => (m === "h" ? "h" : ""))
+    .replace(/(.)\1+/g, "$1");
+}
+
+/** Quelques équivalents français courants d'un mot arabe écrit en arabe. */
+const AR_FR: Record<string, string> = {
+  نبي: "prophete", رسول: "messager", صلاة: "priere", جنة: "paradis", ايمان: "foi", صبر: "patience", صيام: "jeune", حج: "pelerinage",
+};
+
+/** Une saisie est juste si elle égale la réponse, ou si c'est le même mot écrit en lettres arabes. */
+export function sameAnswer(input: string, answer: string): boolean {
+  const a = normalize(input), b = normalize(answer);
+  if (a === b) return true;
+  if (!hasArabic(input) || hasArabic(answer)) return false;
+  const words = input.replace(AR_MARKS, "").split(/\s+/).filter(Boolean);
+  const ans = answer.split(/\s+/).filter(Boolean);
+  if (words.length !== ans.length) return false;
+  return words.every((w, i) => {
+    if (!hasArabic(w)) return normalize(w) === normalize(ans[i]);
+    const bare = w.replace(/^[\u0627\u0671]\u0644(?=.)/u, "").replace(/[\u0623\u0625\u0622]/g, "ا");
+    const fr = AR_FR[bare] ?? AR_FR[w];
+    if (fr && normalize(ans[i]) === fr) return true;
+    const sk = arabicSkeleton(w);
+    return sk.length > 0 && sk === latinSkeleton(ans[i]);
+  });
 }
 
 export const squash = (s: string) => s.replace(/ /g, " ").replace(/\s+/g, " ").trim();
@@ -308,7 +368,7 @@ export function buildQuestions(h: Hadith, all: Hadith[], seed: string): Question
 // ───────── vérifications ─────────
 
 export function checkCloze(q: QCloze, inputs: string[]): boolean[] {
-  return q.answers.map((a, i) => normalize(inputs[i] ?? "") === normalize(a));
+  return q.answers.map((a, i) => sameAnswer(inputs[i] ?? "", a));
 }
 
 export function checkOrder(q: QOrder, chosen: string[]): boolean {

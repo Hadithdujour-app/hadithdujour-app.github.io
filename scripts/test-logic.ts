@@ -3,7 +3,7 @@ import { applyReview, newProgress, computeMastery } from "../src/lib/srs";
 import { computeStreak } from "../src/lib/stats";
 import { addDays } from "../src/lib/dates";
 import { HADITHS } from "../src/content/hadiths";
-import { buildQuestions, checkCloze, checkOrder, splitClauses, normalize } from "../src/lib/quiz";
+import { buildQuestions, checkCloze, checkOrder, splitClauses, normalize, sameAnswer } from "../src/lib/quiz";
 import { buildGame } from "../src/lib/games";
 import { hadithOfDay } from "../src/lib/content";
 import type { Quality, ReviewLog } from "../src/lib/types";
@@ -118,6 +118,13 @@ t("normalisation des réponses saisies", () => { assert.equal(normalize("  L’�
 t("« الله » et « Allah » sont équivalents", () => {
   for (const v of ["الله", "ٱللَّه", "اللّٰه", "لله", "Allah", "Allâh"]) assert.equal(normalize(v), "allah");
   assert.equal(normalize("Quand الله veut"), "quand allah veut");
+});
+t("un mot arabe écrit en arabe est accepté", () => {
+  const ok: Array<[string, string]> = [["محمد", "Muhammad"], ["مُحَمَّد", "Muḥammad"], ["الله", "Allah"], ["ﷺ", "ﷺ"], ["صلى الله عليه وسلم", "ﷺ"], ["ﷺ", "sallallahu alayhi wa sallam"],
+    ["الزكاة", "zakat"], ["الصلاة", "salat"], ["القرآن", "Coran"], ["البخاري", "Bukhari"], ["النبي", "Prophète"], ["رسول", "messager"], ["الجنة", "paradis"], ["الإيمان", "foi"]];
+  for (const [i, a] of ok) assert.equal(sameAnswer(i, a), true, `${i} ≈ ${a}`);
+  const no: Array<[string, string]> = [["محمد", "Allah"], ["زكاة", "salat"], ["نبي", "messager"], ["الله", "Coran"], ["bonjour", "Allah"]];
+  for (const [i, a] of no) assert.equal(sameAnswer(i, a), false, `${i} ≠ ${a}`);
 });
 t("computeMastery sans révision = à apprendre", () => { assert.equal(computeMastery({ reviews: [], stage: 0 }), "learn"); });
 
