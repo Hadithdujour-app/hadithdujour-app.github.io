@@ -21,6 +21,8 @@ const strip = (w: string) => w.replace(/[ً-ٰٟـ]/g, "");
 function word(w0: string, last: boolean): string {
   const w = w0.replace(/([\u064B-\u0650])\u0651/g, "\u0651$1"); // shadda avant la voyelle
   const bare = strip(w).replace(/[ٱأإآ]/g, "ا");
+  const SPECIAL: Record<string, string> = { الذي: "alladhī", التي: "allatī", الذين: "alladhīna", اللهم: "Allāhumma", الا: "illā", ذلك: "dhālika", ذالك: "dhālika" };
+  if (SPECIAL[bare]) return SPECIAL[bare];
   if (bare === "الله") return "Allāh";
   if (bare === "لله") return "li-Llāh";
   if (bare === "بالله") return "bi-Llāh";
@@ -31,7 +33,7 @@ function word(w0: string, last: boolean): string {
   const pre = bare.match(/^[وفبك](?=ال.)/);
   if (pre) {
     const ai = chars.findIndex((c) => c === "\u0627" || c === "\u0671");
-    if (ai > 0 && ai <= 3) return `${word(chars.slice(0, ai).join(""), false)}-${word(chars.slice(ai).join(""), last)}`;
+    if (ai > 0 && ai <= 3) return `${word(chars.slice(0, ai).join(""), false)}-${word(chars.slice(ai).join(""), last).replace(/^a(?=[a-zḥṣḍṭẓ]+-)/, "")}`;
   }
   // article défini « ال » en début de mot
   if (/^[\u0627\u0671]\u0644/.test(bare) && bare.length > 3) {
@@ -52,16 +54,20 @@ function word(w0: string, last: boolean): string {
     const c = chars[i];
     const nxt = chars[i + 1];
     if (c === "ا" || c === "ٱ") { // alif : de liaison au début, voyelle longue ailleurs
-      if (i > 0 && !HARAKAT.has(chars[i - 1]) && c === "ا") { out += "ā"; if (chars[i + 1] === FATHA) i++; }
+      const silentAfterWaw = chars[i - 1] === "و" && chars.slice(i + 1).every((x) => HARAKAT.has(x)); // « قالوا » : alif muet
+      if (i > 0 && !HARAKAT.has(chars[i - 1]) && c === "ا" && !silentAfterWaw && chars[i + 1] !== "\u064B") { out += "ā"; if (chars[i + 1] === FATHA) i++; }
       i++; continue;
     }
     if (c === "ء" || c === "أ" || c === "إ" || c === "ؤ" || c === "ئ" || c === "آ") {
-      out += c === "آ" ? "ā" : i === 0 ? "" : "'";
+      out += c === "آ" ? (i === 0 ? "ā" : "'ā") : i === 0 ? "" : "'";
       i++; continue;
     }
     if (c === "ى") { out += "ā"; i++; continue; }
     if (c === "ة") { out += HARAKAT.has(chars[i + 1] ?? "") && chars[i + 1] !== SUKUN ? "t" : last ? "h" : "t"; i++; continue; }
     if (c === DAGGER) { out += "ā"; i++; continue; }
+    if (c === FATHA && i === 1 && (chars[0] === "و" || chars[0] === "ف") && chars[i + 1] === "ا" && CONS[chars[i + 2] ?? ""] && (chars[i + 3] === SUKUN || chars[i + 3] === SHADDA)) {
+      out += "a-"; i += 2; continue; // « وَاحْتِسَابًا » → wa-ḥtisāban
+    }
     if (c === FATHA) { out += chars[i + 1] === "ا" || chars[i + 1] === "ى" ? "ā" : "a"; i += chars[i + 1] === "ا" || chars[i + 1] === "ى" ? 2 : 1; continue; }
     if (c === KASRA) { const long = chars[i + 1] === "ي" && !HARAKAT.has(chars[i + 2] ?? "") ; out += long ? "ī" : "i"; i += long ? 2 : 1; continue; }
     if (c === DAMMA) { const long = chars[i + 1] === "و" && !HARAKAT.has(chars[i + 2] ?? ""); out += long ? "ū" : "u"; i += long ? 2 : 1; continue; }

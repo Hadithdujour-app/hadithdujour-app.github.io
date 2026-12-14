@@ -2,7 +2,7 @@
 
 import Link from "next/link";
 import { usePathname, useRouter } from "next/navigation";
-import { useState, type ReactNode } from "react";
+import { useEffect, useState, type ReactNode } from "react";
 import { useNour } from "@/lib/store";
 import { Icon } from "./Icon";
 import { Logo } from "./Ornament";
@@ -69,6 +69,13 @@ export function AppShell({ children }: { children: ReactNode }) {
   };
   const { ready, due, mode, supabaseConfigured, user, isAdmin, stats } = useNour();
   const [more, setMore] = useState(false);
+
+  useEffect(() => {
+    if (!more) return;
+    const onKey = (e: KeyboardEvent) => e.key === "Escape" && setMore(false);
+    window.addEventListener("keydown", onKey);
+    return () => window.removeEventListener("keydown", onKey);
+  }, [more]);
 
   const nav = isAdmin ? [...MAIN, { href: "/admin", label: "Administration", icon: "shield" }] : MAIN;
   const moreItems = nav.filter((n) => !TABS.some((t) => t.href === n.href) && n.href !== "/hadith");

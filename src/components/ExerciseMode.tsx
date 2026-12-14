@@ -39,7 +39,7 @@ export function ExerciseModeSwitch({ hadith, className }: { hadith?: Hadith; cla
       {mode === "phonetic" && (
         <p className="mt-2 text-xs text-muted">
           Écris les mots en lettres latines (les accents et les voyelles finales ne comptent pas) ou en lettres arabes.
-          {auto && " La translittération de ce hadith est générée automatiquement à partir du texte arabe vocalisé : elle peut contenir de petites imperfections."}
+          {auto && " La translittération de ce hadith est générée automatiquement à partir du texte arabe vocalisé : elle peut contenir des imperfections (voyelles longues, liaisons entre mots). À utiliser comme aide à la prononciation, pas comme référence."}
         </p>
       )}
     </div>

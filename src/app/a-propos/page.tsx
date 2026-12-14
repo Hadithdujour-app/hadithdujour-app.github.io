@@ -25,7 +25,7 @@ export default function APropos() {
         <ul className="list-disc space-y-2 pl-5 text-[15px] text-ink/90">
           <li>Seuls des hadiths rapportés dans les recueils de référence sont proposés, avec <strong>recueil, numéro et degré d'authenticité</strong>.</li>
           <li>Le <strong>texte du hadith</strong>, sa <strong>traduction</strong> et les <strong>explications</strong> sont clairement distingués. Les explications sont des commentaires pédagogiques, jamais des paroles du Prophète ﷺ.</li>
-          <li>Aucun contenu religieux n'est publié automatiquement : chaque contenu passe par les statuts <em>brouillon → en attente de vérification → publié</em>, avec une relecture de la source, de l'arabe, de la traduction et du degré.</li>
+          <li>Seuls sont affichés les hadiths dont le texte arabe et le degré ont été comparés à la fiche de l'Encyclopédie du Hadith (lien sous chaque hadith). Les traductions maison, explications, leçons, exemples et questions sont rédigés par l'équipe et <strong>n'ont pas encore été relus par une personne de science</strong> : ils sont à lire comme des aides pédagogiques.</li>
           <li>Une intelligence artificielle peut aider à proposer des questions ou des résumés, mais ne crée ni n'attribue jamais de paroles au Prophète ﷺ.</li>
           <li>La plateforme démarre volontairement avec un <strong>petit ensemble</strong> de hadiths très connus, plutôt que d'être remplie artificiellement.</li>
         </ul>

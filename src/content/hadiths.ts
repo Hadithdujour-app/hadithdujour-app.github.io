@@ -34,14 +34,13 @@ const CORE: Hadith[] = [
     french:
       "Les actes ne valent que par les intentions, et chacun n'aura que ce qu'il a eu l'intention de faire. Celui dont l'émigration était pour Allah et Son Messager, son émigration est pour Allah et Son Messager. Et celui dont l'émigration était pour des biens de ce monde qu'il voulait acquérir, ou pour une femme qu'il voulait épouser, son émigration est pour ce vers quoi il a émigré.",
     references: [
-      { collection: "Sahih Al-Bukhari", number: "1", note: "version un peu plus courte (sans la 1re partie sur la hijra vers Allah)" },
-      { collection: "Sahih Muslim", number: "1907", note: "texte complet, à quelques variantes de mots près" },
-      { collection: "Sunan Abu Dawud", number: "2201", note: "texte identique mot à mot à celui affiché" },
+      { collection: "Sahih Al-Bukhari", number: "1" },
+      { collection: "Sahih Muslim", number: "1907" },
     ],
     grade: "Sahih",
-    gradeNote: "Rapporté par al-Bukhari et Muslim (muttafaq ʿalayh) ; ṣaḥīḥ aussi chez Abu Dawud.",
+    gradeNote: "Rapporté par al-Bukhari et Muslim (muttafaq ʿalayh). Le texte arabe affiché suit la fiche de l'Encyclopédie du Hadith, qui réunit des formulations proches de ce hadith.",
     explanation:
-      "Ce hadith est l'un des fondements de la religion : il enseigne que la valeur d'une action ne dépend pas seulement de son apparence, mais de ce qui l'anime dans le cœur. Il est prononcé à propos de l'émigration (hijra) vers Médine : deux personnes pouvaient faire le même voyage, l'une pour plaire à Allah, l'autre pour un avantage de ce monde. De nombreux savants le considèrent comme l'un des hadiths les plus importants, et l'imam an-Nawawi l'a placé en tête de ses « Quarante hadiths ». (Commentaire pédagogique : ce paragraphe n'est pas une parole du Prophète ﷺ.)",
+      "Ce hadith est l'un des fondements de la religion : il enseigne que la valeur d'une action ne dépend pas seulement de son apparence, mais de ce qui l'anime dans le cœur. Il parle de l'émigration (hijra) pour illustrer que le même acte peut avoir deux valeurs différentes selon l'intention. De nombreux savants le considèrent comme l'un des hadiths les plus importants, et l'imam an-Nawawi l'a placé en tête de ses « Quarante hadiths ». (Commentaire pédagogique : ce paragraphe n'est pas une parole du Prophète ﷺ.)",
     lesson:
       "Une même action peut avoir des valeurs très différentes selon l'intention qui l'accompagne. Il faut donc rectifier son intention, avant et pendant l'action, pour qu'elle soit sincèrement pour Allah.",
     example:

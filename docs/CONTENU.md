@@ -58,11 +58,11 @@ enregistrée localement puis synchronisée au retour du réseau. Testé : pages 
 
 ## Politique « sources ultra fiables » (vérification croisée)
 
-Seuls sont affichés les hadiths **retrouvés dans l'Encyclopédie du Hadith (hadeethenc.com)** : texte arabe identique (100 %), recueil cité dans l'attribution et degré concordant. Liste : `src/content/verified.gen.ts` (35 hadiths).
+Seuls sont affichés les hadiths **retrouvés dans l'Encyclopédie du Hadith (hadeethenc.com)** : texte arabe identique (100 %), recueil cité dans l'attribution et degré concordant. Liste : `src/content/verified.gen.ts` (33 hadiths : deux doublons retirés après audit — b-5027 = apprendre-et-enseigner-le-coran, b-4523 = b-2457).
 Les autres hadiths (≈ 400) restent dans le dépôt (`ALL_HADITHS`) mais sont **exclus de l'application** tant qu'ils ne sont pas vérifiés sur une source de référence. sunnah.com n'a pas pu être interrogé automatiquement (protection anti-robot) : les liens « vérifier ↗ » restent à utiliser à la main.
 Les traductions, explications et quiz restent rédigés par l'équipe NOUR (non relus).
 
-**Filtre « les plus solides » (dernière version)** : 35 hadiths conservés = texte arabe identique à 100 % à HadeethEnc, recueil Bukhari/Muslim cité par l'Encyclopédie, degré « authentique » concordant. Pour 27 d'entre eux (Bukhari), la **traduction française, le transmetteur, le commentaire et la leçon viennent de l'Encyclopédie** (`src/content/he.gen.ts`) ; les 8 hadiths d'origine gardent leur traduction relue. Restent rédigés par NOUR et non relus : l'accroche, l'exemple, la réflexion et les questions de quiz.
+**Filtre « les plus solides » (dernière version)** : 33 hadiths conservés = texte arabe identique à 100 % à HadeethEnc, recueil Bukhari/Muslim cité par l'Encyclopédie, degré « authentique » concordant. Pour 27 d'entre eux (Bukhari), la **traduction française, le transmetteur, le commentaire et la leçon viennent de l'Encyclopédie** (`src/content/he.gen.ts`) ; les 8 hadiths d'origine gardent leur traduction relue. Restent rédigés par NOUR et non relus : l'accroche, l'exemple, la réflexion et les questions de quiz.
 
 ## Section « Érudition »
 Remplace l'onglet « Hadith » (le hadith du jour reste sur l'accueil). Regroupe :
@@ -75,3 +75,10 @@ Chaque question du Coran s'appuie sur un verset dont l'arabe (textUthmani) et la
 
 ## Exercices « en français » ou « en phonétique »
 L'élève choisit (profil, révisions, questions du jour) : exercices sur la traduction française, ou sur la phonétique (translittération de l'arabe). En phonétique, les trous à compléter, la reconstitution de phrase et les mots à écrire portent sur la translittération. Les 8 hadiths d'origine ont une translittération rédigée à la main ; pour les autres elle est générée automatiquement par `src/lib/phonetic.ts` à partir du texte arabe vocalisé (indiqué à l'élève, non relu par une personne de science). Les réponses écrites sont comparées de façon tolérante (accents, voyelles finales, lettres doublées) et l'écriture en lettres arabes est acceptée.
+
+## Audit (2 agents) — corrections appliquées
+- Page « À propos » : ne prétend plus à une relecture humaine ; précise que traductions maison, explications, leçons, exemples et questions ne sont pas relus par une personne de science.
+- « Les actes valent par les intentions » : retrait des notes de références non sourcées (Abu Dawud 2201, « version plus courte… ») et de l'anecdote d'occasion de révélation ; le texte arabe affiché suit la fiche HadeethEnc 4560 (formulations proches réunies).
+- Doublons retirés (33 hadiths distincts). Lexique : définitions d'« usure » et « péché » rendues neutres.
+- Translittération automatique : règles corrigées (alif muet, illā, alladhī, rajulan, wa-n-, wa-ḥtisāban, qur'ān, dhālika, Allāhumma). Reste imparfaite (élision de l'article après voyelle, assimilations) : à faire relire.
+- Quiz Bases : 3 énoncés reformulés. Menu « Plus » : fermeture par Échap.

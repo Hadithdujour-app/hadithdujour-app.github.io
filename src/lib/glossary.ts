@@ -4,7 +4,7 @@
  */
 type G = [string[], string, string];
 const RAW: G[] = [
-  [["usuraires?", "usure"], "usure", "Intérêt exigé sur un prêt d'argent, au-delà de ce qui est juste."],
+  [["usuraires?", "usure"], "usure", "Intérêt perçu sur un prêt d'argent."],
   [["illicites?"], "illicite", "Interdit par la loi religieuse."],
   [["licites?"], "licite", "Permis par la loi religieuse."],
   [["gaspill\\p{L}*"], "gaspiller", "Dépenser sans mesure, pour rien."],
@@ -46,7 +46,7 @@ const RAW: G[] = [
   [["vil", "vils?"], "vil", "Sans valeur, méprisable."],
   [["indûment"], "indûment", "Sans raison légitime."],
   [["perversité"], "perversité", "Penchant à faire le mal."],
-  [["péchés?"], "péché", "Faute commise envers Allah."],
+  [["péchés?"], "péché", "Faute, acte contraire à ce qui est ordonné."],
   [["ravir"], "ravir", "Prendre, enlever."],
   [["aversion"], "aversion", "Forte répugnance envers quelqu'un ou quelque chose."],
   [["agrées?", "agréez"], "agréer", "Accepter, trouver satisfaisant."],
